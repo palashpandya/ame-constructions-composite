@@ -1,0 +1,240 @@
+"""LU3: exact free-edge rule, complete local tangent, and the Shi branch-phase model.
+
+Adapted from the research code without change of logic.
+
+Unique-canceller rule.  For a balanced cut A|T and an allowed signed difference d
+(C_TA delta = -B_AT^T d soluble), let K(A,d) = {j in T : (G_TA eta)_j = 1 and
+(H_TA d + B_TA delta)_j = 0}.  The flat state is AME iff K is nonempty in every
+allowed case.  The Ising edge exp(i t Z_i Z_j) keeps the state AME for every real t
+iff no allowed case has i in A, eta_i = 1 and K(A,d) = {j} (or i, j exchanged).
+Equivalently (corner control): toggling G_ij alone leaves the PhaseGate score 0.
+An admissible edge is essential iff its tangent column raises the rank of the
+complete local-unitary tangent `lu_columns` (dimension 1 + N + 2g, g = number of
+sites with B_i = z e_i - a C_i).
+"""
+from __future__ import annotations
+
+import itertools
+
+import numpy as np
+
+from .algebra import PhaseGate, digits, rank
+from .tangent import H, K
+
+
+def free_edges(rec):
+    """Admissible Ising edges and, for each rejected edge, one forbidden-cut witness."""
+    G, B, Q, C = [np.array(rec[k], np.int64) for k in ('G', 'B', 'H', 'C')]
+    N = len(G)
+    gate = PhaseGate(C, 3)
+    sol, allowed = gate.ternary(B, Q)
+    binary = gate.binary(G)
+    killers = allowed & binary
+    assert np.all(~sol | killers.any(-1)), 'input is not AME'
+    forbidden = {}
+    single = sol & (killers.sum(-1) == 1)
+    for c, d in np.argwhere(single):
+        j = int(gate.cuts.T[c, np.flatnonzero(killers[c, d])[0]])
+        for ai in np.flatnonzero(gate.eta[d]):
+            i = int(gate.cuts.A[c, ai])
+            pair = tuple(sorted((i, j)))
+            forbidden.setdefault(pair, dict(cut=gate.cuts.A[c].tolist(), difference=gate.d[d].tolist(),
+                                            unique_canceller=j))
+    pairs = [e for e in itertools.combinations(range(N), 2) if e not in forbidden]
+    return pairs, forbidden
+
+
+def toggle_scores(rec, edges):
+    """PhaseGate score after toggling G on every subset of `edges` (Boolean corners)."""
+    G, B, Hm, C = [np.array(rec[k], np.int64) for k in ('G', 'B', 'H', 'C')]
+    gate = PhaseGate(C, 3)
+    sol, allowed = gate.ternary(B, Hm)
+    scores = []
+    for g in variants(G, edges):
+        scores.append(int(np.count_nonzero(sol & ~np.any(allowed & gate.binary(g), axis=-1))))
+    return scores
+
+
+def variants(G, edges):
+    """All 2^m graphs obtained by toggling a subset of the given edges (bit order of digits)."""
+    out = []
+    for bits in digits(2, len(edges)):
+        g = np.array(G, dtype=np.int64).copy()
+        for bit, (i, j) in zip(bits, edges):
+            if bit:
+                g[i, j] ^= 1
+                g[j, i] ^= 1
+        out.append(g)
+    return out
+
+
+def lu_columns(rec):
+    """Complete local-LU tangent inside the fixed-ray alpha ansatz at a flat point.
+
+    Columns: global phase, binary Z_i on every site, and embedded X_i, Y_i on every site
+    with B_i = z e_i - a C_i (mod 3), which admits a local controlled Weyl flip.
+    """
+    G, B, Q, C = [np.array(rec[k], np.int64) for k in ('G', 'B', 'H', 'C')]
+    N = len(G)
+    X = digits(2, N)
+    m = len(X)
+    exp = (3 * np.einsum('xi,ij,xj->x', X, np.triu(G, 1), X) +
+           2 * np.einsum('xi,ij,xj->x', X, np.triu(Q, 1), X)) % 6
+    cols = [np.r_[np.zeros(m, np.int64), np.ones(m, np.int64)]]
+    names = ['global']
+    gauge = []
+    for i in range(N):
+        cols.append(np.r_[np.zeros(m, np.int64), 1 - 2 * X[:, i]])
+        names.append(f'Z{i}')
+    for i in range(N):
+        ei = np.eye(N, dtype=np.int64)[i]
+        solutions = [(a, z) for a in range(3) for z in range(3)
+                     if np.array_equal((z * ei - a * C[i]) % 3, B[i] % 3)]
+        if not solutions:
+            continue
+        assert len(solutions) == 1
+        a, z = solutions[0]
+        gauge.append(dict(site=i, a=a, z=z))
+        flip = np.arange(m) ^ (1 << (N - 1 - i))
+        tp = (X[flip] @ B)[:, i]
+        phase = np.where(X[:, i] == 0, a * (-z + tp), -a * tp) % 3
+        e = (exp[flip] - exp + 2 * phase) % 6
+        h, k = H[e], K[e]
+        zz = 1 - 2 * X[:, i]
+        cols.extend([np.r_[-3 * k, h], np.r_[zz * h, zz * k]])
+        names.extend([f'embeddedX{i}', f'embeddedY{i}'])
+    return np.stack(cols, axis=1), names, gauge
+
+
+def walsh(N):
+    """Rows W[mask] = (-1)^{x . mask} over x in {0,1}^N (mask in the digits order)."""
+    X = digits(2, N)
+    return 1 - 2 * (X @ X.T % 2)
+
+
+def phase_column(v):
+    v = np.asarray(v, np.int64)
+    return np.r_[np.zeros(len(v), np.int64), v]
+
+
+def amplitude_column(v):
+    v = np.asarray(v, np.int64)
+    return np.r_[v, np.zeros(len(v), np.int64)]
+
+
+# ---------------------------------------------------------------- Shi's 16 branches
+
+def shi_support_model():
+    """Binary support (16 words), ternary graph C and per-branch ternary tags of Shi et al.'s AME(7,6).
+
+    Support: the [7,3] code generated by (1011100),(1110010),(0111001) and its all-ones
+    translate; C = complement of the 7-cycle; tag 0 on the code, c = (1,2,1,0,0,0,0)
+    on the translate.  Branch b is |x_b> |Gamma_{tag_b}> with amplitude 1/4.
+    """
+    Hm = np.array([[1, 0, 1, 1, 1, 0, 0], [1, 1, 1, 0, 0, 1, 0], [0, 1, 1, 1, 0, 0, 1]])
+    code = digits(2, 3) @ Hm % 2
+    X = np.r_[code, 1 - code]
+    C = np.array([[int((i - j) % 7 not in (0, 1, 6)) for j in range(7)] for i in range(7)])
+    tags = (X.sum(1) % 2)[:, None] * np.array([1, 2, 1, 0, 0, 0, 0])
+    return X, C, tags
+
+
+def shi_support_test():
+    """Exact: no off-diagonal marginal term survives on any 3|4 cut, for any branch phases."""
+    X, C, tags = shi_support_model()
+    pairs, allowed, ranks = 0, [], []
+    for A0 in itertools.combinations(range(7), 3):
+        A = list(A0)
+        T = [i for i in range(7) if i not in A]
+        cross = C[np.ix_(T, A)]
+        ranks.append(rank(cross, 3))
+        for u, v in itertools.permutations(range(16), 2):
+            if np.array_equal(X[u, T], X[v, T]):
+                pairs += 1
+                rhs = (tags[u, T] - tags[v, T]) % 3
+                if rank(np.c_[cross, rhs], 3) == 3:
+                    allowed.append([A, u, v])
+    return dict(binary_pairs=pairs, allowed_offdiagonal=allowed, cut_ranks=sorted(set(ranks)))
+
+
+def shi_state(phases=None):
+    """Dense Shi state with optional phases on its 16 branches (z = 3x + y)."""
+    X, C, tags = shi_support_model()
+    phases = np.zeros(16) if phases is None else np.asarray(phases, float)
+    Y = digits(3, 7)
+    pw = 6 ** np.arange(6, -1, -1)
+    q = np.einsum('yi,ij,yj->y', Y, np.triu(C, 1), Y)
+    psi = np.zeros(6 ** 7, complex)
+    for x, tag, ph in zip(X, tags, phases):
+        psi[(3 * x + Y) @ pw] = np.exp(1j * ph) * np.exp(2j * np.pi / 3 * ((q + Y @ tag) % 3)) / np.sqrt(16 * 3 ** 7)
+    return psi
+
+
+def herm_basis(d=6):
+    """Traceless Hermitian basis of su(d) (d^2 - 1 matrices)."""
+    out = []
+    for a in range(d):
+        for b in range(a + 1, d):
+            M = np.zeros((d, d), complex)
+            M[a, b] = M[b, a] = 1
+            out.append(M)
+            M = np.zeros((d, d), complex)
+            M[a, b], M[b, a] = -1j, 1j
+            out.append(M)
+    for a in range(d - 1):
+        M = np.zeros((d, d), complex)
+        M[a, a], M[a + 1, a + 1] = 1, -1
+        out.append(M)
+    return out
+
+
+def shi_full_lu_tangent(phases=None, tol=1e-10):
+    """Numerical rank test (memory-light).
+
+    Real rank of the full local-unitary tangent {i psi} + {i h psi : h in su(6) on each site}
+    and of that span plus the 16 branch-phase tangents.  The Gram matrix is built site
+    block by site block, so only two sites' 35 vectors are held at once (about 0.35 GB).
+    """
+    X, C, tags = shi_support_model()
+    phases = np.zeros(16) if phases is None else np.asarray(phases, float)
+    psi = shi_state(phases)
+    pw = 6 ** np.arange(6, -1, -1)
+    Y = digits(3, 7)
+    comps = []
+    for b, x in enumerate(X):
+        v = np.zeros(6 ** 7, complex)
+        idx = (3 * x + Y) @ pw
+        v[idx] = 1j * psi[idx]
+        comps.append(v)
+    hb = herm_basis()
+    tensor = psi.reshape((6,) * 7)
+
+    def site_vectors(s):
+        return [(1j * np.moveaxis(np.tensordot(h, tensor, axes=([1], [s])), 0, s)).reshape(-1) for h in hb]
+
+    blocks = [[1j * psi]] + [None] * 7
+    sizes = [1] + [35] * 7
+    nlu = sum(sizes)
+    Gm = np.zeros((nlu + 16, nlu + 16))
+    offs = np.cumsum([0] + sizes)
+    P = np.array(comps)
+    for a in range(8):
+        Va = np.array(blocks[0] if a == 0 else site_vectors(a - 1))
+        for b in range(a, 8):
+            Vb = Va if b == a else np.array(blocks[0] if b == 0 else site_vectors(b - 1))
+            g = (Va.conj() @ Vb.T).real
+            Gm[offs[a]:offs[a + 1], offs[b]:offs[b + 1]] = g
+            Gm[offs[b]:offs[b + 1], offs[a]:offs[a + 1]] = g.T
+        g = (Va.conj() @ P.T).real
+        Gm[offs[a]:offs[a + 1], nlu:] = g
+        Gm[nlu:, offs[a]:offs[a + 1]] = g.T
+    Gm[nlu:, nlu:] = (P.conj() @ P.T).real
+
+    def rk(M):
+        ev = np.linalg.eigvalsh(M)[::-1]
+        r = int((ev > tol * ev[0]).sum())
+        return r, float(ev[r - 1] / ev[0]), float(ev[r] / ev[0]) if r < len(ev) else 0.0
+    r_lu, _, _ = rk(Gm[:nlu, :nlu])
+    r_all, last, first_zero = rk(Gm)
+    return dict(rank_LU=r_lu, rank_with_phases=r_all, essential=r_all - r_lu,
+                smallest_kept_ratio=last, largest_dropped_ratio=first_zero)

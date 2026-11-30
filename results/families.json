@@ -1,0 +1,481 @@
+{
+ "check": "families",
+ "mode": "fast",
+ "status": "PASS",
+ "seconds": 137.7,
+ "peak_rss_mib": 248.8,
+ "environment": {
+  "python": "3.12.13",
+  "numpy": "2.5.2",
+  "scipy": "1.18.1",
+  "platform": "Linux"
+ },
+ "parts": {
+  "F1 N9_s0507_i009 pair (4, 8): tangent kernel": {
+   "status": "PASS",
+   "summary": "gram rank 1003/1024, kernel 21 = 20 trivial + 1"
+  },
+  "F1 N9_s0507_i009 pair (4, 8): AME for all real t": {
+   "status": "PASS",
+   "summary": "17992 correlations, 19080 Laurent groups, 0 failures"
+  },
+  "F1 N9_s0507_i009 pair (4, 8): mean J(t) non-constant (continuum of LU classes)": {
+   "status": "PASS",
+   "summary": "mean J(0) = 27907/322560, d/dt at 0 = sqrt(3) * -1691/483840, root checks 315/315"
+  },
+  "F1 N9_s0507_i009 pair (4, 8): every point inequivalent to Kitamura": {
+   "status": "PASS",
+   "kitamura_mean_J": "153/1792",
+   "bounds": [
+    "2318791744733/27000000000000",
+    "2392829349017/27000000000000"
+   ],
+   "summary": "mean J(t) in [0.085881, 0.088623] for all t; Kitamura 0.085379"
+  },
+  "F2 N9_s1101_i011 pair (0, 7): tangent kernel": {
+   "status": "PASS",
+   "summary": "gram rank 1003/1024, kernel 21 = 20 trivial + 1"
+  },
+  "F2 N9_s1101_i011 pair (0, 7): AME for all real t": {
+   "status": "PASS",
+   "summary": "17992 correlations, 19080 Laurent groups, 0 failures"
+  },
+  "F2 N9_s1101_i011 pair (0, 7): mean J(t) non-constant (continuum of LU classes)": {
+   "status": "PASS",
+   "summary": "mean J(0) = 27907/322560, d/dt at 0 = sqrt(3) * -1691/483840, root checks 315/315"
+  },
+  "F2 N9_s1101_i011 pair (0, 7): every point inequivalent to Kitamura": {
+   "status": "PASS",
+   "kitamura_mean_J": "153/1792",
+   "bounds": [
+    "2318791744733/27000000000000",
+    "2392829349017/27000000000000"
+   ],
+   "summary": "mean J(t) in [0.085881, 0.088623] for all t; Kitamura 0.085379"
+  },
+  "F3 N9_s1106_i022 pair (1, 2): tangent kernel": {
+   "status": "PASS",
+   "summary": "gram rank 1003/1024, kernel 21 = 20 trivial + 1"
+  },
+  "F3 N9_s1106_i022 pair (1, 2): AME for all real t": {
+   "status": "PASS",
+   "summary": "17568 correlations, 18216 Laurent groups, 0 failures"
+  },
+  "F3 N9_s1106_i022 pair (1, 2): mean J(t) non-constant (continuum of LU classes)": {
+   "status": "PASS",
+   "summary": "mean J(0) = 111319/1290240, d/dt at 0 = sqrt(3) * -779/483840, root checks 315/315"
+  },
+  "F3 N9_s1106_i022 pair (1, 2): every point inequivalent to Kitamura": {
+   "status": "PASS",
+   "kitamura_mean_J": "153/1792",
+   "bounds": [
+    "100930584037/1181250000000",
+    "410486648227/4725000000000"
+   ],
+   "summary": "mean J(t) in [0.085444, 0.086875] for all t; Kitamura 0.085379"
+  },
+  "F1 vs F2: exact J comparison (informational)": {
+   "status": "PASS",
+   "same_mean_polynomial": true,
+   "same_J_histogram_at_t0": true,
+   "label_consistent_permutations": [
+    [
+     3,
+     5,
+     2,
+     1,
+     7,
+     6,
+     8,
+     4,
+     0
+    ]
+   ],
+   "summary": "NOT separated: identical mean J(t) polynomial and t=0 histogram; 1 party permutation(s) match all 315 labelled J values [[3, 5, 2, 1, 7, 6, 8, 4, 0]]; LU equivalence unresolved"
+  },
+  "F1 vs F3: exact J comparison (informational)": {
+   "status": "PASS",
+   "same_mean_polynomial": false,
+   "same_J_histogram_at_t0": false,
+   "label_consistent_permutations": [],
+   "summary": "mean J(t) polynomials differ (the parametrised families differ; whether individual points are LU-related is not decided)"
+  },
+  "F2 vs F3: exact J comparison (informational)": {
+   "status": "PASS",
+   "same_mean_polynomial": false,
+   "same_J_histogram_at_t0": false,
+   "label_consistent_permutations": [],
+   "summary": "mean J(t) polynomials differ (the parametrised families differ; whether individual points are LU-related is not decided)"
+  }
+ },
+ "families": {
+  "F1": {
+   "family": {
+    "id": "F1",
+    "base": "N9_s0507_i009",
+    "pair": [
+     4,
+     8
+    ],
+    "found_by": "LU2 tangent analysis (blind_09)"
+   },
+   "certificate": {
+    "pair": [
+     4,
+     8
+    ],
+    "real_variables": 1024,
+    "gram_rank_lower_bound": 1003,
+    "trivial_rank": 20,
+    "appended_rank": 21,
+    "exact_kernel_dimension": 21,
+    "exact_jacobian_residual_zero": true,
+    "tangent_certified": true,
+    "cut_correlations_checked": 17992,
+    "laurent_groups_checked": 19080,
+    "laurent_group_failures": 0,
+    "all_real_t_certified": true,
+    "free_sites": [
+     0,
+     2,
+     3,
+     6,
+     7
+    ],
+    "coupled_sites": [
+     1,
+     4,
+     5,
+     8
+    ]
+   },
+   "invariant": {
+    "mean": {
+     "-8": {
+      "real": "-151/516096",
+      "imag_sqrt3": "-221/860160"
+     },
+     "-4": {
+      "real": "-29/387072",
+      "imag_sqrt3": "149/1935360"
+     },
+     "0": {
+      "real": "48247/552960",
+      "imag_sqrt3": "0"
+     },
+     "4": {
+      "real": "-29/387072",
+      "imag_sqrt3": "-149/1935360"
+     },
+     "8": {
+      "real": "-151/516096",
+      "imag_sqrt3": "221/860160"
+     }
+    },
+    "mean_nonconstant": true,
+    "mean_at_0": "27907/322560",
+    "mean_derivative_at_0_over_sqrt3": "-1691/483840",
+    "root_check_features": 315,
+    "root_check_failures": 0,
+    "selected_partition": {
+     "A": 3,
+     "B": [
+      0,
+      1,
+      6,
+      8
+     ],
+     "E": [
+      2,
+      4,
+      5,
+      7
+     ],
+     "coefficients": {
+      "-8": {
+       "real": "-7/2048",
+       "imag_sqrt3": "-7/2048"
+      },
+      "-4": {
+       "real": "-11/1536",
+       "imag_sqrt3": "11/1536"
+      },
+      "0": {
+       "real": "191/1536",
+       "imag_sqrt3": "0"
+      },
+      "4": {
+       "real": "-11/1536",
+       "imag_sqrt3": "-11/1536"
+      },
+      "8": {
+       "real": "-7/2048",
+       "imag_sqrt3": "7/2048"
+      }
+     }
+    },
+    "global_mean_lower_bound": "2318791744733/27000000000000",
+    "global_mean_upper_bound": "2392829349017/27000000000000"
+   }
+  },
+  "F2": {
+   "family": {
+    "id": "F2",
+    "base": "N9_s1101_i011",
+    "pair": [
+     0,
+     7
+    ],
+    "found_by": "free-direction screen 2026-11-09"
+   },
+   "certificate": {
+    "pair": [
+     0,
+     7
+    ],
+    "real_variables": 1024,
+    "gram_rank_lower_bound": 1003,
+    "trivial_rank": 20,
+    "appended_rank": 21,
+    "exact_kernel_dimension": 21,
+    "exact_jacobian_residual_zero": true,
+    "tangent_certified": true,
+    "cut_correlations_checked": 17992,
+    "laurent_groups_checked": 19080,
+    "laurent_group_failures": 0,
+    "all_real_t_certified": true,
+    "free_sites": [
+     1,
+     2,
+     3,
+     4,
+     8
+    ],
+    "coupled_sites": [
+     0,
+     5,
+     6,
+     7
+    ]
+   },
+   "invariant": {
+    "mean": {
+     "-8": {
+      "real": "-151/516096",
+      "imag_sqrt3": "-221/860160"
+     },
+     "-4": {
+      "real": "-29/387072",
+      "imag_sqrt3": "149/1935360"
+     },
+     "0": {
+      "real": "48247/552960",
+      "imag_sqrt3": "0"
+     },
+     "4": {
+      "real": "-29/387072",
+      "imag_sqrt3": "-149/1935360"
+     },
+     "8": {
+      "real": "-151/516096",
+      "imag_sqrt3": "221/860160"
+     }
+    },
+    "mean_nonconstant": true,
+    "mean_at_0": "27907/322560",
+    "mean_derivative_at_0_over_sqrt3": "-1691/483840",
+    "root_check_features": 315,
+    "root_check_failures": 0,
+    "selected_partition": {
+     "A": 1,
+     "B": [
+      0,
+      3,
+      5,
+      8
+     ],
+     "E": [
+      2,
+      4,
+      6,
+      7
+     ],
+     "coefficients": {
+      "-8": {
+       "real": "-7/2048",
+       "imag_sqrt3": "-7/2048"
+      },
+      "-4": {
+       "real": "-11/1536",
+       "imag_sqrt3": "11/1536"
+      },
+      "0": {
+       "real": "191/1536",
+       "imag_sqrt3": "0"
+      },
+      "4": {
+       "real": "-11/1536",
+       "imag_sqrt3": "-11/1536"
+      },
+      "8": {
+       "real": "-7/2048",
+       "imag_sqrt3": "7/2048"
+      }
+     }
+    },
+    "global_mean_lower_bound": "2318791744733/27000000000000",
+    "global_mean_upper_bound": "2392829349017/27000000000000"
+   }
+  },
+  "F3": {
+   "family": {
+    "id": "F3",
+    "base": "N9_s1106_i022",
+    "pair": [
+     1,
+     2
+    ],
+    "found_by": "free-direction screen 2026-11-09"
+   },
+   "certificate": {
+    "pair": [
+     1,
+     2
+    ],
+    "real_variables": 1024,
+    "gram_rank_lower_bound": 1003,
+    "trivial_rank": 20,
+    "appended_rank": 21,
+    "exact_kernel_dimension": 21,
+    "exact_jacobian_residual_zero": true,
+    "tangent_certified": true,
+    "cut_correlations_checked": 17568,
+    "laurent_groups_checked": 18216,
+    "laurent_group_failures": 0,
+    "all_real_t_certified": true,
+    "free_sites": [
+     0,
+     3,
+     4,
+     5,
+     7
+    ],
+    "coupled_sites": [
+     1,
+     2,
+     6,
+     8
+    ]
+   },
+   "invariant": {
+    "mean": {
+     "-8": {
+      "real": "79/516096",
+      "imag_sqrt3": "-33/286720"
+     },
+     "-4": {
+      "real": "-13/138240",
+      "imag_sqrt3": "1/34560"
+     },
+     "0": {
+      "real": "16675/193536",
+      "imag_sqrt3": "0"
+     },
+     "4": {
+      "real": "-13/138240",
+      "imag_sqrt3": "-1/34560"
+     },
+     "8": {
+      "real": "79/516096",
+      "imag_sqrt3": "33/286720"
+     }
+    },
+    "mean_nonconstant": true,
+    "mean_at_0": "111319/1290240",
+    "mean_derivative_at_0_over_sqrt3": "-779/483840",
+    "root_check_features": 315,
+    "root_check_failures": 0,
+    "selected_partition": {
+     "A": 4,
+     "B": [
+      0,
+      1,
+      3,
+      7
+     ],
+     "E": [
+      2,
+      5,
+      6,
+      8
+     ],
+     "coefficients": {
+      "-8": {
+       "real": "-1/256",
+       "imag_sqrt3": "-1/256"
+      },
+      "-4": {
+       "real": "-1/192",
+       "imag_sqrt3": "1/192"
+      },
+      "0": {
+       "real": "25/192",
+       "imag_sqrt3": "0"
+      },
+      "4": {
+       "real": "-1/192",
+       "imag_sqrt3": "-1/192"
+      },
+      "8": {
+       "real": "-1/256",
+       "imag_sqrt3": "1/256"
+      }
+     }
+    },
+    "global_mean_lower_bound": "100930584037/1181250000000",
+    "global_mean_upper_bound": "410486648227/4725000000000"
+   }
+  },
+  "comparisons": [
+   {
+    "pair": [
+     "F1",
+     "F2"
+    ],
+    "same_mean_polynomial": true,
+    "same_J_histogram_at_t0": true,
+    "label_consistent_permutations": [
+     [
+      3,
+      5,
+      2,
+      1,
+      7,
+      6,
+      8,
+      4,
+      0
+     ]
+    ]
+   },
+   {
+    "pair": [
+     "F1",
+     "F3"
+    ],
+    "same_mean_polynomial": false,
+    "same_J_histogram_at_t0": false,
+    "label_consistent_permutations": []
+   },
+   {
+    "pair": [
+     "F2",
+     "F3"
+    ],
+    "same_mean_polynomial": false,
+    "same_J_histogram_at_t0": false,
+    "label_consistent_permutations": []
+   }
+  ]
+ }
+}

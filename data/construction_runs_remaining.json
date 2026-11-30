@@ -1,0 +1,60 @@
+{
+ "runs": [
+  {
+   "N": 7,
+   "d": 6,
+   "seed": 2101,
+   "attempts": 50,
+   "certified": 50
+  },
+  {
+   "N": 7,
+   "d": 6,
+   "seed": 2102,
+   "attempts": 50,
+   "certified": 50
+  },
+  {
+   "N": 7,
+   "d": 6,
+   "seed": 2103,
+   "attempts": 50,
+   "certified": 50
+  },
+  {
+   "N": 7,
+   "d": 6,
+   "seed": 2104,
+   "attempts": 50,
+   "certified": 50
+  },
+  {
+   "N": 7,
+   "d": 6,
+   "seed": 2105,
+   "attempts": 50,
+   "certified": 50
+  },
+  {
+   "N": 7,
+   "d": 6,
+   "seed": 2106,
+   "attempts": 50,
+   "certified": 50
+  },
+  {
+   "N": 7,
+   "d": 6,
+   "seed": 2107,
+   "attempts": 50,
+   "certified": 50
+  },
+  {
+   "N": 7,
+   "d": 6,
+   "seed": 2108,
+   "attempts": 50,
+   "certified": 50
+  }
+ ]
+}

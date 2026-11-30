@@ -1,0 +1,136 @@
+{
+ "mode": "fast",
+ "wall_seconds": 3.0,
+ "environment": {
+  "python": "3.12.13",
+  "numpy": "2.5.2",
+  "scipy": "1.18.1",
+  "platform": "Linux"
+ },
+ "checks": [
+  {
+   "check": "integrity",
+   "status": "PASS",
+   "seconds": 0.0,
+   "peak_rss_mib": 34.0,
+   "parts": {
+    "sha256sums": "PASS",
+    "schema": "PASS",
+    "denominator N9 seed 507": "PASS",
+    "denominator N7 seed 507": "PASS",
+    "denominator N9 seeds 1101-1108": "PASS",
+    "families file": "PASS",
+    "kitamura reference present": "PASS"
+   }
+  },
+  {
+   "check": "certificates",
+   "status": "PASS",
+   "seconds": 2.4,
+   "peak_rss_mib": 37.3,
+   "parts": {
+    "N9 exact certificates": "PASS",
+    "N7 exact certificates": "PASS",
+    "Kitamura AME(9,6) exact certificate": "PASS"
+   }
+  },
+  {
+   "check": "reproduce",
+   "status": "PASS",
+   "seconds": 6.7,
+   "peak_rss_mib": 97.3,
+   "parts": {
+    "N9 regeneration": "PASS",
+    "N7 regeneration": "PASS"
+   }
+  },
+  {
+   "check": "dense_ame",
+   "status": "PASS",
+   "seconds": 54.9,
+   "peak_rss_mib": 512.9,
+   "parts": {
+    "N7 records": "PASS",
+    "Shi et al. AME(7,6) (rebuilt from formula)": "PASS",
+    "N9 records (seeded sample, 42 of 126 cuts each)": "PASS"
+   }
+  },
+  {
+   "check": "lu_invariants",
+   "status": "PASS",
+   "seconds": 202.8,
+   "peak_rss_mib": 741.8,
+   "parts": {
+    "LU1 19 seed-507 states pairwise LU-inequivalent": "PASS",
+    "LU1 values match published table": "PASS",
+    "LU1 Kitamura inequivalent to all 19": "PASS",
+    "N9 dense controls": "PASS",
+    "N7 controls": "PASS",
+    "LU76 Shi AME(7,6) inequivalent to all 100 N=7 records": "PASS",
+    "LU76 classes among the 100 N=7 records": "PASS"
+   }
+  },
+  {
+   "check": "tangent_screen",
+   "status": "PASS",
+   "seconds": 227.5,
+   "peak_rss_mib": 285.8,
+   "parts": {
+    "N9 free-direction screen": "PASS",
+    "blocked modular rank equals unblocked rank": "PASS",
+    "Kitamura rigid in the fixed-C,B ansatz": "PASS"
+   }
+  },
+  {
+   "check": "families",
+   "status": "PASS",
+   "seconds": 137.7,
+   "peak_rss_mib": 248.8,
+   "parts": {
+    "F1 N9_s0507_i009 pair (4, 8): tangent kernel": "PASS",
+    "F1 N9_s0507_i009 pair (4, 8): AME for all real t": "PASS",
+    "F1 N9_s0507_i009 pair (4, 8): mean J(t) non-constant (continuum of LU classes)": "PASS",
+    "F1 N9_s0507_i009 pair (4, 8): every point inequivalent to Kitamura": "PASS",
+    "F2 N9_s1101_i011 pair (0, 7): tangent kernel": "PASS",
+    "F2 N9_s1101_i011 pair (0, 7): AME for all real t": "PASS",
+    "F2 N9_s1101_i011 pair (0, 7): mean J(t) non-constant (continuum of LU classes)": "PASS",
+    "F2 N9_s1101_i011 pair (0, 7): every point inequivalent to Kitamura": "PASS",
+    "F3 N9_s1106_i022 pair (1, 2): tangent kernel": "PASS",
+    "F3 N9_s1106_i022 pair (1, 2): AME for all real t": "PASS",
+    "F3 N9_s1106_i022 pair (1, 2): mean J(t) non-constant (continuum of LU classes)": "PASS",
+    "F3 N9_s1106_i022 pair (1, 2): every point inequivalent to Kitamura": "PASS",
+    "F1 vs F2: exact J comparison (informational)": "PASS",
+    "F1 vs F3: exact J comparison (informational)": "PASS",
+    "F2 vs F3: exact J comparison (informational)": "PASS"
+   }
+  },
+  {
+   "check": "dense_families",
+   "status": "PASS",
+   "seconds": 82.4,
+   "peak_rss_mib": 743.4,
+   "parts": {
+    "F1 N9_s0507_i009 pair (4, 8)": "PASS",
+    "F2 N9_s1101_i011 pair (0, 7)": "PASS",
+    "F3 N9_s1106_i022 pair (1, 2)": "PASS"
+   }
+  },
+  {
+   "check": "free_edges",
+   "status": "PASS",
+   "seconds": 138.3,
+   "peak_rss_mib": 792.2,
+   "parts": {
+    "rule N=9: flags exactly the 3 family bases": "PASS",
+    "corner control N=9: single graph toggles agree with the rule": "PASS",
+    "N=7 screen: exact full-alpha kernels and summary": "PASS",
+    "N=7 counterexamples: higher-Z and amplitude directions; non-joint edges": "PASS",
+    "N=7 counterexample families, dense": "PASS",
+    "steered two-parameter N=7 family": "PASS",
+    "Shi 16-branch phases: exact support model": "PASS",
+    "Shi: 8 essential directions modulo the full local U(6) tangent (numerical)": "PASS",
+    "Shi eight-angle family, dense": "PASS"
+   }
+  }
+ ]
+}

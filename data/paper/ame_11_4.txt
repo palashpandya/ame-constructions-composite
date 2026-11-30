@@ -1,0 +1,3 @@
+# AME(11,4) of Appendix H: first row of the symmetric circulant adjacency matrix over F_4 (digits 0..3).
+PURE4 11
+00012222100

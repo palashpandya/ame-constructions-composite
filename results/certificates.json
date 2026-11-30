@@ -1,0 +1,68 @@
+{
+ "check": "certificates",
+ "mode": "fast",
+ "status": "PASS",
+ "seconds": 2.4,
+ "peak_rss_mib": 37.3,
+ "environment": {
+  "python": "3.12.13",
+  "numpy": "2.5.2",
+  "scipy": "1.18.1",
+  "platform": "Linux"
+ },
+ "parts": {
+  "N9 exact certificates": {
+   "status": "PASS",
+   "records": 213,
+   "certified": 213,
+   "failed": [],
+   "stored_field_mismatches": [],
+   "gate_conditions_per_record": 10080,
+   "C_full_cut_rank": "126/126 on every record",
+   "binary_code_min_weights": [
+    5
+   ],
+   "B_rank_histogram": {
+    "4": 213
+   },
+   "summary": "213/213 AME certified, 0 gate violations"
+  },
+  "N7 exact certificates": {
+   "status": "PASS",
+   "records": 100,
+   "certified": 100,
+   "failed": [],
+   "stored_field_mismatches": [],
+   "gate_conditions_per_record": 910,
+   "C_full_cut_rank": "35/35 on every record",
+   "binary_code_min_weights": [
+    4
+   ],
+   "B_rank_histogram": {
+    "2": 98,
+    "1": 2
+   },
+   "summary": "100/100 AME certified, 0 gate violations"
+  },
+  "Kitamura AME(9,6) exact certificate": {
+   "status": "PASS",
+   "certificate": {
+    "C_full_cut_rank_cuts": 126,
+    "balanced_cuts": 126,
+    "gate_conditions": 10080,
+    "gate_violations": 0,
+    "B_rank": 4,
+    "binary_code_min_weight": 5,
+    "binary_code_weights": {
+     "5": 11,
+     "6": 14,
+     "7": 4,
+     "8": 1,
+     "9": 1
+    },
+    "AME_certified": true
+   },
+   "summary": "gate violations 0, C full cut rank 126/126"
+  }
+ }
+}

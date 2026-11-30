@@ -1,0 +1,166 @@
+{
+ "note": "Attempt denominators of the constructor runs. A failed attempt is a bounded-search miss, not an infeasibility result. The 2026-11-09 screen runs used --samples 25 per seed.",
+ "runs": [
+  {
+   "source": "final_results/final_N9_d6_seed507.jsonl",
+   "source_sha256": "8c6c365e40d4ff860d362da8cb7807b0048898e015ea8173f7f5e5a5bf68cc62",
+   "N": 9,
+   "d": 6,
+   "seed": 507,
+   "attempts": 20,
+   "certified": 19,
+   "failed": [
+    {
+     "index": 11,
+     "logical_graphs_tested": 10,
+     "residual_candidates": 22588
+    }
+   ],
+   "total_seconds": 279.0,
+   "command": "propose(9, 6, seed=507, index=0..19, max_candidates=10000)"
+  },
+  {
+   "source": "screen_20261109/final_N9_d6_seed1101.jsonl",
+   "source_sha256": "eb000fa7a67d1c5a5a4020f4676f6b5cccbe087bbe717922fda44042e189978e",
+   "N": 9,
+   "d": 6,
+   "seed": 1101,
+   "attempts": 25,
+   "certified": 23,
+   "failed": [
+    {
+     "index": 15,
+     "logical_graphs_tested": 0,
+     "residual_candidates": 0
+    },
+    {
+     "index": 21,
+     "logical_graphs_tested": 10,
+     "residual_candidates": 17199
+    }
+   ],
+   "total_seconds": 438.9,
+   "command": "propose(9, 6, seed=1101, index=0..24, max_candidates=10000)"
+  },
+  {
+   "source": "screen_20261109/final_N9_d6_seed1102.jsonl",
+   "source_sha256": "e56ac837ecace50aa4d11fe06ce7d9ac9a45e15cbb287fbfc69f44026be0cdf0",
+   "N": 9,
+   "d": 6,
+   "seed": 1102,
+   "attempts": 25,
+   "certified": 24,
+   "failed": [
+    {
+     "index": 3,
+     "logical_graphs_tested": 10,
+     "residual_candidates": 19186
+    }
+   ],
+   "total_seconds": 427.1,
+   "command": "propose(9, 6, seed=1102, index=0..24, max_candidates=10000)"
+  },
+  {
+   "source": "screen_20261109/final_N9_d6_seed1103.jsonl",
+   "source_sha256": "27fbdc2de0afc4ba9ce1ad0c810a516be694c9bd2379e37169fbad0deb0954f0",
+   "N": 9,
+   "d": 6,
+   "seed": 1103,
+   "attempts": 25,
+   "certified": 25,
+   "failed": [],
+   "total_seconds": 303.1,
+   "command": "propose(9, 6, seed=1103, index=0..24, max_candidates=10000)"
+  },
+  {
+   "source": "screen_20261109/final_N9_d6_seed1104.jsonl",
+   "source_sha256": "0a0fa13dfe2c1963f8853772cdfbf86a1a1d7540f42ec7413e4218b08b8524a7",
+   "N": 9,
+   "d": 6,
+   "seed": 1104,
+   "attempts": 25,
+   "certified": 24,
+   "failed": [
+    {
+     "index": 2,
+     "logical_graphs_tested": 10,
+     "residual_candidates": 17869
+    }
+   ],
+   "total_seconds": 426.4,
+   "command": "propose(9, 6, seed=1104, index=0..24, max_candidates=10000)"
+  },
+  {
+   "source": "screen_20261109/final_N9_d6_seed1105.jsonl",
+   "source_sha256": "43a8255b4471a73b8aead5070658015eacc4df981b8d47c2c85d7570a149480e",
+   "N": 9,
+   "d": 6,
+   "seed": 1105,
+   "attempts": 25,
+   "certified": 24,
+   "failed": [
+    {
+     "index": 16,
+     "logical_graphs_tested": 10,
+     "residual_candidates": 21986
+    }
+   ],
+   "total_seconds": 420.4,
+   "command": "propose(9, 6, seed=1105, index=0..24, max_candidates=10000)"
+  },
+  {
+   "source": "screen_20261109/final_N9_d6_seed1106.jsonl",
+   "source_sha256": "b9904931485e29a0b88b7a5aaf67031bf458ddde7de62846ae8f01a987770f64",
+   "N": 9,
+   "d": 6,
+   "seed": 1106,
+   "attempts": 25,
+   "certified": 25,
+   "failed": [],
+   "total_seconds": 257.7,
+   "command": "propose(9, 6, seed=1106, index=0..24, max_candidates=10000)"
+  },
+  {
+   "source": "screen_20261109/final_N9_d6_seed1107.jsonl",
+   "source_sha256": "40b1b012cf21af8878000397fc321ab964ca5eef1b3319c96e429eee581a8a5e",
+   "N": 9,
+   "d": 6,
+   "seed": 1107,
+   "attempts": 25,
+   "certified": 25,
+   "failed": [],
+   "total_seconds": 375.5,
+   "command": "propose(9, 6, seed=1107, index=0..24, max_candidates=10000)"
+  },
+  {
+   "source": "screen_20261109/final_N9_d6_seed1108.jsonl",
+   "source_sha256": "e10eff8c402e2339ef1fe109a7ba9f076be15ce6ce3b3bc9d275855a1d4fe025",
+   "N": 9,
+   "d": 6,
+   "seed": 1108,
+   "attempts": 25,
+   "certified": 24,
+   "failed": [
+    {
+     "index": 14,
+     "logical_graphs_tested": 10,
+     "residual_candidates": 16966
+    }
+   ],
+   "total_seconds": 385.0,
+   "command": "propose(9, 6, seed=1108, index=0..24, max_candidates=10000)"
+  },
+  {
+   "source": "final_results/final_N7_d6_seed507.jsonl",
+   "source_sha256": "0b8c63c601d858b73583f67dcc8d447e9cace67d1319146b252021ec952bccd4",
+   "N": 7,
+   "d": 6,
+   "seed": 507,
+   "attempts": 100,
+   "certified": 100,
+   "failed": [],
+   "total_seconds": 1.6,
+   "command": "propose(7, 6, seed=507, index=0..99, max_candidates=10000)"
+  }
+ ]
+}

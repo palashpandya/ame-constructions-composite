@@ -1,0 +1,11 @@
+# LP rank certificate of Appendix C (N = 13, r = 3): quantity, positive multiplier, then the constant.
+LP 8
+B1 48/50531
+B3 4/42757
+B4 7/427570
+B5 7/256542
+S12 81/15548
+S13 81/15548
+C1 51/7774
+D8 486/299
+CONSTANT -1/23322

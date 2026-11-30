@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+.venv/
+check_ame1326
+# external reference data: never committed (see data/reference/README.md)
+data/reference/kitamura/

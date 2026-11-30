@@ -1,0 +1,32 @@
+{
+ "note": "Ising-edge families psi(t) = exp(i t Z_i Z_j) psi_0, Z_i = (-1)^{x_i} on the binary digit of site i (local label z = 3x + y, sites zero-based). base is a record id in data/ame_9_6.jsonl.",
+ "families": [
+  {
+   "id": "F1",
+   "base": "N9_s0507_i009",
+   "pair": [
+    4,
+    8
+   ],
+   "found_by": "LU2 tangent analysis (blind_09)"
+  },
+  {
+   "id": "F2",
+   "base": "N9_s1101_i011",
+   "pair": [
+    0,
+    7
+   ],
+   "found_by": "free-direction screen 2026-11-09"
+  },
+  {
+   "id": "F3",
+   "base": "N9_s1106_i022",
+   "pair": [
+    1,
+    2
+   ],
+   "found_by": "free-direction screen 2026-11-09"
+  }
+ ]
+}

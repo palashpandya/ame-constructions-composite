@@ -1,0 +1,4942 @@
+{
+ "states": [
+  {
+   "n_blocks": 9842,
+   "real_dim_covered": 20155392,
+   "kernel_real_dim": 316,
+   "kernel_real_dim_modp_upper": 316,
+   "lu_real_dim_by_blocks": 316,
+   "id": "N9_s0507_i000",
+   "N": 9,
+   "recheck": {
+    "primes": [
+     1000003
+    ],
+    "blocks": [],
+    "kernel_real_dim_upper_best": 316
+   },
+   "evidence": "summary_only",
+   "matrix_sha256": "142c45948bc27586797dd5bfc1b2b69e3937c4928e5257371c46fdc01bd4ce48"
+  },
+  {
+   "n_blocks": 9842,
+   "real_dim_covered": 20155392,
+   "kernel_real_dim": 316,
+   "kernel_real_dim_modp_upper": 322,
+   "lu_real_dim_by_blocks": 316,
+   "id": "N9_s0507_i001",
+   "N": 9,
+   "recheck": {
+    "primes": [
+     1000003,
+     999979,
+     999961
+    ],
+    "blocks": [
+     {
+      "k": 1001,
+      "self_conj": false,
+      "nullity_upper": {
+       "1000003": 1,
+       "999979": 0,
+       "999961": 0
+      },
+      "best_upper": 0
+     },
+     {
+      "k": 6890,
+      "self_conj": false,
+      "nullity_upper": {
+       "1000003": 1,
+       "999979": 0,
+       "999961": 0
+      },
+      "best_upper": 0
+     },
+     {
+      "k": 7953,
+      "self_conj": false,
+      "nullity_upper": {
+       "1000003": 1,
+       "999979": 0,
+       "999961": 0
+      },
+      "best_upper": 0
+     }
+    ],
+    "kernel_real_dim_upper_best": 316
+   },
+   "evidence": "summary_only",
+   "matrix_sha256": "05a97f5492c1d52723db6d602e440a60cd2546509e732443945e5620dfb5d515"
+  },
+  {
+   "n_blocks": 9842,
+   "real_dim_covered": 20155392,
+   "kernel_real_dim": 316,
+   "kernel_real_dim_modp_upper": 316,
+   "lu_real_dim_by_blocks": 316,
+   "id": "N9_s0507_i002",
+   "N": 9,
+   "recheck": {
+    "primes": [
+     1000003
+    ],
+    "blocks": [],
+    "kernel_real_dim_upper_best": 316
+   },
+   "evidence": "summary_only",
+   "matrix_sha256": "1ca9fc8859eafeeccee7914a984a1e642883e0ed22bfeb9b4b1be2dd24e1ddb7"
+  },
+  {
+   "n_blocks": 9842,
+   "real_dim_covered": 20155392,
+   "kernel_real_dim": 316,
+   "kernel_real_dim_modp_upper": 318,
+   "lu_real_dim_by_blocks": 316,
+   "id": "N9_s0507_i003",
+   "N": 9,
+   "recheck": {
+    "primes": [
+     1000003,
+     999979,
+     999961
+    ],
+    "blocks": [
+     {
+      "k": 11968,
+      "self_conj": false,
+      "nullity_upper": {
+       "1000003": 1,
+       "999979": 0,
+       "999961": 0
+      },
+      "best_upper": 0
+     }
+    ],
+    "kernel_real_dim_upper_best": 316
+   },
+   "evidence": "summary_only",
+   "matrix_sha256": "52f11c3655165a9ecc076ff19d6b42f1612aff9fe963a7d2f161ee0b47e68267"
+  },
+  {
+   "n_blocks": 9842,
+   "real_dim_covered": 20155392,
+   "kernel_real_dim": 316,
+   "kernel_real_dim_modp_upper": 318,
+   "lu_real_dim_by_blocks": 316,
+   "id": "N9_s0507_i004",
+   "N": 9,
+   "recheck": {
+    "primes": [
+     1000003,
+     999979,
+     999961
+    ],
+    "blocks": [
+     {
+      "k": 6750,
+      "self_conj": false,
+      "nullity_upper": {
+       "1000003": 1,
+       "999979": 0,
+       "999961": 0
+      },
+      "best_upper": 0
+     }
+    ],
+    "kernel_real_dim_upper_best": 316
+   },
+   "evidence": "complete_rank_transcript",
+   "matrix_sha256": "6caaa3ff2be3b1954698061ac949c07349369b72d1ad4158d7b9ede7c71be04a"
+  },
+  {
+   "n_blocks": 9842,
+   "real_dim_covered": 20155392,
+   "kernel_real_dim": 316,
+   "kernel_real_dim_modp_upper": 316,
+   "lu_real_dim_by_blocks": 316,
+   "id": "N9_s0507_i005",
+   "N": 9,
+   "recheck": {
+    "primes": [
+     1000003,
+     999979,
+     999961
+    ],
+    "blocks": [],
+    "kernel_real_dim_upper_best": 316
+   },
+   "evidence": "complete_rank_transcript",
+   "matrix_sha256": "75649186b9fb2f39744132bf8c59ff7bfeacd76a341e69e8cc1c2df3142733f7"
+  },
+  {
+   "n_blocks": 9842,
+   "real_dim_covered": 20155392,
+   "kernel_real_dim": 316,
+   "kernel_real_dim_modp_upper": 318,
+   "lu_real_dim_by_blocks": 316,
+   "id": "N9_s0507_i006",
+   "N": 9,
+   "recheck": {
+    "primes": [
+     1000003,
+     999979,
+     999961
+    ],
+    "blocks": [
+     {
+      "k": 8710,
+      "self_conj": false,
+      "nullity_upper": {
+       "1000003": 1,
+       "999979": 0,
+       "999961": 0
+      },
+      "best_upper": 0
+     }
+    ],
+    "kernel_real_dim_upper_best": 316
+   },
+   "evidence": "complete_rank_transcript",
+   "matrix_sha256": "d4e162a3527ac9f852337c293a1fdb49364747c51b4fd2d535b038213df6c5dc"
+  },
+  {
+   "n_blocks": 9842,
+   "real_dim_covered": 20155392,
+   "kernel_real_dim": 316,
+   "kernel_real_dim_modp_upper": 316,
+   "lu_real_dim_by_blocks": 316,
+   "id": "N9_s0507_i007",
+   "N": 9,
+   "recheck": {
+    "primes": [
+     1000003,
+     999979,
+     999961
+    ],
+    "blocks": [],
+    "kernel_real_dim_upper_best": 316
+   },
+   "evidence": "complete_rank_transcript",
+   "matrix_sha256": "fac9947189b9fcfc3ac2fa19933d0d4412c3b46eb06b9ada1781134b1ecaafce"
+  },
+  {
+   "n_blocks": 9842,
+   "real_dim_covered": 20155392,
+   "kernel_real_dim": 316,
+   "kernel_real_dim_modp_upper": 318,
+   "lu_real_dim_by_blocks": 316,
+   "id": "N9_s0507_i008",
+   "N": 9,
+   "recheck": {
+    "primes": [
+     1000003,
+     999979,
+     999961
+    ],
+    "blocks": [
+     {
+      "k": 10088,
+      "self_conj": false,
+      "nullity_upper": {
+       "1000003": 1,
+       "999979": 0,
+       "999961": 0
+      },
+      "best_upper": 0
+     }
+    ],
+    "kernel_real_dim_upper_best": 316
+   },
+   "evidence": "complete_rank_transcript",
+   "matrix_sha256": "eb52709adca0ef606e788e72dcc184d24a42df81d95b44a940eb10ddd12cef6e"
+  },
+  {
+   "n_blocks": 9842,
+   "real_dim_covered": 20155392,
+   "kernel_real_dim": 317,
+   "kernel_real_dim_modp_upper": 317,
+   "lu_real_dim_by_blocks": 316,
+   "id": "N9_s0507_i009",
+   "N": 9,
+   "recheck": {
+    "primes": [
+     1000003
+    ],
+    "blocks": [],
+    "kernel_real_dim_upper_best": 317
+   },
+   "evidence": "summary_only",
+   "matrix_sha256": "d28b18695145a7d16a295e490c0672a3bd7626d062f4e81ff9a37d872b976540"
+  },
+  {
+   "n_blocks": 9842,
+   "real_dim_covered": 20155392,
+   "kernel_real_dim": 316,
+   "kernel_real_dim_modp_upper": 316,
+   "lu_real_dim_by_blocks": 316,
+   "id": "N9_s0507_i010",
+   "N": 9,
+   "recheck": {
+    "primes": [
+     1000003,
+     999979,
+     999961
+    ],
+    "blocks": [],
+    "kernel_real_dim_upper_best": 316
+   },
+   "evidence": "complete_rank_transcript",
+   "matrix_sha256": "eb7a283a439951272dfe947de83c6ac822e3056521beeb0702354ca562809158"
+  },
+  {
+   "n_blocks": 9842,
+   "real_dim_covered": 20155392,
+   "kernel_real_dim": 316,
+   "kernel_real_dim_modp_upper": 318,
+   "lu_real_dim_by_blocks": 316,
+   "id": "N9_s0507_i012",
+   "N": 9,
+   "recheck": {
+    "primes": [
+     1000003,
+     999979,
+     999961
+    ],
+    "blocks": [
+     {
+      "k": 3266,
+      "self_conj": false,
+      "nullity_upper": {
+       "1000003": 1,
+       "999979": 0,
+       "999961": 0
+      },
+      "best_upper": 0
+     }
+    ],
+    "kernel_real_dim_upper_best": 316
+   },
+   "evidence": "complete_rank_transcript",
+   "matrix_sha256": "08266f004e86876e49f7fa692c1ae79180ab0972d8e428921c3db2b2fdbf29c5"
+  },
+  {
+   "n_blocks": 9842,
+   "real_dim_covered": 20155392,
+   "kernel_real_dim": 316,
+   "kernel_real_dim_modp_upper": 316,
+   "lu_real_dim_by_blocks": 316,
+   "id": "N9_s0507_i013",
+   "N": 9,
+   "recheck": {
+    "primes": [
+     1000003,
+     999979,
+     999961
+    ],
+    "blocks": [],
+    "kernel_real_dim_upper_best": 316
+   },
+   "evidence": "complete_rank_transcript",
+   "matrix_sha256": "75cdbe8904e8a6c01466601ae51015f16867fd9a062fc82d207382601a34ca1c"
+  },
+  {
+   "n_blocks": 9842,
+   "real_dim_covered": 20155392,
+   "kernel_real_dim": 316,
+   "kernel_real_dim_modp_upper": 316,
+   "lu_real_dim_by_blocks": 316,
+   "id": "N9_s0507_i014",
+   "N": 9,
+   "recheck": {
+    "primes": [
+     1000003,
+     999979,
+     999961
+    ],
+    "blocks": [],
+    "kernel_real_dim_upper_best": 316
+   },
+   "evidence": "complete_rank_transcript",
+   "matrix_sha256": "9c5c21441744d4665e305dc59643452b66d09ce1e86c4a2211b7ce357491422c"
+  },
+  {
+   "n_blocks": 9842,
+   "real_dim_covered": 20155392,
+   "kernel_real_dim": 316,
+   "kernel_real_dim_modp_upper": 316,
+   "lu_real_dim_by_blocks": 316,
+   "id": "N9_s0507_i015",
+   "N": 9,
+   "recheck": {
+    "primes": [
+     1000003,
+     999979,
+     999961
+    ],
+    "blocks": [],
+    "kernel_real_dim_upper_best": 316
+   },
+   "evidence": "complete_rank_transcript",
+   "matrix_sha256": "c6348efa84b52c09b11f363e1a7b63a5b356e04e7edbb24484957a11443662d1"
+  },
+  {
+   "n_blocks": 9842,
+   "real_dim_covered": 20155392,
+   "kernel_real_dim": 316,
+   "kernel_real_dim_modp_upper": 318,
+   "lu_real_dim_by_blocks": 316,
+   "id": "N9_s0507_i016",
+   "N": 9,
+   "recheck": {
+    "primes": [
+     1000003,
+     999979,
+     999961
+    ],
+    "blocks": [
+     {
+      "k": 9173,
+      "self_conj": false,
+      "nullity_upper": {
+       "1000003": 1,
+       "999979": 0,
+       "999961": 0
+      },
+      "best_upper": 0
+     }
+    ],
+    "kernel_real_dim_upper_best": 316
+   },
+   "evidence": "complete_rank_transcript",
+   "matrix_sha256": "75e1009321a92602f82890212fe42a0ff248726789b16c72f6e32cde9efb1c2c"
+  },
+  {
+   "n_blocks": 9842,
+   "real_dim_covered": 20155392,
+   "kernel_real_dim": 316,
+   "kernel_real_dim_modp_upper": 316,
+   "lu_real_dim_by_blocks": 316,
+   "id": "N9_s0507_i017",
+   "N": 9,
+   "recheck": {
+    "primes": [
+     1000003,
+     999979,
+     999961
+    ],
+    "blocks": [],
+    "kernel_real_dim_upper_best": 316
+   },
+   "evidence": "complete_rank_transcript",
+   "matrix_sha256": "c7d830d3687961f2408ed11ea2094a28bebfeb6812dbbeacf551d0c8ade1ebb2"
+  },
+  {
+   "n_blocks": 9842,
+   "real_dim_covered": 20155392,
+   "kernel_real_dim": 316,
+   "kernel_real_dim_modp_upper": 316,
+   "lu_real_dim_by_blocks": 316,
+   "id": "N9_s0507_i018",
+   "N": 9,
+   "recheck": {
+    "primes": [
+     1000003,
+     999979,
+     999961
+    ],
+    "blocks": [],
+    "kernel_real_dim_upper_best": 316
+   },
+   "evidence": "complete_rank_transcript",
+   "matrix_sha256": "e1eb73df533f270e65ff459672cff71b65c6aa2a6620b5661d7e24578928787b"
+  },
+  {
+   "n_blocks": 9842,
+   "real_dim_covered": 20155392,
+   "kernel_real_dim": 316,
+   "kernel_real_dim_modp_upper": 316,
+   "lu_real_dim_by_blocks": 316,
+   "id": "N9_s0507_i019",
+   "N": 9,
+   "recheck": {
+    "primes": [
+     1000003,
+     999979,
+     999961
+    ],
+    "blocks": [],
+    "kernel_real_dim_upper_best": 316
+   },
+   "evidence": "summary_only",
+   "matrix_sha256": "6aaa16c3f11452ff343195a18c7eb95a6314fa0b59a118b7d01caacbc80fa740"
+  },
+  {
+   "n_blocks": 9842,
+   "real_dim_covered": 20155392,
+   "kernel_real_dim": 316,
+   "kernel_real_dim_modp_upper": 316,
+   "lu_real_dim_by_blocks": 316,
+   "id": "N9_s1101_i000",
+   "N": 9,
+   "recheck": {
+    "primes": [
+     1000003,
+     999979,
+     999961
+    ],
+    "blocks": [],
+    "kernel_real_dim_upper_best": 316
+   },
+   "evidence": "summary_only",
+   "matrix_sha256": "b53c0e573bef5d62e86fdeb61f7da94661824d8be1747357df2c4676b238bd4d"
+  },
+  {
+   "n_blocks": 9842,
+   "real_dim_covered": 20155392,
+   "kernel_real_dim": 316,
+   "kernel_real_dim_modp_upper": 316,
+   "lu_real_dim_by_blocks": 316,
+   "id": "N9_s1101_i001",
+   "N": 9,
+   "recheck": {
+    "primes": [
+     1000003,
+     999979,
+     999961
+    ],
+    "blocks": [],
+    "kernel_real_dim_upper_best": 316
+   },
+   "evidence": "complete_rank_transcript",
+   "matrix_sha256": "9da8da5ab8e42c16303b2fa8649c5452042cbf26f60b28613a6c92721bc6b24e"
+  },
+  {
+   "n_blocks": 9842,
+   "real_dim_covered": 20155392,
+   "kernel_real_dim": 316,
+   "kernel_real_dim_modp_upper": 316,
+   "lu_real_dim_by_blocks": 316,
+   "id": "N9_s1101_i002",
+   "N": 9,
+   "recheck": {
+    "primes": [
+     1000003,
+     999979,
+     999961
+    ],
+    "blocks": [],
+    "kernel_real_dim_upper_best": 316
+   },
+   "evidence": "complete_rank_transcript",
+   "matrix_sha256": "840e2ab3c132d3452ce2d05631071ad5f79451d311cdc6cf26c804b7374893c5"
+  },
+  {
+   "n_blocks": 9842,
+   "real_dim_covered": 20155392,
+   "kernel_real_dim": 316,
+   "kernel_real_dim_modp_upper": 316,
+   "lu_real_dim_by_blocks": 316,
+   "id": "N9_s1101_i003",
+   "N": 9,
+   "recheck": {
+    "primes": [
+     1000003,
+     999979,
+     999961
+    ],
+    "blocks": [],
+    "kernel_real_dim_upper_best": 316
+   },
+   "evidence": "complete_rank_transcript",
+   "matrix_sha256": "8c645dc32824051fff1f28cea78b00be1048bf65d6e6c55083bdf1cf77821237"
+  },
+  {
+   "n_blocks": 9842,
+   "real_dim_covered": 20155392,
+   "kernel_real_dim": 316,
+   "kernel_real_dim_modp_upper": 318,
+   "lu_real_dim_by_blocks": 316,
+   "id": "N9_s1101_i004",
+   "N": 9,
+   "recheck": {
+    "primes": [
+     1000003,
+     999979,
+     999961
+    ],
+    "blocks": [
+     {
+      "k": 10920,
+      "self_conj": false,
+      "nullity_upper": {
+       "1000003": 1,
+       "999979": 0,
+       "999961": 0
+      },
+      "best_upper": 0
+     }
+    ],
+    "kernel_real_dim_upper_best": 316
+   },
+   "evidence": "complete_rank_transcript",
+   "matrix_sha256": "a68edb1273aa30eae681c5b9780f72dac04536f1aaf536d09bdd1b1c8c50929d"
+  },
+  {
+   "n_blocks": 9842,
+   "real_dim_covered": 20155392,
+   "kernel_real_dim": 316,
+   "kernel_real_dim_modp_upper": 318,
+   "lu_real_dim_by_blocks": 316,
+   "id": "N9_s1101_i005",
+   "N": 9,
+   "recheck": {
+    "primes": [
+     1000003,
+     999979,
+     999961
+    ],
+    "blocks": [
+     {
+      "k": 7173,
+      "self_conj": false,
+      "nullity_upper": {
+       "1000003": 1,
+       "999979": 0,
+       "999961": 0
+      },
+      "best_upper": 0
+     }
+    ],
+    "kernel_real_dim_upper_best": 316
+   },
+   "evidence": "complete_rank_transcript",
+   "matrix_sha256": "24487e2bbbfc7618763aeb52b4a6822c24717ea5e90d3d7eb351211382c8d486"
+  },
+  {
+   "n_blocks": 9842,
+   "real_dim_covered": 20155392,
+   "kernel_real_dim": 316,
+   "kernel_real_dim_modp_upper": 316,
+   "lu_real_dim_by_blocks": 316,
+   "id": "N9_s1101_i006",
+   "N": 9,
+   "recheck": {
+    "primes": [
+     1000003,
+     999979,
+     999961
+    ],
+    "blocks": [],
+    "kernel_real_dim_upper_best": 316
+   },
+   "evidence": "complete_rank_transcript",
+   "matrix_sha256": "a0cde8365b2655def0e2647f7f84f3d5f255ffad90d9fa9b5dc9d8056322bc3b"
+  },
+  {
+   "n_blocks": 9842,
+   "real_dim_covered": 20155392,
+   "kernel_real_dim": 316,
+   "kernel_real_dim_modp_upper": 316,
+   "lu_real_dim_by_blocks": 316,
+   "id": "N9_s1101_i007",
+   "N": 9,
+   "recheck": {
+    "primes": [
+     1000003,
+     999979,
+     999961
+    ],
+    "blocks": [],
+    "kernel_real_dim_upper_best": 316
+   },
+   "evidence": "complete_rank_transcript",
+   "matrix_sha256": "8f34fea61d92f9f04d5aad1b8cea595f875af1f3ef46881f6ef7f16605aa1894"
+  },
+  {
+   "n_blocks": 9842,
+   "real_dim_covered": 20155392,
+   "kernel_real_dim": 316,
+   "kernel_real_dim_modp_upper": 318,
+   "lu_real_dim_by_blocks": 316,
+   "id": "N9_s1101_i008",
+   "N": 9,
+   "recheck": {
+    "primes": [
+     1000003,
+     999979,
+     999961
+    ],
+    "blocks": [
+     {
+      "k": 10636,
+      "self_conj": false,
+      "nullity_upper": {
+       "1000003": 1,
+       "999979": 0,
+       "999961": 0
+      },
+      "best_upper": 0
+     }
+    ],
+    "kernel_real_dim_upper_best": 316
+   },
+   "evidence": "complete_rank_transcript",
+   "matrix_sha256": "bc8124023a55d0794a4a6ee1a7ccd3f9bdfe2a05ae15b872d963337fd970ea47"
+  },
+  {
+   "n_blocks": 9842,
+   "real_dim_covered": 20155392,
+   "kernel_real_dim": 316,
+   "kernel_real_dim_modp_upper": 316,
+   "lu_real_dim_by_blocks": 316,
+   "id": "N9_s1101_i009",
+   "N": 9,
+   "recheck": {
+    "primes": [
+     1000003,
+     999979,
+     999961
+    ],
+    "blocks": [],
+    "kernel_real_dim_upper_best": 316
+   },
+   "evidence": "complete_rank_transcript",
+   "matrix_sha256": "fb438611b6ae1a151d4e380bc697814387cf5e843acf8096dac44907f2ede9c1"
+  },
+  {
+   "n_blocks": 9842,
+   "real_dim_covered": 20155392,
+   "kernel_real_dim": 316,
+   "kernel_real_dim_modp_upper": 316,
+   "lu_real_dim_by_blocks": 316,
+   "id": "N9_s1101_i010",
+   "N": 9,
+   "recheck": {
+    "primes": [
+     1000003,
+     999979,
+     999961
+    ],
+    "blocks": [],
+    "kernel_real_dim_upper_best": 316
+   },
+   "evidence": "complete_rank_transcript",
+   "matrix_sha256": "1d7fa97de4c8b1df91131d21967f0c57e0527165f0f352272fdda8a8a31860a1"
+  },
+  {
+   "n_blocks": 9842,
+   "real_dim_covered": 20155392,
+   "kernel_real_dim": 317,
+   "kernel_real_dim_modp_upper": 317,
+   "lu_real_dim_by_blocks": 316,
+   "id": "N9_s1101_i011",
+   "N": 9,
+   "recheck": {
+    "primes": [
+     1000003,
+     999979,
+     999961
+    ],
+    "blocks": [],
+    "kernel_real_dim_upper_best": 317
+   },
+   "evidence": "summary_only",
+   "matrix_sha256": "ea1379a8763fede146cfdc81db6f117fa38ed14eb64bcdd86eb3ad80e3d5b5e3"
+  },
+  {
+   "n_blocks": 9842,
+   "real_dim_covered": 20155392,
+   "kernel_real_dim": 316,
+   "kernel_real_dim_modp_upper": 316,
+   "lu_real_dim_by_blocks": 316,
+   "id": "N9_s1101_i012",
+   "N": 9,
+   "recheck": {
+    "primes": [
+     1000003,
+     999979,
+     999961
+    ],
+    "blocks": [],
+    "kernel_real_dim_upper_best": 316
+   },
+   "evidence": "complete_rank_transcript",
+   "matrix_sha256": "734f2825cf11b5a0ac96894d0a89e761fb65ea9c0e423a0546afc408e1a9fd02"
+  },
+  {
+   "n_blocks": 9842,
+   "real_dim_covered": 20155392,
+   "kernel_real_dim": 316,
+   "kernel_real_dim_modp_upper": 316,
+   "lu_real_dim_by_blocks": 316,
+   "id": "N9_s1101_i013",
+   "N": 9,
+   "recheck": {
+    "primes": [
+     1000003,
+     999979,
+     999961
+    ],
+    "blocks": [],
+    "kernel_real_dim_upper_best": 316
+   },
+   "evidence": "complete_rank_transcript",
+   "matrix_sha256": "d69d40eada7a2f46da918f38aecfd24426ffe3de193d4d7839b9ee6557aaf22c"
+  },
+  {
+   "n_blocks": 9842,
+   "real_dim_covered": 20155392,
+   "kernel_real_dim": 316,
+   "kernel_real_dim_modp_upper": 318,
+   "lu_real_dim_by_blocks": 316,
+   "id": "N9_s1101_i014",
+   "N": 9,
+   "recheck": {
+    "primes": [
+     1000003,
+     999979,
+     999961
+    ],
+    "blocks": [
+     {
+      "k": 2662,
+      "self_conj": false,
+      "nullity_upper": {
+       "1000003": 1,
+       "999979": 0,
+       "999961": 0
+      },
+      "best_upper": 0
+     }
+    ],
+    "kernel_real_dim_upper_best": 316
+   },
+   "evidence": "complete_rank_transcript",
+   "matrix_sha256": "658a2678ca4753a7c09a8bd21a8bdfcfbc63fd25f67766589145ce50643af982"
+  },
+  {
+   "n_blocks": 9842,
+   "real_dim_covered": 20155392,
+   "kernel_real_dim": 316,
+   "kernel_real_dim_modp_upper": 318,
+   "lu_real_dim_by_blocks": 316,
+   "id": "N9_s1101_i016",
+   "N": 9,
+   "recheck": {
+    "primes": [
+     1000003,
+     999979,
+     999961
+    ],
+    "blocks": [
+     {
+      "k": 12184,
+      "self_conj": false,
+      "nullity_upper": {
+       "1000003": 1,
+       "999979": 0,
+       "999961": 0
+      },
+      "best_upper": 0
+     }
+    ],
+    "kernel_real_dim_upper_best": 316
+   },
+   "evidence": "complete_rank_transcript",
+   "matrix_sha256": "cfe5bc6fcfcd4726e1f07819d1de88b6e56585c1ef577ef0652763713e1e51c2"
+  },
+  {
+   "n_blocks": 9842,
+   "real_dim_covered": 20155392,
+   "kernel_real_dim": 316,
+   "kernel_real_dim_modp_upper": 318,
+   "lu_real_dim_by_blocks": 316,
+   "id": "N9_s1101_i017",
+   "N": 9,
+   "recheck": {
+    "primes": [
+     1000003,
+     999979,
+     999961
+    ],
+    "blocks": [
+     {
+      "k": 2404,
+      "self_conj": false,
+      "nullity_upper": {
+       "1000003": 1,
+       "999979": 0,
+       "999961": 0
+      },
+      "best_upper": 0
+     }
+    ],
+    "kernel_real_dim_upper_best": 316
+   },
+   "evidence": "complete_rank_transcript",
+   "matrix_sha256": "37a3b12d391567b685182b2be77e3e12d1f973fb1c961751e2c798eb8dfb9059"
+  },
+  {
+   "n_blocks": 9842,
+   "real_dim_covered": 20155392,
+   "kernel_real_dim": 316,
+   "kernel_real_dim_modp_upper": 316,
+   "lu_real_dim_by_blocks": 316,
+   "id": "N9_s1101_i018",
+   "N": 9,
+   "recheck": {
+    "primes": [
+     1000003,
+     999979,
+     999961
+    ],
+    "blocks": [],
+    "kernel_real_dim_upper_best": 316
+   },
+   "evidence": "complete_rank_transcript",
+   "matrix_sha256": "5f0c2f9842c8e7966bc62e3576a14199dc0cc78dab89822014d2b9bf568820c0"
+  },
+  {
+   "n_blocks": 9842,
+   "real_dim_covered": 20155392,
+   "kernel_real_dim": 316,
+   "kernel_real_dim_modp_upper": 318,
+   "lu_real_dim_by_blocks": 316,
+   "id": "N9_s1101_i019",
+   "N": 9,
+   "recheck": {
+    "primes": [
+     1000003,
+     999979,
+     999961
+    ],
+    "blocks": [
+     {
+      "k": 1262,
+      "self_conj": false,
+      "nullity_upper": {
+       "1000003": 1,
+       "999979": 0,
+       "999961": 0
+      },
+      "best_upper": 0
+     }
+    ],
+    "kernel_real_dim_upper_best": 316
+   },
+   "evidence": "complete_rank_transcript",
+   "matrix_sha256": "19852e73c57258c866ed67f56115561b05aa6455c8d13303b28de76921dd54e9"
+  },
+  {
+   "n_blocks": 9842,
+   "real_dim_covered": 20155392,
+   "kernel_real_dim": 316,
+   "kernel_real_dim_modp_upper": 316,
+   "lu_real_dim_by_blocks": 316,
+   "id": "N9_s1101_i020",
+   "N": 9,
+   "recheck": {
+    "primes": [
+     1000003,
+     999979,
+     999961
+    ],
+    "blocks": [],
+    "kernel_real_dim_upper_best": 316
+   },
+   "evidence": "complete_rank_transcript",
+   "matrix_sha256": "e3b2fef33aeb1cffe6f2ff4e3e4027d800a6bf71a9ececf39cbca7d5ce58f899"
+  },
+  {
+   "n_blocks": 9842,
+   "real_dim_covered": 20155392,
+   "kernel_real_dim": 316,
+   "kernel_real_dim_modp_upper": 316,
+   "lu_real_dim_by_blocks": 316,
+   "id": "N9_s1101_i022",
+   "N": 9,
+   "recheck": {
+    "primes": [
+     1000003,
+     999979,
+     999961
+    ],
+    "blocks": [],
+    "kernel_real_dim_upper_best": 316
+   },
+   "evidence": "complete_rank_transcript",
+   "matrix_sha256": "bff0ba4fc72873852bc420bf3a7ad1b8bcdfe500929a5275555e06ed62c44d8d"
+  },
+  {
+   "n_blocks": 9842,
+   "real_dim_covered": 20155392,
+   "kernel_real_dim": 316,
+   "kernel_real_dim_modp_upper": 316,
+   "lu_real_dim_by_blocks": 316,
+   "id": "N9_s1101_i023",
+   "N": 9,
+   "recheck": {
+    "primes": [
+     1000003,
+     999979,
+     999961
+    ],
+    "blocks": [],
+    "kernel_real_dim_upper_best": 316
+   },
+   "evidence": "complete_rank_transcript",
+   "matrix_sha256": "f2bc1cbc27a2c27db4ca5a48cfafc3d0ca3381910900591ca0cd0247c1ca5076"
+  },
+  {
+   "n_blocks": 9842,
+   "real_dim_covered": 20155392,
+   "kernel_real_dim": 316,
+   "kernel_real_dim_modp_upper": 316,
+   "lu_real_dim_by_blocks": 316,
+   "id": "N9_s1101_i024",
+   "N": 9,
+   "recheck": {
+    "primes": [
+     1000003,
+     999979,
+     999961
+    ],
+    "blocks": [],
+    "kernel_real_dim_upper_best": 316
+   },
+   "evidence": "summary_only",
+   "matrix_sha256": "1015db7c9f413ec11ae6c787665dd3375d56977802382e2522c75b35d81ec5d6"
+  },
+  {
+   "n_blocks": 9842,
+   "real_dim_covered": 20155392,
+   "kernel_real_dim": 316,
+   "kernel_real_dim_modp_upper": 316,
+   "lu_real_dim_by_blocks": 316,
+   "id": "N9_s1102_i000",
+   "N": 9,
+   "recheck": {
+    "primes": [
+     1000003,
+     999979,
+     999961
+    ],
+    "blocks": [],
+    "kernel_real_dim_upper_best": 316
+   },
+   "evidence": "summary_only",
+   "matrix_sha256": "fdd41a5e99d977d75193b7735202ba1b843d0efe05d0ef21d04139ef603d38ea"
+  },
+  {
+   "n_blocks": 9842,
+   "real_dim_covered": 20155392,
+   "kernel_real_dim": 316,
+   "kernel_real_dim_modp_upper": 316,
+   "lu_real_dim_by_blocks": 316,
+   "id": "N9_s1102_i001",
+   "N": 9,
+   "recheck": {
+    "primes": [
+     1000003,
+     999979,
+     999961
+    ],
+    "blocks": [],
+    "kernel_real_dim_upper_best": 316
+   },
+   "evidence": "complete_rank_transcript",
+   "matrix_sha256": "e7d999c3c6248065660e2e9873a51394f0207cdfa435d93be2dd9419cddf5854"
+  },
+  {
+   "n_blocks": 9842,
+   "real_dim_covered": 20155392,
+   "kernel_real_dim": 316,
+   "kernel_real_dim_modp_upper": 316,
+   "lu_real_dim_by_blocks": 316,
+   "id": "N9_s1102_i002",
+   "N": 9,
+   "recheck": {
+    "primes": [
+     1000003,
+     999979,
+     999961
+    ],
+    "blocks": [],
+    "kernel_real_dim_upper_best": 316
+   },
+   "evidence": "complete_rank_transcript",
+   "matrix_sha256": "2e177a3fb6911b1aec9f51dc2f4dc9f21f69f37e4e2d4d5e1709dc13a4e38d34"
+  },
+  {
+   "n_blocks": 9842,
+   "real_dim_covered": 20155392,
+   "kernel_real_dim": 316,
+   "kernel_real_dim_modp_upper": 316,
+   "lu_real_dim_by_blocks": 316,
+   "id": "N9_s1102_i004",
+   "N": 9,
+   "recheck": {
+    "primes": [
+     1000003,
+     999979,
+     999961
+    ],
+    "blocks": [],
+    "kernel_real_dim_upper_best": 316
+   },
+   "evidence": "complete_rank_transcript",
+   "matrix_sha256": "60c381bdd3214fdede5ebb5452dc2eae7b4fbfff06a514e9c4b9941892881814"
+  },
+  {
+   "n_blocks": 9842,
+   "real_dim_covered": 20155392,
+   "kernel_real_dim": 316,
+   "kernel_real_dim_modp_upper": 316,
+   "lu_real_dim_by_blocks": 316,
+   "id": "N9_s1102_i005",
+   "N": 9,
+   "recheck": {
+    "primes": [
+     1000003,
+     999979,
+     999961
+    ],
+    "blocks": [],
+    "kernel_real_dim_upper_best": 316
+   },
+   "evidence": "complete_rank_transcript",
+   "matrix_sha256": "e050e40bbb20d5e8e90ecfc0246fde994effe202df08cf9f9942c4dddba1213a"
+  },
+  {
+   "n_blocks": 9842,
+   "real_dim_covered": 20155392,
+   "kernel_real_dim": 316,
+   "kernel_real_dim_modp_upper": 316,
+   "lu_real_dim_by_blocks": 316,
+   "id": "N9_s1102_i006",
+   "N": 9,
+   "recheck": {
+    "primes": [
+     1000003,
+     999979,
+     999961
+    ],
+    "blocks": [],
+    "kernel_real_dim_upper_best": 316
+   },
+   "evidence": "complete_rank_transcript",
+   "matrix_sha256": "421921618d0d467533bff85c925b7df2563e9f58c96d0cbe200fe6d5f45e566f"
+  },
+  {
+   "n_blocks": 9842,
+   "real_dim_covered": 20155392,
+   "kernel_real_dim": 316,
+   "kernel_real_dim_modp_upper": 316,
+   "lu_real_dim_by_blocks": 316,
+   "id": "N9_s1102_i007",
+   "N": 9,
+   "recheck": {
+    "primes": [
+     1000003,
+     999979,
+     999961
+    ],
+    "blocks": [],
+    "kernel_real_dim_upper_best": 316
+   },
+   "evidence": "complete_rank_transcript",
+   "matrix_sha256": "27b655f90577ab6f908a09ecd15d78ff31d7172d9b7298ec3f8c01d418ab005c"
+  },
+  {
+   "n_blocks": 9842,
+   "real_dim_covered": 20155392,
+   "kernel_real_dim": 316,
+   "kernel_real_dim_modp_upper": 316,
+   "lu_real_dim_by_blocks": 316,
+   "id": "N9_s1102_i008",
+   "N": 9,
+   "recheck": {
+    "primes": [
+     1000003,
+     999979,
+     999961
+    ],
+    "blocks": [],
+    "kernel_real_dim_upper_best": 316
+   },
+   "evidence": "complete_rank_transcript",
+   "matrix_sha256": "a7f5aa87285e1ed6fa457aaa82858d19146b9fb12d5545bcc621e5dba5ebdc7d"
+  },
+  {
+   "n_blocks": 9842,
+   "real_dim_covered": 20155392,
+   "kernel_real_dim": 316,
+   "kernel_real_dim_modp_upper": 316,
+   "lu_real_dim_by_blocks": 316,
+   "id": "N9_s1102_i009",
+   "N": 9,
+   "recheck": {
+    "primes": [
+     1000003,
+     999979,
+     999961
+    ],
+    "blocks": [],
+    "kernel_real_dim_upper_best": 316
+   },
+   "evidence": "complete_rank_transcript",
+   "matrix_sha256": "e8740e6a48896b23ba32de009c18db8a28799576be88d6d88f5d52f96d0f4ed8"
+  },
+  {
+   "n_blocks": 9842,
+   "real_dim_covered": 20155392,
+   "kernel_real_dim": 316,
+   "kernel_real_dim_modp_upper": 316,
+   "lu_real_dim_by_blocks": 316,
+   "id": "N9_s1102_i010",
+   "N": 9,
+   "recheck": {
+    "primes": [
+     1000003,
+     999979,
+     999961
+    ],
+    "blocks": [],
+    "kernel_real_dim_upper_best": 316
+   },
+   "evidence": "complete_rank_transcript",
+   "matrix_sha256": "67e82c1673d91278aac1de55d90f57c3ecac029f8e38df1b2b55dfce3fd35b5c"
+  },
+  {
+   "n_blocks": 9842,
+   "real_dim_covered": 20155392,
+   "kernel_real_dim": 316,
+   "kernel_real_dim_modp_upper": 316,
+   "lu_real_dim_by_blocks": 316,
+   "id": "N9_s1102_i011",
+   "N": 9,
+   "recheck": {
+    "primes": [
+     1000003,
+     999979,
+     999961
+    ],
+    "blocks": [],
+    "kernel_real_dim_upper_best": 316
+   },
+   "evidence": "complete_rank_transcript",
+   "matrix_sha256": "78d867ba38a99a1c5ac432f13cff80f45c57f040669e04b0f67137c3c4dcff60"
+  },
+  {
+   "n_blocks": 9842,
+   "real_dim_covered": 20155392,
+   "kernel_real_dim": 316,
+   "kernel_real_dim_modp_upper": 316,
+   "lu_real_dim_by_blocks": 316,
+   "id": "N9_s1102_i012",
+   "N": 9,
+   "recheck": {
+    "primes": [
+     1000003,
+     999979,
+     999961
+    ],
+    "blocks": [],
+    "kernel_real_dim_upper_best": 316
+   },
+   "evidence": "complete_rank_transcript",
+   "matrix_sha256": "29e18cf27c228b0ecab10f2c92cc41ab5eb5dc14f1561b5e1ef90abb0bf895a2"
+  },
+  {
+   "n_blocks": 9842,
+   "real_dim_covered": 20155392,
+   "kernel_real_dim": 316,
+   "kernel_real_dim_modp_upper": 320,
+   "lu_real_dim_by_blocks": 316,
+   "id": "N9_s1102_i013",
+   "N": 9,
+   "recheck": {
+    "primes": [
+     1000003,
+     999979,
+     999961
+    ],
+    "blocks": [
+     {
+      "k": 2999,
+      "self_conj": false,
+      "nullity_upper": {
+       "1000003": 1,
+       "999979": 0,
+       "999961": 0
+      },
+      "best_upper": 0
+     },
+     {
+      "k": 7975,
+      "self_conj": false,
+      "nullity_upper": {
+       "1000003": 1,
+       "999979": 0,
+       "999961": 0
+      },
+      "best_upper": 0
+     }
+    ],
+    "kernel_real_dim_upper_best": 316
+   },
+   "evidence": "complete_rank_transcript",
+   "matrix_sha256": "071a5941883a59f481125e25d8c7576b3e619227dfb02bba907885bea8be3e34"
+  },
+  {
+   "n_blocks": 9842,
+   "real_dim_covered": 20155392,
+   "kernel_real_dim": 316,
+   "kernel_real_dim_modp_upper": 316,
+   "lu_real_dim_by_blocks": 316,
+   "id": "N9_s1102_i014",
+   "N": 9,
+   "recheck": {
+    "primes": [
+     1000003,
+     999979,
+     999961
+    ],
+    "blocks": [],
+    "kernel_real_dim_upper_best": 316
+   },
+   "evidence": "complete_rank_transcript",
+   "matrix_sha256": "46bbbc0535d4081ca37810253e71779136ae2973e31e547598c7d41ea91b3511"
+  },
+  {
+   "n_blocks": 9842,
+   "real_dim_covered": 20155392,
+   "kernel_real_dim": 316,
+   "kernel_real_dim_modp_upper": 316,
+   "lu_real_dim_by_blocks": 316,
+   "id": "N9_s1102_i015",
+   "N": 9,
+   "recheck": {
+    "primes": [
+     1000003,
+     999979,
+     999961
+    ],
+    "blocks": [],
+    "kernel_real_dim_upper_best": 316
+   },
+   "evidence": "complete_rank_transcript",
+   "matrix_sha256": "3c0ab41b8e9ec3b7f90aee23f364c62c11312b9f181fd27c84efd8ff8149bd39"
+  },
+  {
+   "n_blocks": 9842,
+   "real_dim_covered": 20155392,
+   "kernel_real_dim": 316,
+   "kernel_real_dim_modp_upper": 316,
+   "lu_real_dim_by_blocks": 316,
+   "id": "N9_s1102_i016",
+   "N": 9,
+   "recheck": {
+    "primes": [
+     1000003,
+     999979,
+     999961
+    ],
+    "blocks": [],
+    "kernel_real_dim_upper_best": 316
+   },
+   "evidence": "complete_rank_transcript",
+   "matrix_sha256": "9822c29cb5a925509d7df3c0d70478b65b7e3c87874c3a143abfb90fc2a3d88d"
+  },
+  {
+   "n_blocks": 9842,
+   "real_dim_covered": 20155392,
+   "kernel_real_dim": 316,
+   "kernel_real_dim_modp_upper": 318,
+   "lu_real_dim_by_blocks": 316,
+   "id": "N9_s1102_i017",
+   "N": 9,
+   "recheck": {
+    "primes": [
+     1000003,
+     999979,
+     999961
+    ],
+    "blocks": [
+     {
+      "k": 8290,
+      "self_conj": false,
+      "nullity_upper": {
+       "1000003": 1,
+       "999979": 0,
+       "999961": 0
+      },
+      "best_upper": 0
+     }
+    ],
+    "kernel_real_dim_upper_best": 316
+   },
+   "evidence": "complete_rank_transcript",
+   "matrix_sha256": "ca832ee3140ba362bf10a85d97ad638b528f1019559c6974f77dbfeebd16de56"
+  },
+  {
+   "n_blocks": 9842,
+   "real_dim_covered": 20155392,
+   "kernel_real_dim": 316,
+   "kernel_real_dim_modp_upper": 316,
+   "lu_real_dim_by_blocks": 316,
+   "id": "N9_s1102_i018",
+   "N": 9,
+   "recheck": {
+    "primes": [
+     1000003,
+     999979,
+     999961
+    ],
+    "blocks": [],
+    "kernel_real_dim_upper_best": 316
+   },
+   "evidence": "complete_rank_transcript",
+   "matrix_sha256": "0ce53b6d29e51a3b39b19943ea077ba60e46796d13bc449fe13ac0bb2e772ec4"
+  },
+  {
+   "n_blocks": 9842,
+   "real_dim_covered": 20155392,
+   "kernel_real_dim": 316,
+   "kernel_real_dim_modp_upper": 316,
+   "lu_real_dim_by_blocks": 316,
+   "id": "N9_s1102_i019",
+   "N": 9,
+   "recheck": {
+    "primes": [
+     1000003,
+     999979,
+     999961
+    ],
+    "blocks": [],
+    "kernel_real_dim_upper_best": 316
+   },
+   "evidence": "complete_rank_transcript",
+   "matrix_sha256": "25871ef2fedab64e185d5f8f67185de2a0307fdf644018e1febe1c61df041dae"
+  },
+  {
+   "n_blocks": 9842,
+   "real_dim_covered": 20155392,
+   "kernel_real_dim": 316,
+   "kernel_real_dim_modp_upper": 316,
+   "lu_real_dim_by_blocks": 316,
+   "id": "N9_s1102_i020",
+   "N": 9,
+   "recheck": {
+    "primes": [
+     1000003,
+     999979,
+     999961
+    ],
+    "blocks": [],
+    "kernel_real_dim_upper_best": 316
+   },
+   "evidence": "complete_rank_transcript",
+   "matrix_sha256": "d7ecf13a87414f9c1193f08e735e816b97af1204ef968b6b668bf7a0a18058e7"
+  },
+  {
+   "n_blocks": 9842,
+   "real_dim_covered": 20155392,
+   "kernel_real_dim": 316,
+   "kernel_real_dim_modp_upper": 316,
+   "lu_real_dim_by_blocks": 316,
+   "id": "N9_s1102_i021",
+   "N": 9,
+   "recheck": {
+    "primes": [
+     1000003,
+     999979,
+     999961
+    ],
+    "blocks": [],
+    "kernel_real_dim_upper_best": 316
+   },
+   "evidence": "complete_rank_transcript",
+   "matrix_sha256": "f9b6f99434b4f5b34be9f920678c37e4f46f6f15acf012f942c76cc4e7f81e73"
+  },
+  {
+   "n_blocks": 9842,
+   "real_dim_covered": 20155392,
+   "kernel_real_dim": 316,
+   "kernel_real_dim_modp_upper": 316,
+   "lu_real_dim_by_blocks": 316,
+   "id": "N9_s1102_i022",
+   "N": 9,
+   "recheck": {
+    "primes": [
+     1000003,
+     999979,
+     999961
+    ],
+    "blocks": [],
+    "kernel_real_dim_upper_best": 316
+   },
+   "evidence": "complete_rank_transcript",
+   "matrix_sha256": "c0b74738c86058ccce821bf3d7dc42dbd25da1c11a645cbb161ef02d17af9e78"
+  },
+  {
+   "n_blocks": 9842,
+   "real_dim_covered": 20155392,
+   "kernel_real_dim": 316,
+   "kernel_real_dim_modp_upper": 316,
+   "lu_real_dim_by_blocks": 316,
+   "id": "N9_s1102_i023",
+   "N": 9,
+   "recheck": {
+    "primes": [
+     1000003,
+     999979,
+     999961
+    ],
+    "blocks": [],
+    "kernel_real_dim_upper_best": 316
+   },
+   "evidence": "complete_rank_transcript",
+   "matrix_sha256": "3de1362b6988dd7e244fc61f55526971264ae3d3c26f92e9fe5b6cca130f0e16"
+  },
+  {
+   "n_blocks": 9842,
+   "real_dim_covered": 20155392,
+   "kernel_real_dim": 316,
+   "kernel_real_dim_modp_upper": 316,
+   "lu_real_dim_by_blocks": 316,
+   "id": "N9_s1102_i024",
+   "N": 9,
+   "recheck": {
+    "primes": [
+     1000003,
+     999979,
+     999961
+    ],
+    "blocks": [],
+    "kernel_real_dim_upper_best": 316
+   },
+   "evidence": "complete_rank_transcript",
+   "matrix_sha256": "40874821c790af285ebf6d17bad031179a046d98b1eb1cc4b4073ac68c0465fd"
+  },
+  {
+   "n_blocks": 9842,
+   "real_dim_covered": 20155392,
+   "kernel_real_dim": 316,
+   "kernel_real_dim_modp_upper": 318,
+   "lu_real_dim_by_blocks": 316,
+   "id": "N9_s1103_i000",
+   "N": 9,
+   "recheck": {
+    "primes": [
+     1000003,
+     999979,
+     999961
+    ],
+    "blocks": [
+     {
+      "k": 8383,
+      "self_conj": false,
+      "nullity_upper": {
+       "1000003": 1,
+       "999979": 0,
+       "999961": 0
+      },
+      "best_upper": 0
+     }
+    ],
+    "kernel_real_dim_upper_best": 316
+   },
+   "evidence": "summary_only",
+   "matrix_sha256": "df44bf4dc6c98355ee9465ff5a3360f25a8c4823b76fd2cbd8280eb88de7f4f0"
+  },
+  {
+   "n_blocks": 9842,
+   "real_dim_covered": 20155392,
+   "kernel_real_dim": 316,
+   "kernel_real_dim_modp_upper": 316,
+   "lu_real_dim_by_blocks": 316,
+   "id": "N9_s1103_i001",
+   "N": 9,
+   "recheck": {
+    "primes": [
+     1000003,
+     999979,
+     999961
+    ],
+    "blocks": [],
+    "kernel_real_dim_upper_best": 316
+   },
+   "evidence": "complete_rank_transcript",
+   "matrix_sha256": "bbded538dd51166637097615127a69faa6f859c1a440f4850fd690be6c354355"
+  },
+  {
+   "n_blocks": 9842,
+   "real_dim_covered": 20155392,
+   "kernel_real_dim": 316,
+   "kernel_real_dim_modp_upper": 316,
+   "lu_real_dim_by_blocks": 316,
+   "id": "N9_s1103_i002",
+   "N": 9,
+   "recheck": {
+    "primes": [
+     1000003,
+     999979,
+     999961
+    ],
+    "blocks": [],
+    "kernel_real_dim_upper_best": 316
+   },
+   "evidence": "complete_rank_transcript",
+   "matrix_sha256": "4953f6ea51e824d35288bbe21e850f3795fdf9160ff8ce804f03aefe1da6582b"
+  },
+  {
+   "n_blocks": 9842,
+   "real_dim_covered": 20155392,
+   "kernel_real_dim": 316,
+   "kernel_real_dim_modp_upper": 316,
+   "lu_real_dim_by_blocks": 316,
+   "id": "N9_s1103_i003",
+   "N": 9,
+   "recheck": {
+    "primes": [
+     1000003,
+     999979,
+     999961
+    ],
+    "blocks": [],
+    "kernel_real_dim_upper_best": 316
+   },
+   "evidence": "complete_rank_transcript",
+   "matrix_sha256": "291922b0219d840709613fa772602c0da5847bfac82da5ca0dd06e7e6631a9ae"
+  },
+  {
+   "n_blocks": 9842,
+   "real_dim_covered": 20155392,
+   "kernel_real_dim": 316,
+   "kernel_real_dim_modp_upper": 316,
+   "lu_real_dim_by_blocks": 316,
+   "id": "N9_s1103_i004",
+   "N": 9,
+   "recheck": {
+    "primes": [
+     1000003,
+     999979,
+     999961
+    ],
+    "blocks": [],
+    "kernel_real_dim_upper_best": 316
+   },
+   "evidence": "complete_rank_transcript",
+   "matrix_sha256": "8273f375e97babc1cb6d2c123b226cb1d74acbabc3339e03fcd9dc46c4508daa"
+  },
+  {
+   "n_blocks": 9842,
+   "real_dim_covered": 20155392,
+   "kernel_real_dim": 316,
+   "kernel_real_dim_modp_upper": 316,
+   "lu_real_dim_by_blocks": 316,
+   "id": "N9_s1103_i005",
+   "N": 9,
+   "recheck": {
+    "primes": [
+     1000003,
+     999979,
+     999961
+    ],
+    "blocks": [],
+    "kernel_real_dim_upper_best": 316
+   },
+   "evidence": "complete_rank_transcript",
+   "matrix_sha256": "107dbfe03b4bfdea40e5812f3cd3789fd131d84df26f34de1b319ace4fa1a665"
+  },
+  {
+   "n_blocks": 9842,
+   "real_dim_covered": 20155392,
+   "kernel_real_dim": 316,
+   "kernel_real_dim_modp_upper": 316,
+   "lu_real_dim_by_blocks": 316,
+   "id": "N9_s1103_i006",
+   "N": 9,
+   "recheck": {
+    "primes": [
+     1000003,
+     999979,
+     999961
+    ],
+    "blocks": [],
+    "kernel_real_dim_upper_best": 316
+   },
+   "evidence": "complete_rank_transcript",
+   "matrix_sha256": "761c6ad2586a27ba8e4b3e46e17586b5530ca9a2789dd2d3487271f354801314"
+  },
+  {
+   "n_blocks": 9842,
+   "real_dim_covered": 20155392,
+   "kernel_real_dim": 316,
+   "kernel_real_dim_modp_upper": 316,
+   "lu_real_dim_by_blocks": 316,
+   "id": "N9_s1103_i007",
+   "N": 9,
+   "recheck": {
+    "primes": [
+     1000003,
+     999979,
+     999961
+    ],
+    "blocks": [],
+    "kernel_real_dim_upper_best": 316
+   },
+   "evidence": "complete_rank_transcript",
+   "matrix_sha256": "36e7db478df3d06e70570476f323388a943bb6ed32d3e4e3ada7c9f2a2e2c299"
+  },
+  {
+   "n_blocks": 9842,
+   "real_dim_covered": 20155392,
+   "kernel_real_dim": 316,
+   "kernel_real_dim_modp_upper": 316,
+   "lu_real_dim_by_blocks": 316,
+   "id": "N9_s1103_i008",
+   "N": 9,
+   "recheck": {
+    "primes": [
+     1000003,
+     999979,
+     999961
+    ],
+    "blocks": [],
+    "kernel_real_dim_upper_best": 316
+   },
+   "evidence": "complete_rank_transcript",
+   "matrix_sha256": "540cbea9a10eb8f4b6ce591ec23e0a659f3df95145260bff59b8ebe073a45701"
+  },
+  {
+   "n_blocks": 9842,
+   "real_dim_covered": 20155392,
+   "kernel_real_dim": 316,
+   "kernel_real_dim_modp_upper": 316,
+   "lu_real_dim_by_blocks": 316,
+   "id": "N9_s1103_i009",
+   "N": 9,
+   "recheck": {
+    "primes": [
+     1000003,
+     999979,
+     999961
+    ],
+    "blocks": [],
+    "kernel_real_dim_upper_best": 316
+   },
+   "evidence": "complete_rank_transcript",
+   "matrix_sha256": "06530b715d2d9d2f16733326f5db5c6c3bffb44d236fceed2184fcc0c1193925"
+  },
+  {
+   "n_blocks": 9842,
+   "real_dim_covered": 20155392,
+   "kernel_real_dim": 316,
+   "kernel_real_dim_modp_upper": 316,
+   "lu_real_dim_by_blocks": 316,
+   "id": "N9_s1103_i010",
+   "N": 9,
+   "recheck": {
+    "primes": [
+     1000003,
+     999979,
+     999961
+    ],
+    "blocks": [],
+    "kernel_real_dim_upper_best": 316
+   },
+   "evidence": "complete_rank_transcript",
+   "matrix_sha256": "f9176ecc79597d7b15830390daff55a6a7881e4a9973c5b70e517fc3c4588094"
+  },
+  {
+   "n_blocks": 9842,
+   "real_dim_covered": 20155392,
+   "kernel_real_dim": 316,
+   "kernel_real_dim_modp_upper": 316,
+   "lu_real_dim_by_blocks": 316,
+   "id": "N9_s1103_i011",
+   "N": 9,
+   "recheck": {
+    "primes": [
+     1000003,
+     999979,
+     999961
+    ],
+    "blocks": [],
+    "kernel_real_dim_upper_best": 316
+   },
+   "evidence": "complete_rank_transcript",
+   "matrix_sha256": "1025029d89d5c2e5a0f566cfd35c3b0f8432bd77f6ec6a93aba8587ac272e306"
+  },
+  {
+   "n_blocks": 9842,
+   "real_dim_covered": 20155392,
+   "kernel_real_dim": 316,
+   "kernel_real_dim_modp_upper": 316,
+   "lu_real_dim_by_blocks": 316,
+   "id": "N9_s1103_i012",
+   "N": 9,
+   "recheck": {
+    "primes": [
+     1000003,
+     999979,
+     999961
+    ],
+    "blocks": [],
+    "kernel_real_dim_upper_best": 316
+   },
+   "evidence": "complete_rank_transcript",
+   "matrix_sha256": "28c8b30a3688c013a24eba5481984fe991db90bfa78638dc1db4ca0e8e508304"
+  },
+  {
+   "n_blocks": 9842,
+   "real_dim_covered": 20155392,
+   "kernel_real_dim": 316,
+   "kernel_real_dim_modp_upper": 316,
+   "lu_real_dim_by_blocks": 316,
+   "id": "N9_s1103_i013",
+   "N": 9,
+   "recheck": {
+    "primes": [
+     1000003,
+     999979,
+     999961
+    ],
+    "blocks": [],
+    "kernel_real_dim_upper_best": 316
+   },
+   "evidence": "complete_rank_transcript",
+   "matrix_sha256": "8ce5ad6e45ee9db335c0905658535fcb4f40f2624827dddf3811bd8a3f475c29"
+  },
+  {
+   "n_blocks": 9842,
+   "real_dim_covered": 20155392,
+   "kernel_real_dim": 316,
+   "kernel_real_dim_modp_upper": 316,
+   "lu_real_dim_by_blocks": 316,
+   "id": "N9_s1103_i014",
+   "N": 9,
+   "recheck": {
+    "primes": [
+     1000003,
+     999979,
+     999961
+    ],
+    "blocks": [],
+    "kernel_real_dim_upper_best": 316
+   },
+   "evidence": "complete_rank_transcript",
+   "matrix_sha256": "a1cbcaf3d87fc4317c9e1187176387bbcd0684acfaf82a816a419b1a421e46cd"
+  },
+  {
+   "n_blocks": 9842,
+   "real_dim_covered": 20155392,
+   "kernel_real_dim": 316,
+   "kernel_real_dim_modp_upper": 316,
+   "lu_real_dim_by_blocks": 316,
+   "id": "N9_s1103_i015",
+   "N": 9,
+   "recheck": {
+    "primes": [
+     1000003,
+     999979,
+     999961
+    ],
+    "blocks": [],
+    "kernel_real_dim_upper_best": 316
+   },
+   "evidence": "complete_rank_transcript",
+   "matrix_sha256": "f509940ca2d982d19cc0bdbf0c0c3827f831aca4177f74f81964b04b7948870d"
+  },
+  {
+   "n_blocks": 9842,
+   "real_dim_covered": 20155392,
+   "kernel_real_dim": 316,
+   "kernel_real_dim_modp_upper": 316,
+   "lu_real_dim_by_blocks": 316,
+   "id": "N9_s1103_i016",
+   "N": 9,
+   "recheck": {
+    "primes": [
+     1000003,
+     999979,
+     999961
+    ],
+    "blocks": [],
+    "kernel_real_dim_upper_best": 316
+   },
+   "evidence": "complete_rank_transcript",
+   "matrix_sha256": "4a5b1a74cf7448aaf4fc546b5dea428c0ec66aed32b8fc2f341062df2e085bb5"
+  },
+  {
+   "n_blocks": 9842,
+   "real_dim_covered": 20155392,
+   "kernel_real_dim": 316,
+   "kernel_real_dim_modp_upper": 318,
+   "lu_real_dim_by_blocks": 316,
+   "id": "N9_s1103_i017",
+   "N": 9,
+   "recheck": {
+    "primes": [
+     1000003,
+     999979,
+     999961
+    ],
+    "blocks": [
+     {
+      "k": 6741,
+      "self_conj": false,
+      "nullity_upper": {
+       "1000003": 1,
+       "999979": 0,
+       "999961": 0
+      },
+      "best_upper": 0
+     }
+    ],
+    "kernel_real_dim_upper_best": 316
+   },
+   "evidence": "complete_rank_transcript",
+   "matrix_sha256": "caf5c3ad8be25b3f14c23f83b82fdd020a97dda3cfd67a1fe78c2b8e09afa08a"
+  },
+  {
+   "n_blocks": 9842,
+   "real_dim_covered": 20155392,
+   "kernel_real_dim": 316,
+   "kernel_real_dim_modp_upper": 316,
+   "lu_real_dim_by_blocks": 316,
+   "id": "N9_s1103_i018",
+   "N": 9,
+   "recheck": {
+    "primes": [
+     1000003,
+     999979,
+     999961
+    ],
+    "blocks": [],
+    "kernel_real_dim_upper_best": 316
+   },
+   "evidence": "complete_rank_transcript",
+   "matrix_sha256": "de434c9b9546c5037e766f6707a9ba29867ff2b6d12e2473121e934b567ef936"
+  },
+  {
+   "n_blocks": 9842,
+   "real_dim_covered": 20155392,
+   "kernel_real_dim": 316,
+   "kernel_real_dim_modp_upper": 318,
+   "lu_real_dim_by_blocks": 316,
+   "id": "N9_s1103_i019",
+   "N": 9,
+   "recheck": {
+    "primes": [
+     1000003,
+     999979,
+     999961
+    ],
+    "blocks": [
+     {
+      "k": 9961,
+      "self_conj": false,
+      "nullity_upper": {
+       "1000003": 1,
+       "999979": 0,
+       "999961": 0
+      },
+      "best_upper": 0
+     }
+    ],
+    "kernel_real_dim_upper_best": 316
+   },
+   "evidence": "complete_rank_transcript",
+   "matrix_sha256": "cb58c6c852c1e9aaa06114a4fcbc9306533587617f220c5c6c92e2647e52108a"
+  },
+  {
+   "n_blocks": 9842,
+   "real_dim_covered": 20155392,
+   "kernel_real_dim": 316,
+   "kernel_real_dim_modp_upper": 316,
+   "lu_real_dim_by_blocks": 316,
+   "id": "N9_s1103_i020",
+   "N": 9,
+   "recheck": {
+    "primes": [
+     1000003,
+     999979,
+     999961
+    ],
+    "blocks": [],
+    "kernel_real_dim_upper_best": 316
+   },
+   "evidence": "complete_rank_transcript",
+   "matrix_sha256": "1bde7375c427721c497bd0c99e285e7b6bc5e2e8738d8d786668f554ebd2615d"
+  },
+  {
+   "n_blocks": 9842,
+   "real_dim_covered": 20155392,
+   "kernel_real_dim": 316,
+   "kernel_real_dim_modp_upper": 316,
+   "lu_real_dim_by_blocks": 316,
+   "id": "N9_s1103_i021",
+   "N": 9,
+   "recheck": {
+    "primes": [
+     1000003,
+     999979,
+     999961
+    ],
+    "blocks": [],
+    "kernel_real_dim_upper_best": 316
+   },
+   "evidence": "complete_rank_transcript",
+   "matrix_sha256": "c2da8e20f006b5c8c5778d8bafdaa7d2fa4dd421142c9f6b4a55bdd96492acb1"
+  },
+  {
+   "n_blocks": 9842,
+   "real_dim_covered": 20155392,
+   "kernel_real_dim": 316,
+   "kernel_real_dim_modp_upper": 316,
+   "lu_real_dim_by_blocks": 316,
+   "id": "N9_s1103_i022",
+   "N": 9,
+   "recheck": {
+    "primes": [
+     1000003,
+     999979,
+     999961
+    ],
+    "blocks": [],
+    "kernel_real_dim_upper_best": 316
+   },
+   "evidence": "complete_rank_transcript",
+   "matrix_sha256": "4994572e5a4c6cad3e3ac34c5bca3c097bb1a6df86c774c1f008cef7b4c19e6f"
+  },
+  {
+   "n_blocks": 9842,
+   "real_dim_covered": 20155392,
+   "kernel_real_dim": 316,
+   "kernel_real_dim_modp_upper": 316,
+   "lu_real_dim_by_blocks": 316,
+   "id": "N9_s1103_i023",
+   "N": 9,
+   "recheck": {
+    "primes": [
+     1000003,
+     999979,
+     999961
+    ],
+    "blocks": [],
+    "kernel_real_dim_upper_best": 316
+   },
+   "evidence": "complete_rank_transcript",
+   "matrix_sha256": "5fbcf27f4f6780b48757b9fe65695c62aba909104526cdcb683029429133ca7a"
+  },
+  {
+   "n_blocks": 9842,
+   "real_dim_covered": 20155392,
+   "kernel_real_dim": 316,
+   "kernel_real_dim_modp_upper": 316,
+   "lu_real_dim_by_blocks": 316,
+   "id": "N9_s1103_i024",
+   "N": 9,
+   "recheck": {
+    "primes": [
+     1000003,
+     999979,
+     999961
+    ],
+    "blocks": [],
+    "kernel_real_dim_upper_best": 316
+   },
+   "evidence": "complete_rank_transcript",
+   "matrix_sha256": "b0bf04a0491a052eea3377306464702071b8f45ed9be8e158660518aafc382cc"
+  },
+  {
+   "n_blocks": 9842,
+   "real_dim_covered": 20155392,
+   "kernel_real_dim": 316,
+   "kernel_real_dim_modp_upper": 316,
+   "lu_real_dim_by_blocks": 316,
+   "id": "N9_s1104_i000",
+   "N": 9,
+   "recheck": {
+    "primes": [
+     1000003,
+     999979,
+     999961
+    ],
+    "blocks": [],
+    "kernel_real_dim_upper_best": 316
+   },
+   "evidence": "summary_only",
+   "matrix_sha256": "ef601215cf5e95dcd43604b33685a979bc09dfa1b9cb4c576317cfc54b4c9706"
+  },
+  {
+   "n_blocks": 9842,
+   "real_dim_covered": 20155392,
+   "kernel_real_dim": 316,
+   "kernel_real_dim_modp_upper": 316,
+   "lu_real_dim_by_blocks": 316,
+   "id": "N9_s1104_i001",
+   "N": 9,
+   "recheck": {
+    "primes": [
+     1000003,
+     999979,
+     999961
+    ],
+    "blocks": [],
+    "kernel_real_dim_upper_best": 316
+   },
+   "evidence": "complete_rank_transcript",
+   "matrix_sha256": "70b22d6680aff0dfa6dba71054d56b5ad4ee5cbfa8954d372fb4240632f739a8"
+  },
+  {
+   "n_blocks": 9842,
+   "real_dim_covered": 20155392,
+   "kernel_real_dim": 316,
+   "kernel_real_dim_modp_upper": 316,
+   "lu_real_dim_by_blocks": 316,
+   "id": "N9_s1104_i003",
+   "N": 9,
+   "recheck": {
+    "primes": [
+     1000003,
+     999979,
+     999961
+    ],
+    "blocks": [],
+    "kernel_real_dim_upper_best": 316
+   },
+   "evidence": "complete_rank_transcript",
+   "matrix_sha256": "27dc05a52f5a2220fafc71e77e9b1061bb7ee380b678a5602683c12332f18c14"
+  },
+  {
+   "n_blocks": 9842,
+   "real_dim_covered": 20155392,
+   "kernel_real_dim": 316,
+   "kernel_real_dim_modp_upper": 318,
+   "lu_real_dim_by_blocks": 316,
+   "id": "N9_s1104_i004",
+   "N": 9,
+   "recheck": {
+    "primes": [
+     1000003,
+     999979,
+     999961
+    ],
+    "blocks": [
+     {
+      "k": 7304,
+      "self_conj": false,
+      "nullity_upper": {
+       "1000003": 1,
+       "999979": 0,
+       "999961": 0
+      },
+      "best_upper": 0
+     }
+    ],
+    "kernel_real_dim_upper_best": 316
+   },
+   "evidence": "complete_rank_transcript",
+   "matrix_sha256": "d068e43c344ebdc4d4336c36df73c0b86b5e9c32b68489bb3dd49586f257e22d"
+  },
+  {
+   "n_blocks": 9842,
+   "real_dim_covered": 20155392,
+   "kernel_real_dim": 316,
+   "kernel_real_dim_modp_upper": 318,
+   "lu_real_dim_by_blocks": 316,
+   "id": "N9_s1104_i005",
+   "N": 9,
+   "recheck": {
+    "primes": [
+     1000003,
+     999979,
+     999961
+    ],
+    "blocks": [
+     {
+      "k": 3381,
+      "self_conj": false,
+      "nullity_upper": {
+       "1000003": 1,
+       "999979": 0,
+       "999961": 0
+      },
+      "best_upper": 0
+     }
+    ],
+    "kernel_real_dim_upper_best": 316
+   },
+   "evidence": "complete_rank_transcript",
+   "matrix_sha256": "df1a7349c1e24ede6f29ac73ab595c5fcf6caf9421d0a04531c018c428d6898a"
+  },
+  {
+   "n_blocks": 9842,
+   "real_dim_covered": 20155392,
+   "kernel_real_dim": 316,
+   "kernel_real_dim_modp_upper": 316,
+   "lu_real_dim_by_blocks": 316,
+   "id": "N9_s1104_i006",
+   "N": 9,
+   "recheck": {
+    "primes": [
+     1000003,
+     999979,
+     999961
+    ],
+    "blocks": [],
+    "kernel_real_dim_upper_best": 316
+   },
+   "evidence": "complete_rank_transcript",
+   "matrix_sha256": "528d5a57359e7c612783d9e87bc925928cb2a5c5a6637180745bcf3314fe7962"
+  },
+  {
+   "n_blocks": 9842,
+   "real_dim_covered": 20155392,
+   "kernel_real_dim": 316,
+   "kernel_real_dim_modp_upper": 316,
+   "lu_real_dim_by_blocks": 316,
+   "id": "N9_s1104_i007",
+   "N": 9,
+   "recheck": {
+    "primes": [
+     1000003,
+     999979,
+     999961
+    ],
+    "blocks": [],
+    "kernel_real_dim_upper_best": 316
+   },
+   "evidence": "complete_rank_transcript",
+   "matrix_sha256": "bef87e9aa884e61793ef4835fa8ff0b4c552dfe8964202f00c4b52ee8d2e4603"
+  },
+  {
+   "n_blocks": 9842,
+   "real_dim_covered": 20155392,
+   "kernel_real_dim": 316,
+   "kernel_real_dim_modp_upper": 316,
+   "lu_real_dim_by_blocks": 316,
+   "id": "N9_s1104_i008",
+   "N": 9,
+   "recheck": {
+    "primes": [
+     1000003,
+     999979,
+     999961
+    ],
+    "blocks": [],
+    "kernel_real_dim_upper_best": 316
+   },
+   "evidence": "complete_rank_transcript",
+   "matrix_sha256": "db0871a743a78132dc47be4e1bf532786642fd2d652714bee90d3d2f018317c1"
+  },
+  {
+   "n_blocks": 9842,
+   "real_dim_covered": 20155392,
+   "kernel_real_dim": 316,
+   "kernel_real_dim_modp_upper": 320,
+   "lu_real_dim_by_blocks": 316,
+   "id": "N9_s1104_i009",
+   "N": 9,
+   "recheck": {
+    "primes": [
+     1000003,
+     999979,
+     999961
+    ],
+    "blocks": [
+     {
+      "k": 8568,
+      "self_conj": false,
+      "nullity_upper": {
+       "1000003": 1,
+       "999979": 0,
+       "999961": 0
+      },
+      "best_upper": 0
+     },
+     {
+      "k": 10644,
+      "self_conj": false,
+      "nullity_upper": {
+       "1000003": 1,
+       "999979": 0,
+       "999961": 0
+      },
+      "best_upper": 0
+     }
+    ],
+    "kernel_real_dim_upper_best": 316
+   },
+   "evidence": "complete_rank_transcript",
+   "matrix_sha256": "385d3ec40479b81ab4057fa65c1b564313601ca08843c8db8fcf1cdc7100c7fa"
+  },
+  {
+   "n_blocks": 9842,
+   "real_dim_covered": 20155392,
+   "kernel_real_dim": 316,
+   "kernel_real_dim_modp_upper": 318,
+   "lu_real_dim_by_blocks": 316,
+   "id": "N9_s1104_i010",
+   "N": 9,
+   "recheck": {
+    "primes": [
+     1000003,
+     999979,
+     999961
+    ],
+    "blocks": [
+     {
+      "k": 925,
+      "self_conj": false,
+      "nullity_upper": {
+       "1000003": 1,
+       "999979": 0,
+       "999961": 0
+      },
+      "best_upper": 0
+     }
+    ],
+    "kernel_real_dim_upper_best": 316
+   },
+   "evidence": "complete_rank_transcript",
+   "matrix_sha256": "60239cd7fb8e0aad0771803ad3509f18c12cba2d0db61e9ffe2e96434deed226"
+  },
+  {
+   "n_blocks": 9842,
+   "real_dim_covered": 20155392,
+   "kernel_real_dim": 316,
+   "kernel_real_dim_modp_upper": 316,
+   "lu_real_dim_by_blocks": 316,
+   "id": "N9_s1104_i011",
+   "N": 9,
+   "recheck": {
+    "primes": [
+     1000003,
+     999979,
+     999961
+    ],
+    "blocks": [],
+    "kernel_real_dim_upper_best": 316
+   },
+   "evidence": "complete_rank_transcript",
+   "matrix_sha256": "24cc02b12a7cd99c6b9bbed0e3cb415f58b1ea3ffe3452b9ddcc54a251da9946"
+  },
+  {
+   "n_blocks": 9842,
+   "real_dim_covered": 20155392,
+   "kernel_real_dim": 316,
+   "kernel_real_dim_modp_upper": 316,
+   "lu_real_dim_by_blocks": 316,
+   "id": "N9_s1104_i012",
+   "N": 9,
+   "recheck": {
+    "primes": [
+     1000003,
+     999979,
+     999961
+    ],
+    "blocks": [],
+    "kernel_real_dim_upper_best": 316
+   },
+   "evidence": "complete_rank_transcript",
+   "matrix_sha256": "ed9e88f5a582d7945c61bb2ac8bc5aade06f2de0536842f15facff1d4580b322"
+  },
+  {
+   "n_blocks": 9842,
+   "real_dim_covered": 20155392,
+   "kernel_real_dim": 316,
+   "kernel_real_dim_modp_upper": 316,
+   "lu_real_dim_by_blocks": 316,
+   "id": "N9_s1104_i013",
+   "N": 9,
+   "recheck": {
+    "primes": [
+     1000003,
+     999979,
+     999961
+    ],
+    "blocks": [],
+    "kernel_real_dim_upper_best": 316
+   },
+   "evidence": "complete_rank_transcript",
+   "matrix_sha256": "b2f38ebab7fda202d92e20fa66dbb2bcb34bae03e0d32fef65940c484c2d042d"
+  },
+  {
+   "n_blocks": 9842,
+   "real_dim_covered": 20155392,
+   "kernel_real_dim": 316,
+   "kernel_real_dim_modp_upper": 318,
+   "lu_real_dim_by_blocks": 316,
+   "id": "N9_s1104_i014",
+   "N": 9,
+   "recheck": {
+    "primes": [
+     1000003,
+     999979,
+     999961
+    ],
+    "blocks": [
+     {
+      "k": 321,
+      "self_conj": false,
+      "nullity_upper": {
+       "1000003": 1,
+       "999979": 0,
+       "999961": 0
+      },
+      "best_upper": 0
+     }
+    ],
+    "kernel_real_dim_upper_best": 316
+   },
+   "evidence": "complete_rank_transcript",
+   "matrix_sha256": "adc84678c9f244d26539de94eef386ae141a5ede90afe5eccbff0ef6c58f97af"
+  },
+  {
+   "n_blocks": 9842,
+   "real_dim_covered": 20155392,
+   "kernel_real_dim": 316,
+   "kernel_real_dim_modp_upper": 316,
+   "lu_real_dim_by_blocks": 316,
+   "id": "N9_s1104_i015",
+   "N": 9,
+   "recheck": {
+    "primes": [
+     1000003,
+     999979,
+     999961
+    ],
+    "blocks": [],
+    "kernel_real_dim_upper_best": 316
+   },
+   "evidence": "complete_rank_transcript",
+   "matrix_sha256": "429268cf10d2294fa90b5bb14942f1248854b6a590689667f03d8598b3e8be0c"
+  },
+  {
+   "n_blocks": 9842,
+   "real_dim_covered": 20155392,
+   "kernel_real_dim": 316,
+   "kernel_real_dim_modp_upper": 316,
+   "lu_real_dim_by_blocks": 316,
+   "id": "N9_s1104_i016",
+   "N": 9,
+   "recheck": {
+    "primes": [
+     1000003,
+     999979,
+     999961
+    ],
+    "blocks": [],
+    "kernel_real_dim_upper_best": 316
+   },
+   "evidence": "complete_rank_transcript",
+   "matrix_sha256": "3fc13eac74cb631a8a0e4041519cd701eaaceda5c0ed12a1dd41c0ca282f9a13"
+  },
+  {
+   "n_blocks": 9842,
+   "real_dim_covered": 20155392,
+   "kernel_real_dim": 316,
+   "kernel_real_dim_modp_upper": 318,
+   "lu_real_dim_by_blocks": 316,
+   "id": "N9_s1104_i017",
+   "N": 9,
+   "recheck": {
+    "primes": [
+     1000003,
+     999979,
+     999961
+    ],
+    "blocks": [
+     {
+      "k": 2311,
+      "self_conj": false,
+      "nullity_upper": {
+       "1000003": 1,
+       "999979": 0,
+       "999961": 0
+      },
+      "best_upper": 0
+     }
+    ],
+    "kernel_real_dim_upper_best": 316
+   },
+   "evidence": "complete_rank_transcript",
+   "matrix_sha256": "e865b8c55d843dbf98c97ed9124e79477b60d55ce5507759ffcf4f1e9e716bd9"
+  },
+  {
+   "n_blocks": 9842,
+   "real_dim_covered": 20155392,
+   "kernel_real_dim": 316,
+   "kernel_real_dim_modp_upper": 316,
+   "lu_real_dim_by_blocks": 316,
+   "id": "N9_s1104_i018",
+   "N": 9,
+   "recheck": {
+    "primes": [
+     1000003,
+     999979,
+     999961
+    ],
+    "blocks": [],
+    "kernel_real_dim_upper_best": 316
+   },
+   "evidence": "complete_rank_transcript",
+   "matrix_sha256": "07008264cd3cbb1e338ddcc29f10e01356b24140555dffbb56dbf2f4dfe1a4c4"
+  },
+  {
+   "n_blocks": 9842,
+   "real_dim_covered": 20155392,
+   "kernel_real_dim": 316,
+   "kernel_real_dim_modp_upper": 316,
+   "lu_real_dim_by_blocks": 316,
+   "id": "N9_s1104_i019",
+   "N": 9,
+   "recheck": {
+    "primes": [
+     1000003,
+     999979,
+     999961
+    ],
+    "blocks": [],
+    "kernel_real_dim_upper_best": 316
+   },
+   "evidence": "complete_rank_transcript",
+   "matrix_sha256": "b40cdd755835fd70b916d06f5738acf1c123cb75d5c438449d24634524e23da8"
+  },
+  {
+   "n_blocks": 9842,
+   "real_dim_covered": 20155392,
+   "kernel_real_dim": 316,
+   "kernel_real_dim_modp_upper": 316,
+   "lu_real_dim_by_blocks": 316,
+   "id": "N9_s1104_i020",
+   "N": 9,
+   "recheck": {
+    "primes": [
+     1000003,
+     999979,
+     999961
+    ],
+    "blocks": [],
+    "kernel_real_dim_upper_best": 316
+   },
+   "evidence": "complete_rank_transcript",
+   "matrix_sha256": "5ec0c6303fa674a1732cb185174a09afb765df512974598d2b62c85f6193ae1a"
+  },
+  {
+   "n_blocks": 9842,
+   "real_dim_covered": 20155392,
+   "kernel_real_dim": 316,
+   "kernel_real_dim_modp_upper": 316,
+   "lu_real_dim_by_blocks": 316,
+   "id": "N9_s1104_i021",
+   "N": 9,
+   "recheck": {
+    "primes": [
+     1000003,
+     999979,
+     999961
+    ],
+    "blocks": [],
+    "kernel_real_dim_upper_best": 316
+   },
+   "evidence": "complete_rank_transcript",
+   "matrix_sha256": "b8452f1aeae69cedb80ddf72d985b3d96a04a92b788c462ed4b667b29525bfe8"
+  },
+  {
+   "n_blocks": 9842,
+   "real_dim_covered": 20155392,
+   "kernel_real_dim": 316,
+   "kernel_real_dim_modp_upper": 316,
+   "lu_real_dim_by_blocks": 316,
+   "id": "N9_s1104_i022",
+   "N": 9,
+   "recheck": {
+    "primes": [
+     1000003,
+     999979,
+     999961
+    ],
+    "blocks": [],
+    "kernel_real_dim_upper_best": 316
+   },
+   "evidence": "complete_rank_transcript",
+   "matrix_sha256": "26560edcab3d482207f42a4042facdf06c4eacf055eb812880e1e9fa08e3ee3b"
+  },
+  {
+   "n_blocks": 9842,
+   "real_dim_covered": 20155392,
+   "kernel_real_dim": 316,
+   "kernel_real_dim_modp_upper": 316,
+   "lu_real_dim_by_blocks": 316,
+   "id": "N9_s1104_i023",
+   "N": 9,
+   "recheck": {
+    "primes": [
+     1000003,
+     999979,
+     999961
+    ],
+    "blocks": [],
+    "kernel_real_dim_upper_best": 316
+   },
+   "evidence": "complete_rank_transcript",
+   "matrix_sha256": "02e75212b971343ff3e25a03220772804954b05f51cfa277c24493f065bb6a18"
+  },
+  {
+   "n_blocks": 9842,
+   "real_dim_covered": 20155392,
+   "kernel_real_dim": 316,
+   "kernel_real_dim_modp_upper": 316,
+   "lu_real_dim_by_blocks": 316,
+   "id": "N9_s1104_i024",
+   "N": 9,
+   "recheck": {
+    "primes": [
+     1000003,
+     999979,
+     999961
+    ],
+    "blocks": [],
+    "kernel_real_dim_upper_best": 316
+   },
+   "evidence": "complete_rank_transcript",
+   "matrix_sha256": "ec1314775bdc334870640ff078a6e5005adf6e757c4a89655c68dd13fd421783"
+  },
+  {
+   "n_blocks": 9842,
+   "real_dim_covered": 20155392,
+   "kernel_real_dim": 316,
+   "kernel_real_dim_modp_upper": 318,
+   "lu_real_dim_by_blocks": 316,
+   "id": "N9_s1105_i000",
+   "N": 9,
+   "recheck": {
+    "primes": [
+     1000003,
+     999979,
+     999961
+    ],
+    "blocks": [
+     {
+      "k": 9672,
+      "self_conj": false,
+      "nullity_upper": {
+       "1000003": 1,
+       "999979": 0,
+       "999961": 0
+      },
+      "best_upper": 0
+     }
+    ],
+    "kernel_real_dim_upper_best": 316
+   },
+   "evidence": "summary_only",
+   "matrix_sha256": "28eec8e921554c614562eeec8bb8e7e0669d3e9e89dff24e53add4be35b9cf7d"
+  },
+  {
+   "n_blocks": 9842,
+   "real_dim_covered": 20155392,
+   "kernel_real_dim": 316,
+   "kernel_real_dim_modp_upper": 316,
+   "lu_real_dim_by_blocks": 316,
+   "id": "N9_s1105_i001",
+   "N": 9,
+   "recheck": {
+    "primes": [
+     1000003,
+     999979,
+     999961
+    ],
+    "blocks": [],
+    "kernel_real_dim_upper_best": 316
+   },
+   "evidence": "complete_rank_transcript",
+   "matrix_sha256": "ad3046f95052c1b4b6caa32c23f82c669bca32a920265155d0006b98c0b81636"
+  },
+  {
+   "n_blocks": 9842,
+   "real_dim_covered": 20155392,
+   "kernel_real_dim": 316,
+   "kernel_real_dim_modp_upper": 318,
+   "lu_real_dim_by_blocks": 316,
+   "id": "N9_s1105_i002",
+   "N": 9,
+   "recheck": {
+    "primes": [
+     1000003,
+     999979,
+     999961
+    ],
+    "blocks": [
+     {
+      "k": 3959,
+      "self_conj": false,
+      "nullity_upper": {
+       "1000003": 1,
+       "999979": 0,
+       "999961": 0
+      },
+      "best_upper": 0
+     }
+    ],
+    "kernel_real_dim_upper_best": 316
+   },
+   "evidence": "complete_rank_transcript",
+   "matrix_sha256": "27e6eb6ef6fed7eeca2845a170dcd8099deb2c439679bdfeb135512645e28a10"
+  },
+  {
+   "n_blocks": 9842,
+   "real_dim_covered": 20155392,
+   "kernel_real_dim": 316,
+   "kernel_real_dim_modp_upper": 316,
+   "lu_real_dim_by_blocks": 316,
+   "id": "N9_s1105_i003",
+   "N": 9,
+   "recheck": {
+    "primes": [
+     1000003,
+     999979,
+     999961
+    ],
+    "blocks": [],
+    "kernel_real_dim_upper_best": 316
+   },
+   "evidence": "complete_rank_transcript",
+   "matrix_sha256": "fb6e226a310aaba463bdce31929bd519dabeefacd1d0691d6ae57408f9098453"
+  },
+  {
+   "n_blocks": 9842,
+   "real_dim_covered": 20155392,
+   "kernel_real_dim": 316,
+   "kernel_real_dim_modp_upper": 316,
+   "lu_real_dim_by_blocks": 316,
+   "id": "N9_s1105_i004",
+   "N": 9,
+   "recheck": {
+    "primes": [
+     1000003,
+     999979,
+     999961
+    ],
+    "blocks": [],
+    "kernel_real_dim_upper_best": 316
+   },
+   "evidence": "complete_rank_transcript",
+   "matrix_sha256": "af17217e76a380d8d08a910b8f0a4a885317f9d5b3d0da2008f1324c9242642f"
+  },
+  {
+   "n_blocks": 9842,
+   "real_dim_covered": 20155392,
+   "kernel_real_dim": 316,
+   "kernel_real_dim_modp_upper": 316,
+   "lu_real_dim_by_blocks": 316,
+   "id": "N9_s1105_i005",
+   "N": 9,
+   "recheck": {
+    "primes": [
+     1000003,
+     999979,
+     999961
+    ],
+    "blocks": [],
+    "kernel_real_dim_upper_best": 316
+   },
+   "evidence": "complete_rank_transcript",
+   "matrix_sha256": "a2618afb6fd81fe52266accddc643458550d8f5e38a520619cdbc935d5292e80"
+  },
+  {
+   "n_blocks": 9842,
+   "real_dim_covered": 20155392,
+   "kernel_real_dim": 316,
+   "kernel_real_dim_modp_upper": 316,
+   "lu_real_dim_by_blocks": 316,
+   "id": "N9_s1105_i006",
+   "N": 9,
+   "recheck": {
+    "primes": [
+     1000003,
+     999979,
+     999961
+    ],
+    "blocks": [],
+    "kernel_real_dim_upper_best": 316
+   },
+   "evidence": "complete_rank_transcript",
+   "matrix_sha256": "fe058d8fb689d3628b1147e4de75be1abc993d941b1e3af58c7429bd293e0fed"
+  },
+  {
+   "n_blocks": 9842,
+   "real_dim_covered": 20155392,
+   "kernel_real_dim": 316,
+   "kernel_real_dim_modp_upper": 316,
+   "lu_real_dim_by_blocks": 316,
+   "id": "N9_s1105_i007",
+   "N": 9,
+   "recheck": {
+    "primes": [
+     1000003,
+     999979,
+     999961
+    ],
+    "blocks": [],
+    "kernel_real_dim_upper_best": 316
+   },
+   "evidence": "complete_rank_transcript",
+   "matrix_sha256": "e2adee4a948774837f992f35237258a036e78c22f5bc474205cff2f7e4a55bf8"
+  },
+  {
+   "n_blocks": 9842,
+   "real_dim_covered": 20155392,
+   "kernel_real_dim": 316,
+   "kernel_real_dim_modp_upper": 316,
+   "lu_real_dim_by_blocks": 316,
+   "id": "N9_s1105_i008",
+   "N": 9,
+   "recheck": {
+    "primes": [
+     1000003,
+     999979,
+     999961
+    ],
+    "blocks": [],
+    "kernel_real_dim_upper_best": 316
+   },
+   "evidence": "complete_rank_transcript",
+   "matrix_sha256": "fcc2cb42b227ba5b5d422cde1b812afc4e872dae6f551613b942ad211537807b"
+  },
+  {
+   "n_blocks": 9842,
+   "real_dim_covered": 20155392,
+   "kernel_real_dim": 316,
+   "kernel_real_dim_modp_upper": 316,
+   "lu_real_dim_by_blocks": 316,
+   "id": "N9_s1105_i009",
+   "N": 9,
+   "recheck": {
+    "primes": [
+     1000003,
+     999979,
+     999961
+    ],
+    "blocks": [],
+    "kernel_real_dim_upper_best": 316
+   },
+   "evidence": "complete_rank_transcript",
+   "matrix_sha256": "3a078e3da63de8533fd6709ecdbd4fabec2e339f661278c7eb41fa1ef6cc7b51"
+  },
+  {
+   "n_blocks": 9842,
+   "real_dim_covered": 20155392,
+   "kernel_real_dim": 316,
+   "kernel_real_dim_modp_upper": 318,
+   "lu_real_dim_by_blocks": 316,
+   "id": "N9_s1105_i010",
+   "N": 9,
+   "recheck": {
+    "primes": [
+     1000003,
+     999979,
+     999961
+    ],
+    "blocks": [
+     {
+      "k": 9935,
+      "self_conj": false,
+      "nullity_upper": {
+       "1000003": 1,
+       "999979": 0,
+       "999961": 0
+      },
+      "best_upper": 0
+     }
+    ],
+    "kernel_real_dim_upper_best": 316
+   },
+   "evidence": "complete_rank_transcript",
+   "matrix_sha256": "60e5f4931fdfbba6a3b46ef179f8395938bbed7f4214d8e8130cdd814b55b0f1"
+  },
+  {
+   "n_blocks": 9842,
+   "real_dim_covered": 20155392,
+   "kernel_real_dim": 316,
+   "kernel_real_dim_modp_upper": 316,
+   "lu_real_dim_by_blocks": 316,
+   "id": "N9_s1105_i011",
+   "N": 9,
+   "recheck": {
+    "primes": [
+     1000003,
+     999979,
+     999961
+    ],
+    "blocks": [],
+    "kernel_real_dim_upper_best": 316
+   },
+   "evidence": "complete_rank_transcript",
+   "matrix_sha256": "c83c02ae9ed15132c8596489d7d8d0fb5a1d90074e8e49437abfcc3078ca55a4"
+  },
+  {
+   "n_blocks": 9842,
+   "real_dim_covered": 20155392,
+   "kernel_real_dim": 316,
+   "kernel_real_dim_modp_upper": 316,
+   "lu_real_dim_by_blocks": 316,
+   "id": "N9_s1105_i012",
+   "N": 9,
+   "recheck": {
+    "primes": [
+     1000003,
+     999979,
+     999961
+    ],
+    "blocks": [],
+    "kernel_real_dim_upper_best": 316
+   },
+   "evidence": "complete_rank_transcript",
+   "matrix_sha256": "323ae36d751a89ed3cc830f05ebb24a242b7ff8c7ed5e0399720e4983ea6bb8b"
+  },
+  {
+   "n_blocks": 9842,
+   "real_dim_covered": 20155392,
+   "kernel_real_dim": 316,
+   "kernel_real_dim_modp_upper": 316,
+   "lu_real_dim_by_blocks": 316,
+   "id": "N9_s1105_i013",
+   "N": 9,
+   "recheck": {
+    "primes": [
+     1000003,
+     999979,
+     999961
+    ],
+    "blocks": [],
+    "kernel_real_dim_upper_best": 316
+   },
+   "evidence": "complete_rank_transcript",
+   "matrix_sha256": "701a89db2168038d6497defa14aaff7ef27f01686f3c9b50b258c254772c8292"
+  },
+  {
+   "n_blocks": 9842,
+   "real_dim_covered": 20155392,
+   "kernel_real_dim": 316,
+   "kernel_real_dim_modp_upper": 318,
+   "lu_real_dim_by_blocks": 316,
+   "id": "N9_s1105_i014",
+   "N": 9,
+   "recheck": {
+    "primes": [
+     1000003,
+     999979,
+     999961
+    ],
+    "blocks": [
+     {
+      "k": 12273,
+      "self_conj": false,
+      "nullity_upper": {
+       "1000003": 1,
+       "999979": 0,
+       "999961": 0
+      },
+      "best_upper": 0
+     }
+    ],
+    "kernel_real_dim_upper_best": 316
+   },
+   "evidence": "complete_rank_transcript",
+   "matrix_sha256": "e6181520cccad132dc182801036bbc10a3414a69a239bb98807e39cbb8d34ed5"
+  },
+  {
+   "n_blocks": 9842,
+   "real_dim_covered": 20155392,
+   "kernel_real_dim": 316,
+   "kernel_real_dim_modp_upper": 316,
+   "lu_real_dim_by_blocks": 316,
+   "id": "N9_s1105_i015",
+   "N": 9,
+   "recheck": {
+    "primes": [
+     1000003,
+     999979,
+     999961
+    ],
+    "blocks": [],
+    "kernel_real_dim_upper_best": 316
+   },
+   "evidence": "complete_rank_transcript",
+   "matrix_sha256": "d68544d0e030ee0b300b714a29e2b9a5f10aa31f32af3a42ba5abe8473687a59"
+  },
+  {
+   "n_blocks": 9842,
+   "real_dim_covered": 20155392,
+   "kernel_real_dim": 316,
+   "kernel_real_dim_modp_upper": 316,
+   "lu_real_dim_by_blocks": 316,
+   "id": "N9_s1105_i017",
+   "N": 9,
+   "recheck": {
+    "primes": [
+     1000003,
+     999979,
+     999961
+    ],
+    "blocks": [],
+    "kernel_real_dim_upper_best": 316
+   },
+   "evidence": "complete_rank_transcript",
+   "matrix_sha256": "35a0afae55b113e778cf2425da39bb7dae8ab771aef978f0f0936ba3906eed0f"
+  },
+  {
+   "n_blocks": 9842,
+   "real_dim_covered": 20155392,
+   "kernel_real_dim": 316,
+   "kernel_real_dim_modp_upper": 316,
+   "lu_real_dim_by_blocks": 316,
+   "id": "N9_s1105_i018",
+   "N": 9,
+   "recheck": {
+    "primes": [
+     1000003,
+     999979,
+     999961
+    ],
+    "blocks": [],
+    "kernel_real_dim_upper_best": 316
+   },
+   "evidence": "complete_rank_transcript",
+   "matrix_sha256": "7d5737b8bc4c0510ebc86e5cc7e3965a1b95bf5bf76822aa3996cff3561e7120"
+  },
+  {
+   "n_blocks": 9842,
+   "real_dim_covered": 20155392,
+   "kernel_real_dim": 316,
+   "kernel_real_dim_modp_upper": 316,
+   "lu_real_dim_by_blocks": 316,
+   "id": "N9_s1105_i019",
+   "N": 9,
+   "recheck": {
+    "primes": [
+     1000003,
+     999979,
+     999961
+    ],
+    "blocks": [],
+    "kernel_real_dim_upper_best": 316
+   },
+   "evidence": "complete_rank_transcript",
+   "matrix_sha256": "ba024f477036e776949f7229c71eb2b437176000bbcf022b0f7a99ec7cc597bf"
+  },
+  {
+   "n_blocks": 9842,
+   "real_dim_covered": 20155392,
+   "kernel_real_dim": 316,
+   "kernel_real_dim_modp_upper": 318,
+   "lu_real_dim_by_blocks": 316,
+   "id": "N9_s1105_i020",
+   "N": 9,
+   "recheck": {
+    "primes": [
+     1000003,
+     999979,
+     999961
+    ],
+    "blocks": [
+     {
+      "k": 12184,
+      "self_conj": false,
+      "nullity_upper": {
+       "1000003": 1,
+       "999979": 0,
+       "999961": 0
+      },
+      "best_upper": 0
+     }
+    ],
+    "kernel_real_dim_upper_best": 316
+   },
+   "evidence": "complete_rank_transcript",
+   "matrix_sha256": "857acbbcd5e281a640fa9dd659e7f0b2652044bb12b10c90130162bc58cb1359"
+  },
+  {
+   "n_blocks": 9842,
+   "real_dim_covered": 20155392,
+   "kernel_real_dim": 316,
+   "kernel_real_dim_modp_upper": 316,
+   "lu_real_dim_by_blocks": 316,
+   "id": "N9_s1105_i021",
+   "N": 9,
+   "recheck": {
+    "primes": [
+     1000003,
+     999979,
+     999961
+    ],
+    "blocks": [],
+    "kernel_real_dim_upper_best": 316
+   },
+   "evidence": "complete_rank_transcript",
+   "matrix_sha256": "2e00fcc73733a6f0da83caae3b476aab55b1dbd1f8473264de36323272596e6d"
+  },
+  {
+   "n_blocks": 9842,
+   "real_dim_covered": 20155392,
+   "kernel_real_dim": 316,
+   "kernel_real_dim_modp_upper": 316,
+   "lu_real_dim_by_blocks": 316,
+   "id": "N9_s1105_i022",
+   "N": 9,
+   "recheck": {
+    "primes": [
+     1000003,
+     999979,
+     999961
+    ],
+    "blocks": [],
+    "kernel_real_dim_upper_best": 316
+   },
+   "evidence": "complete_rank_transcript",
+   "matrix_sha256": "d824b3f79e72a71a3d32c680b4fc35956d9ed203fa8c69d5c7218d8aead68672"
+  },
+  {
+   "n_blocks": 9842,
+   "real_dim_covered": 20155392,
+   "kernel_real_dim": 316,
+   "kernel_real_dim_modp_upper": 318,
+   "lu_real_dim_by_blocks": 316,
+   "id": "N9_s1105_i023",
+   "N": 9,
+   "recheck": {
+    "primes": [
+     1000003,
+     999979,
+     999961
+    ],
+    "blocks": [
+     {
+      "k": 8593,
+      "self_conj": false,
+      "nullity_upper": {
+       "1000003": 1,
+       "999979": 0,
+       "999961": 0
+      },
+      "best_upper": 0
+     }
+    ],
+    "kernel_real_dim_upper_best": 316
+   },
+   "evidence": "complete_rank_transcript",
+   "matrix_sha256": "2cb406a184035767c0188399c0abba6d7cd0a057f87bbfcb72a6cc3d3aea4a95"
+  },
+  {
+   "n_blocks": 9842,
+   "real_dim_covered": 20155392,
+   "kernel_real_dim": 316,
+   "kernel_real_dim_modp_upper": 316,
+   "lu_real_dim_by_blocks": 316,
+   "id": "N9_s1105_i024",
+   "N": 9,
+   "recheck": {
+    "primes": [
+     1000003,
+     999979,
+     999961
+    ],
+    "blocks": [],
+    "kernel_real_dim_upper_best": 316
+   },
+   "evidence": "complete_rank_transcript",
+   "matrix_sha256": "04311bcba14cadde6fcbd2a9e6a7107b2dc8516e077fb3206d5c19ecd108eacb"
+  },
+  {
+   "n_blocks": 9842,
+   "real_dim_covered": 20155392,
+   "kernel_real_dim": 316,
+   "kernel_real_dim_modp_upper": 316,
+   "lu_real_dim_by_blocks": 316,
+   "id": "N9_s1106_i000",
+   "N": 9,
+   "recheck": {
+    "primes": [
+     1000003,
+     999979,
+     999961
+    ],
+    "blocks": [],
+    "kernel_real_dim_upper_best": 316
+   },
+   "evidence": "summary_only",
+   "matrix_sha256": "b04c4dd9771fd23409c2237c74ff9c46069d80a155d9afb2592049db075a036c"
+  },
+  {
+   "n_blocks": 9842,
+   "real_dim_covered": 20155392,
+   "kernel_real_dim": 316,
+   "kernel_real_dim_modp_upper": 316,
+   "lu_real_dim_by_blocks": 316,
+   "id": "N9_s1106_i001",
+   "N": 9,
+   "recheck": {
+    "primes": [
+     1000003,
+     999979,
+     999961
+    ],
+    "blocks": [],
+    "kernel_real_dim_upper_best": 316
+   },
+   "evidence": "complete_rank_transcript",
+   "matrix_sha256": "eb9ff90ecc59bde20dbff11d6c5b2161704707a6bbd2b7f41fa57515ec828f12"
+  },
+  {
+   "n_blocks": 9842,
+   "real_dim_covered": 20155392,
+   "kernel_real_dim": 316,
+   "kernel_real_dim_modp_upper": 318,
+   "lu_real_dim_by_blocks": 316,
+   "id": "N9_s1106_i002",
+   "N": 9,
+   "recheck": {
+    "primes": [
+     1000003,
+     999979,
+     999961
+    ],
+    "blocks": [
+     {
+      "k": 11754,
+      "self_conj": false,
+      "nullity_upper": {
+       "1000003": 1,
+       "999979": 0,
+       "999961": 0
+      },
+      "best_upper": 0
+     }
+    ],
+    "kernel_real_dim_upper_best": 316
+   },
+   "evidence": "complete_rank_transcript",
+   "matrix_sha256": "50b199940972a88090901f453fd1c29a13652c2c2092a27ebae07ad0dcd090f7"
+  },
+  {
+   "n_blocks": 9842,
+   "real_dim_covered": 20155392,
+   "kernel_real_dim": 316,
+   "kernel_real_dim_modp_upper": 316,
+   "lu_real_dim_by_blocks": 316,
+   "id": "N9_s1106_i003",
+   "N": 9,
+   "recheck": {
+    "primes": [
+     1000003,
+     999979,
+     999961
+    ],
+    "blocks": [],
+    "kernel_real_dim_upper_best": 316
+   },
+   "evidence": "complete_rank_transcript",
+   "matrix_sha256": "28dd6978a5b1272cea3f2a3d55ed7feb14242ad24d869f5bfcdd0aa41fff63d5"
+  },
+  {
+   "n_blocks": 9842,
+   "real_dim_covered": 20155392,
+   "kernel_real_dim": 316,
+   "kernel_real_dim_modp_upper": 316,
+   "lu_real_dim_by_blocks": 316,
+   "id": "N9_s1106_i004",
+   "N": 9,
+   "recheck": {
+    "primes": [
+     1000003,
+     999979,
+     999961
+    ],
+    "blocks": [],
+    "kernel_real_dim_upper_best": 316
+   },
+   "evidence": "complete_rank_transcript",
+   "matrix_sha256": "aef3d7caa6a0a1b88d6a2781a64cb79615ed947928ac30a063a5226659c6e651"
+  },
+  {
+   "n_blocks": 9842,
+   "real_dim_covered": 20155392,
+   "kernel_real_dim": 316,
+   "kernel_real_dim_modp_upper": 316,
+   "lu_real_dim_by_blocks": 316,
+   "id": "N9_s1106_i005",
+   "N": 9,
+   "recheck": {
+    "primes": [
+     1000003,
+     999979,
+     999961
+    ],
+    "blocks": [],
+    "kernel_real_dim_upper_best": 316
+   },
+   "evidence": "complete_rank_transcript",
+   "matrix_sha256": "8daab84a0e7f0d6f39ceae8661684f3f14ab4d65f120eba170e4cdea37180469"
+  },
+  {
+   "n_blocks": 9842,
+   "real_dim_covered": 20155392,
+   "kernel_real_dim": 316,
+   "kernel_real_dim_modp_upper": 316,
+   "lu_real_dim_by_blocks": 316,
+   "id": "N9_s1106_i006",
+   "N": 9,
+   "recheck": {
+    "primes": [
+     1000003,
+     999979,
+     999961
+    ],
+    "blocks": [],
+    "kernel_real_dim_upper_best": 316
+   },
+   "evidence": "complete_rank_transcript",
+   "matrix_sha256": "53e5167a537e3b50a6a3416383bfc75edfadfd3de5d81f580fddffca4c5d1f67"
+  },
+  {
+   "n_blocks": 9842,
+   "real_dim_covered": 20155392,
+   "kernel_real_dim": 316,
+   "kernel_real_dim_modp_upper": 316,
+   "lu_real_dim_by_blocks": 316,
+   "id": "N9_s1106_i007",
+   "N": 9,
+   "recheck": {
+    "primes": [
+     1000003,
+     999979,
+     999961
+    ],
+    "blocks": [],
+    "kernel_real_dim_upper_best": 316
+   },
+   "evidence": "complete_rank_transcript",
+   "matrix_sha256": "2c46b1df32068b6caed4865b629690f629675b5b4d3818b31f4e212e77ed3afa"
+  },
+  {
+   "n_blocks": 9842,
+   "real_dim_covered": 20155392,
+   "kernel_real_dim": 316,
+   "kernel_real_dim_modp_upper": 316,
+   "lu_real_dim_by_blocks": 316,
+   "id": "N9_s1106_i008",
+   "N": 9,
+   "recheck": {
+    "primes": [
+     1000003,
+     999979,
+     999961
+    ],
+    "blocks": [],
+    "kernel_real_dim_upper_best": 316
+   },
+   "evidence": "complete_rank_transcript",
+   "matrix_sha256": "3bb49a23462bb9d28f6e1b14d2838e7f591554250f8ec562e2e430de9b33bcb6"
+  },
+  {
+   "n_blocks": 9842,
+   "real_dim_covered": 20155392,
+   "kernel_real_dim": 316,
+   "kernel_real_dim_modp_upper": 316,
+   "lu_real_dim_by_blocks": 316,
+   "id": "N9_s1106_i009",
+   "N": 9,
+   "recheck": {
+    "primes": [
+     1000003,
+     999979,
+     999961
+    ],
+    "blocks": [],
+    "kernel_real_dim_upper_best": 316
+   },
+   "evidence": "complete_rank_transcript",
+   "matrix_sha256": "058b10ff1640d8be2954fc7412cb0fedbe4f7549d5378363c9e811b3764ca3dc"
+  },
+  {
+   "n_blocks": 9842,
+   "real_dim_covered": 20155392,
+   "kernel_real_dim": 316,
+   "kernel_real_dim_modp_upper": 316,
+   "lu_real_dim_by_blocks": 316,
+   "id": "N9_s1106_i010",
+   "N": 9,
+   "recheck": {
+    "primes": [
+     1000003,
+     999979,
+     999961
+    ],
+    "blocks": [],
+    "kernel_real_dim_upper_best": 316
+   },
+   "evidence": "complete_rank_transcript",
+   "matrix_sha256": "46c7d89b217ac679140354f753f975c59efa3094f96c3901fd8348fd9458a90c"
+  },
+  {
+   "n_blocks": 9842,
+   "real_dim_covered": 20155392,
+   "kernel_real_dim": 316,
+   "kernel_real_dim_modp_upper": 316,
+   "lu_real_dim_by_blocks": 316,
+   "id": "N9_s1106_i011",
+   "N": 9,
+   "recheck": {
+    "primes": [
+     1000003,
+     999979,
+     999961
+    ],
+    "blocks": [],
+    "kernel_real_dim_upper_best": 316
+   },
+   "evidence": "complete_rank_transcript",
+   "matrix_sha256": "37e3f51e0095f6ee2119945769f528a8589019350771719d387d530f1e2a1945"
+  },
+  {
+   "n_blocks": 9842,
+   "real_dim_covered": 20155392,
+   "kernel_real_dim": 316,
+   "kernel_real_dim_modp_upper": 316,
+   "lu_real_dim_by_blocks": 316,
+   "id": "N9_s1106_i012",
+   "N": 9,
+   "recheck": {
+    "primes": [
+     1000003,
+     999979,
+     999961
+    ],
+    "blocks": [],
+    "kernel_real_dim_upper_best": 316
+   },
+   "evidence": "complete_rank_transcript",
+   "matrix_sha256": "0667500e03972c6693f0cb3d7b54ccfe26d87260d7e2547f20527bc22b657c5b"
+  },
+  {
+   "n_blocks": 9842,
+   "real_dim_covered": 20155392,
+   "kernel_real_dim": 316,
+   "kernel_real_dim_modp_upper": 316,
+   "lu_real_dim_by_blocks": 316,
+   "id": "N9_s1106_i013",
+   "N": 9,
+   "recheck": {
+    "primes": [
+     1000003,
+     999979,
+     999961
+    ],
+    "blocks": [],
+    "kernel_real_dim_upper_best": 316
+   },
+   "evidence": "complete_rank_transcript",
+   "matrix_sha256": "bf8550cd4c33751a0822cb04ac812cedf6162cdfb3e0e27608317481b3d8fc46"
+  },
+  {
+   "n_blocks": 9842,
+   "real_dim_covered": 20155392,
+   "kernel_real_dim": 316,
+   "kernel_real_dim_modp_upper": 316,
+   "lu_real_dim_by_blocks": 316,
+   "id": "N9_s1106_i014",
+   "N": 9,
+   "recheck": {
+    "primes": [
+     1000003,
+     999979,
+     999961
+    ],
+    "blocks": [],
+    "kernel_real_dim_upper_best": 316
+   },
+   "evidence": "complete_rank_transcript",
+   "matrix_sha256": "ea2681852a4e907e210d53cf8e7a905aa0a400f81dd074d0ef83a95b458a7824"
+  },
+  {
+   "n_blocks": 9842,
+   "real_dim_covered": 20155392,
+   "kernel_real_dim": 316,
+   "kernel_real_dim_modp_upper": 320,
+   "lu_real_dim_by_blocks": 316,
+   "id": "N9_s1106_i015",
+   "N": 9,
+   "recheck": {
+    "primes": [
+     1000003,
+     999979,
+     999961
+    ],
+    "blocks": [
+     {
+      "k": 115,
+      "self_conj": false,
+      "nullity_upper": {
+       "1000003": 1,
+       "999979": 0,
+       "999961": 0
+      },
+      "best_upper": 0
+     },
+     {
+      "k": 3632,
+      "self_conj": false,
+      "nullity_upper": {
+       "1000003": 1,
+       "999979": 0,
+       "999961": 0
+      },
+      "best_upper": 0
+     }
+    ],
+    "kernel_real_dim_upper_best": 316
+   },
+   "evidence": "complete_rank_transcript",
+   "matrix_sha256": "5070ea5b645e549e9afe0830729bd50b3be9c5f1609f417a32b1c0276ae8ba8d"
+  },
+  {
+   "n_blocks": 9842,
+   "real_dim_covered": 20155392,
+   "kernel_real_dim": 316,
+   "kernel_real_dim_modp_upper": 318,
+   "lu_real_dim_by_blocks": 316,
+   "id": "N9_s1106_i016",
+   "N": 9,
+   "recheck": {
+    "primes": [
+     1000003,
+     999979,
+     999961
+    ],
+    "blocks": [
+     {
+      "k": 3927,
+      "self_conj": false,
+      "nullity_upper": {
+       "1000003": 1,
+       "999979": 0,
+       "999961": 0
+      },
+      "best_upper": 0
+     }
+    ],
+    "kernel_real_dim_upper_best": 316
+   },
+   "evidence": "complete_rank_transcript",
+   "matrix_sha256": "9d42f7015fc9e940d92c68f5a296132747b0c83c26f90c6920ecb8866d96e5ad"
+  },
+  {
+   "n_blocks": 9842,
+   "real_dim_covered": 20155392,
+   "kernel_real_dim": 316,
+   "kernel_real_dim_modp_upper": 316,
+   "lu_real_dim_by_blocks": 316,
+   "id": "N9_s1106_i017",
+   "N": 9,
+   "recheck": {
+    "primes": [
+     1000003,
+     999979,
+     999961
+    ],
+    "blocks": [],
+    "kernel_real_dim_upper_best": 316
+   },
+   "evidence": "complete_rank_transcript",
+   "matrix_sha256": "aafd40e8cab82b5d988b8a5a1caf083621d04c6770ba004c4c011140e31867ed"
+  },
+  {
+   "n_blocks": 9842,
+   "real_dim_covered": 20155392,
+   "kernel_real_dim": 316,
+   "kernel_real_dim_modp_upper": 316,
+   "lu_real_dim_by_blocks": 316,
+   "id": "N9_s1106_i018",
+   "N": 9,
+   "recheck": {
+    "primes": [
+     1000003,
+     999979,
+     999961
+    ],
+    "blocks": [],
+    "kernel_real_dim_upper_best": 316
+   },
+   "evidence": "complete_rank_transcript",
+   "matrix_sha256": "265fd79c7260ed773c1b414ddf4ea83dcc6826823352607de5f6c0744eff2676"
+  },
+  {
+   "n_blocks": 9842,
+   "real_dim_covered": 20155392,
+   "kernel_real_dim": 316,
+   "kernel_real_dim_modp_upper": 316,
+   "lu_real_dim_by_blocks": 316,
+   "id": "N9_s1106_i019",
+   "N": 9,
+   "recheck": {
+    "primes": [
+     1000003,
+     999979,
+     999961
+    ],
+    "blocks": [],
+    "kernel_real_dim_upper_best": 316
+   },
+   "evidence": "complete_rank_transcript",
+   "matrix_sha256": "4c01ca69c1a95482b41b862694ffb8856e355b41d01515b3d0c7fc271caec0b1"
+  },
+  {
+   "n_blocks": 9842,
+   "real_dim_covered": 20155392,
+   "kernel_real_dim": 316,
+   "kernel_real_dim_modp_upper": 316,
+   "lu_real_dim_by_blocks": 316,
+   "id": "N9_s1106_i020",
+   "N": 9,
+   "recheck": {
+    "primes": [
+     1000003,
+     999979,
+     999961
+    ],
+    "blocks": [],
+    "kernel_real_dim_upper_best": 316
+   },
+   "evidence": "complete_rank_transcript",
+   "matrix_sha256": "9ef62f272d29c8b726a6520f4e8c35f44bbec32b507409fcc293d1c90aa0c8ea"
+  },
+  {
+   "n_blocks": 9842,
+   "real_dim_covered": 20155392,
+   "kernel_real_dim": 316,
+   "kernel_real_dim_modp_upper": 318,
+   "lu_real_dim_by_blocks": 316,
+   "id": "N9_s1106_i021",
+   "N": 9,
+   "recheck": {
+    "primes": [
+     1000003,
+     999979,
+     999961
+    ],
+    "blocks": [
+     {
+      "k": 13040,
+      "self_conj": false,
+      "nullity_upper": {
+       "1000003": 1,
+       "999979": 0,
+       "999961": 0
+      },
+      "best_upper": 0
+     }
+    ],
+    "kernel_real_dim_upper_best": 316
+   },
+   "evidence": "complete_rank_transcript",
+   "matrix_sha256": "abb1584492ae68300a3a6fed83a51aa8e82f9f82bf17780dcd2b1250e7e348ba"
+  },
+  {
+   "n_blocks": 9842,
+   "real_dim_covered": 20155392,
+   "kernel_real_dim": 317,
+   "kernel_real_dim_modp_upper": 319,
+   "lu_real_dim_by_blocks": 316,
+   "id": "N9_s1106_i022",
+   "N": 9,
+   "recheck": {
+    "primes": [
+     1000003,
+     999979,
+     999961
+    ],
+    "blocks": [
+     {
+      "k": 9359,
+      "self_conj": false,
+      "nullity_upper": {
+       "1000003": 1,
+       "999979": 0,
+       "999961": 0
+      },
+      "best_upper": 0
+     }
+    ],
+    "kernel_real_dim_upper_best": 317
+   },
+   "evidence": "summary_only",
+   "matrix_sha256": "fb49d80a22b17d436b948eaf85a501eb43a7f3cf045ea3160e001f099099b034"
+  },
+  {
+   "n_blocks": 9842,
+   "real_dim_covered": 20155392,
+   "kernel_real_dim": 316,
+   "kernel_real_dim_modp_upper": 316,
+   "lu_real_dim_by_blocks": 316,
+   "id": "N9_s1106_i023",
+   "N": 9,
+   "recheck": {
+    "primes": [
+     1000003,
+     999979,
+     999961
+    ],
+    "blocks": [],
+    "kernel_real_dim_upper_best": 316
+   },
+   "evidence": "complete_rank_transcript",
+   "matrix_sha256": "f49ea30e2f434ab4816be507f6c9e91fc59da108f61458757d6a367a5b556caa"
+  },
+  {
+   "n_blocks": 9842,
+   "real_dim_covered": 20155392,
+   "kernel_real_dim": 316,
+   "kernel_real_dim_modp_upper": 316,
+   "lu_real_dim_by_blocks": 316,
+   "id": "N9_s1106_i024",
+   "N": 9,
+   "recheck": {
+    "primes": [
+     1000003,
+     999979,
+     999961
+    ],
+    "blocks": [],
+    "kernel_real_dim_upper_best": 316
+   },
+   "evidence": "complete_rank_transcript",
+   "matrix_sha256": "418ca827e2b9749402a113d9d82ed625b1a6f8452c498bee3c0f5219489a3bb8"
+  },
+  {
+   "n_blocks": 9842,
+   "real_dim_covered": 20155392,
+   "kernel_real_dim": 316,
+   "kernel_real_dim_modp_upper": 320,
+   "lu_real_dim_by_blocks": 316,
+   "id": "N9_s1107_i000",
+   "N": 9,
+   "recheck": {
+    "primes": [
+     1000003,
+     999979,
+     999961
+    ],
+    "blocks": [
+     {
+      "k": 2564,
+      "self_conj": false,
+      "nullity_upper": {
+       "1000003": 1,
+       "999979": 0,
+       "999961": 0
+      },
+      "best_upper": 0
+     },
+     {
+      "k": 10668,
+      "self_conj": false,
+      "nullity_upper": {
+       "1000003": 1,
+       "999979": 0,
+       "999961": 0
+      },
+      "best_upper": 0
+     }
+    ],
+    "kernel_real_dim_upper_best": 316
+   },
+   "evidence": "summary_only",
+   "matrix_sha256": "10785456d68499c4034788e6496e11bda85fc8f711052b0e9547c8bcb07e76f1"
+  },
+  {
+   "n_blocks": 9842,
+   "real_dim_covered": 20155392,
+   "kernel_real_dim": 316,
+   "kernel_real_dim_modp_upper": 316,
+   "lu_real_dim_by_blocks": 316,
+   "id": "N9_s1107_i001",
+   "N": 9,
+   "recheck": {
+    "primes": [
+     1000003,
+     999979,
+     999961
+    ],
+    "blocks": [],
+    "kernel_real_dim_upper_best": 316
+   },
+   "evidence": "complete_rank_transcript",
+   "matrix_sha256": "b691936ad918c4d31da7d0d2cc1895c34fc1f2e41392fc0d482359045a525d9d"
+  },
+  {
+   "n_blocks": 9842,
+   "real_dim_covered": 20155392,
+   "kernel_real_dim": 316,
+   "kernel_real_dim_modp_upper": 316,
+   "lu_real_dim_by_blocks": 316,
+   "id": "N9_s1107_i002",
+   "N": 9,
+   "recheck": {
+    "primes": [
+     1000003,
+     999979,
+     999961
+    ],
+    "blocks": [],
+    "kernel_real_dim_upper_best": 316
+   },
+   "evidence": "complete_rank_transcript",
+   "matrix_sha256": "68d6cf42782405b773ef8583f05156567b398588839bc3fe94bbe7f641c37984"
+  },
+  {
+   "n_blocks": 9842,
+   "real_dim_covered": 20155392,
+   "kernel_real_dim": 316,
+   "kernel_real_dim_modp_upper": 318,
+   "lu_real_dim_by_blocks": 316,
+   "id": "N9_s1107_i003",
+   "N": 9,
+   "recheck": {
+    "primes": [
+     1000003,
+     999979,
+     999961
+    ],
+    "blocks": [
+     {
+      "k": 11623,
+      "self_conj": false,
+      "nullity_upper": {
+       "1000003": 1,
+       "999979": 0,
+       "999961": 0
+      },
+      "best_upper": 0
+     }
+    ],
+    "kernel_real_dim_upper_best": 316
+   },
+   "evidence": "complete_rank_transcript",
+   "matrix_sha256": "b2cae4db22bb0b1d16684814cd7f8c845b8224c585b883305a3b3b5f7878a1fc"
+  },
+  {
+   "n_blocks": 9842,
+   "real_dim_covered": 20155392,
+   "kernel_real_dim": 316,
+   "kernel_real_dim_modp_upper": 316,
+   "lu_real_dim_by_blocks": 316,
+   "id": "N9_s1107_i004",
+   "N": 9,
+   "recheck": {
+    "primes": [
+     1000003,
+     999979,
+     999961
+    ],
+    "blocks": [],
+    "kernel_real_dim_upper_best": 316
+   },
+   "evidence": "complete_rank_transcript",
+   "matrix_sha256": "ac8fb08dfe469264a1a16e4f19d3a68ecd832ae2959e6f7f3a902825c73cdf92"
+  },
+  {
+   "n_blocks": 9842,
+   "real_dim_covered": 20155392,
+   "kernel_real_dim": 316,
+   "kernel_real_dim_modp_upper": 316,
+   "lu_real_dim_by_blocks": 316,
+   "id": "N9_s1107_i005",
+   "N": 9,
+   "recheck": {
+    "primes": [
+     1000003,
+     999979,
+     999961
+    ],
+    "blocks": [],
+    "kernel_real_dim_upper_best": 316
+   },
+   "evidence": "complete_rank_transcript",
+   "matrix_sha256": "ec1ba124143f680d6bba116fb02c3772c7526210267720b7b850051306927e81"
+  },
+  {
+   "n_blocks": 9842,
+   "real_dim_covered": 20155392,
+   "kernel_real_dim": 316,
+   "kernel_real_dim_modp_upper": 318,
+   "lu_real_dim_by_blocks": 316,
+   "id": "N9_s1107_i006",
+   "N": 9,
+   "recheck": {
+    "primes": [
+     1000003,
+     999979,
+     999961
+    ],
+    "blocks": [
+     {
+      "k": 12460,
+      "self_conj": false,
+      "nullity_upper": {
+       "1000003": 1,
+       "999979": 0,
+       "999961": 0
+      },
+      "best_upper": 0
+     }
+    ],
+    "kernel_real_dim_upper_best": 316
+   },
+   "evidence": "complete_rank_transcript",
+   "matrix_sha256": "4b0cb5716359334ea66228cb9edb6f967995a4502e66b1c5db2a094769549047"
+  },
+  {
+   "n_blocks": 9842,
+   "real_dim_covered": 20155392,
+   "kernel_real_dim": 316,
+   "kernel_real_dim_modp_upper": 318,
+   "lu_real_dim_by_blocks": 316,
+   "id": "N9_s1107_i007",
+   "N": 9,
+   "recheck": {
+    "primes": [
+     1000003,
+     999979,
+     999961
+    ],
+    "blocks": [
+     {
+      "k": 10774,
+      "self_conj": false,
+      "nullity_upper": {
+       "1000003": 1,
+       "999979": 0,
+       "999961": 0
+      },
+      "best_upper": 0
+     }
+    ],
+    "kernel_real_dim_upper_best": 316
+   },
+   "evidence": "complete_rank_transcript",
+   "matrix_sha256": "4d1fb5b1c410b2d5b8d95b452c576b2d96a83d4abf7a66d3a8799813f431f708"
+  },
+  {
+   "n_blocks": 9842,
+   "real_dim_covered": 20155392,
+   "kernel_real_dim": 316,
+   "kernel_real_dim_modp_upper": 318,
+   "lu_real_dim_by_blocks": 316,
+   "id": "N9_s1107_i008",
+   "N": 9,
+   "recheck": {
+    "primes": [
+     1000003,
+     999979,
+     999961
+    ],
+    "blocks": [
+     {
+      "k": 7779,
+      "self_conj": false,
+      "nullity_upper": {
+       "1000003": 1,
+       "999979": 0,
+       "999961": 0
+      },
+      "best_upper": 0
+     }
+    ],
+    "kernel_real_dim_upper_best": 316
+   },
+   "evidence": "complete_rank_transcript",
+   "matrix_sha256": "b538dd3cf9ad2bd49945b40986d301a929c0da31331baa980a1077cf039d36a7"
+  },
+  {
+   "n_blocks": 9842,
+   "real_dim_covered": 20155392,
+   "kernel_real_dim": 316,
+   "kernel_real_dim_modp_upper": 316,
+   "lu_real_dim_by_blocks": 316,
+   "id": "N9_s1107_i009",
+   "N": 9,
+   "recheck": {
+    "primes": [
+     1000003,
+     999979,
+     999961
+    ],
+    "blocks": [],
+    "kernel_real_dim_upper_best": 316
+   },
+   "evidence": "complete_rank_transcript",
+   "matrix_sha256": "cce267541b55ab4c0fa755fe994d913cdc89b370506f748eede0b69960b131e7"
+  },
+  {
+   "n_blocks": 9842,
+   "real_dim_covered": 20155392,
+   "kernel_real_dim": 316,
+   "kernel_real_dim_modp_upper": 318,
+   "lu_real_dim_by_blocks": 316,
+   "id": "N9_s1107_i010",
+   "N": 9,
+   "recheck": {
+    "primes": [
+     1000003,
+     999979,
+     999961
+    ],
+    "blocks": [
+     {
+      "k": 8876,
+      "self_conj": false,
+      "nullity_upper": {
+       "1000003": 1,
+       "999979": 0,
+       "999961": 0
+      },
+      "best_upper": 0
+     }
+    ],
+    "kernel_real_dim_upper_best": 316
+   },
+   "evidence": "complete_rank_transcript",
+   "matrix_sha256": "e2a81692c4dc9b58820ffb6c5c7b1f80589eb9b057bb94ce108662478a7a1619"
+  },
+  {
+   "n_blocks": 9842,
+   "real_dim_covered": 20155392,
+   "kernel_real_dim": 316,
+   "kernel_real_dim_modp_upper": 316,
+   "lu_real_dim_by_blocks": 316,
+   "id": "N9_s1107_i011",
+   "N": 9,
+   "recheck": {
+    "primes": [
+     1000003,
+     999979,
+     999961
+    ],
+    "blocks": [],
+    "kernel_real_dim_upper_best": 316
+   },
+   "evidence": "complete_rank_transcript",
+   "matrix_sha256": "56f798330addb486da5b040a83feae75353ef2cae265c43c43721c25435780e7"
+  },
+  {
+   "n_blocks": 9842,
+   "real_dim_covered": 20155392,
+   "kernel_real_dim": 316,
+   "kernel_real_dim_modp_upper": 316,
+   "lu_real_dim_by_blocks": 316,
+   "id": "N9_s1107_i012",
+   "N": 9,
+   "recheck": {
+    "primes": [
+     1000003,
+     999979,
+     999961
+    ],
+    "blocks": [],
+    "kernel_real_dim_upper_best": 316
+   },
+   "evidence": "complete_rank_transcript",
+   "matrix_sha256": "fd32bb7ed2bad801f95cc9490a0e94e7faf302f83f2eda854982e3f83cebf55d"
+  },
+  {
+   "n_blocks": 9842,
+   "real_dim_covered": 20155392,
+   "kernel_real_dim": 316,
+   "kernel_real_dim_modp_upper": 318,
+   "lu_real_dim_by_blocks": 316,
+   "id": "N9_s1107_i013",
+   "N": 9,
+   "recheck": {
+    "primes": [
+     1000003,
+     999979,
+     999961
+    ],
+    "blocks": [
+     {
+      "k": 1446,
+      "self_conj": false,
+      "nullity_upper": {
+       "1000003": 1,
+       "999979": 0,
+       "999961": 0
+      },
+      "best_upper": 0
+     }
+    ],
+    "kernel_real_dim_upper_best": 316
+   },
+   "evidence": "complete_rank_transcript",
+   "matrix_sha256": "8efacfd7140bc14d49746e70ea8505c6fdce6d57d8c4b7a8dd44bb43df9641c3"
+  },
+  {
+   "n_blocks": 9842,
+   "real_dim_covered": 20155392,
+   "kernel_real_dim": 316,
+   "kernel_real_dim_modp_upper": 316,
+   "lu_real_dim_by_blocks": 316,
+   "id": "N9_s1107_i014",
+   "N": 9,
+   "recheck": {
+    "primes": [
+     1000003,
+     999979,
+     999961
+    ],
+    "blocks": [],
+    "kernel_real_dim_upper_best": 316
+   },
+   "evidence": "complete_rank_transcript",
+   "matrix_sha256": "52fd8742578e9158a68d6aee71bf95bb75d9a3b69affb9a95ae49b9030eb5610"
+  },
+  {
+   "n_blocks": 9842,
+   "real_dim_covered": 20155392,
+   "kernel_real_dim": 316,
+   "kernel_real_dim_modp_upper": 316,
+   "lu_real_dim_by_blocks": 316,
+   "id": "N9_s1107_i015",
+   "N": 9,
+   "recheck": {
+    "primes": [
+     1000003,
+     999979,
+     999961
+    ],
+    "blocks": [],
+    "kernel_real_dim_upper_best": 316
+   },
+   "evidence": "complete_rank_transcript",
+   "matrix_sha256": "02d078831e66e4b1e3e654869d7eec48072fa0faf46066660f62e0a1665a2136"
+  },
+  {
+   "n_blocks": 9842,
+   "real_dim_covered": 20155392,
+   "kernel_real_dim": 316,
+   "kernel_real_dim_modp_upper": 316,
+   "lu_real_dim_by_blocks": 316,
+   "id": "N9_s1107_i016",
+   "N": 9,
+   "recheck": {
+    "primes": [
+     1000003,
+     999979,
+     999961
+    ],
+    "blocks": [],
+    "kernel_real_dim_upper_best": 316
+   },
+   "evidence": "complete_rank_transcript",
+   "matrix_sha256": "2ae35ba4a4e41d6967b9a845858c471e8472f7dea11dd22ca38b9c3cdd64aec9"
+  },
+  {
+   "n_blocks": 9842,
+   "real_dim_covered": 20155392,
+   "kernel_real_dim": 316,
+   "kernel_real_dim_modp_upper": 318,
+   "lu_real_dim_by_blocks": 316,
+   "id": "N9_s1107_i017",
+   "N": 9,
+   "recheck": {
+    "primes": [
+     1000003,
+     999979,
+     999961
+    ],
+    "blocks": [
+     {
+      "k": 13009,
+      "self_conj": false,
+      "nullity_upper": {
+       "1000003": 1,
+       "999979": 0,
+       "999961": 0
+      },
+      "best_upper": 0
+     }
+    ],
+    "kernel_real_dim_upper_best": 316
+   },
+   "evidence": "complete_rank_transcript",
+   "matrix_sha256": "b70ab0cba0211d3d5ce63cd55920871b619d908e1f045add435aeec91027d20e"
+  },
+  {
+   "n_blocks": 9842,
+   "real_dim_covered": 20155392,
+   "kernel_real_dim": 316,
+   "kernel_real_dim_modp_upper": 318,
+   "lu_real_dim_by_blocks": 316,
+   "id": "N9_s1107_i018",
+   "N": 9,
+   "recheck": {
+    "primes": [
+     1000003,
+     999979,
+     999961
+    ],
+    "blocks": [
+     {
+      "k": 11166,
+      "self_conj": false,
+      "nullity_upper": {
+       "1000003": 2,
+       "999979": 1,
+       "999961": 1
+      },
+      "best_upper": 1
+     }
+    ],
+    "kernel_real_dim_upper_best": 316
+   },
+   "evidence": "complete_rank_transcript",
+   "matrix_sha256": "113a0cac1863d91b3f3e1038854aeb79db5b7a71aefdbac90720355864135c63"
+  },
+  {
+   "n_blocks": 9842,
+   "real_dim_covered": 20155392,
+   "kernel_real_dim": 316,
+   "kernel_real_dim_modp_upper": 316,
+   "lu_real_dim_by_blocks": 316,
+   "id": "N9_s1107_i019",
+   "N": 9,
+   "recheck": {
+    "primes": [
+     1000003,
+     999979,
+     999961
+    ],
+    "blocks": [],
+    "kernel_real_dim_upper_best": 316
+   },
+   "evidence": "complete_rank_transcript",
+   "matrix_sha256": "49e169c88636ffe6dae34daeb8bd2e7f6a451ab6797183534df1231278df8f79"
+  },
+  {
+   "n_blocks": 9842,
+   "real_dim_covered": 20155392,
+   "kernel_real_dim": 316,
+   "kernel_real_dim_modp_upper": 316,
+   "lu_real_dim_by_blocks": 316,
+   "id": "N9_s1107_i020",
+   "N": 9,
+   "recheck": {
+    "primes": [
+     1000003,
+     999979,
+     999961
+    ],
+    "blocks": [],
+    "kernel_real_dim_upper_best": 316
+   },
+   "evidence": "complete_rank_transcript",
+   "matrix_sha256": "d24f8bfd113454ab9aef0c151cb5d5e37da2f2fefadfc771bfbb4cb0e292d6c8"
+  },
+  {
+   "n_blocks": 9842,
+   "real_dim_covered": 20155392,
+   "kernel_real_dim": 316,
+   "kernel_real_dim_modp_upper": 316,
+   "lu_real_dim_by_blocks": 316,
+   "id": "N9_s1107_i021",
+   "N": 9,
+   "recheck": {
+    "primes": [
+     1000003,
+     999979,
+     999961
+    ],
+    "blocks": [],
+    "kernel_real_dim_upper_best": 316
+   },
+   "evidence": "complete_rank_transcript",
+   "matrix_sha256": "8bb352abe2565078fc27bf99a9c666fc28b4f88b8c32db1a3620c5de32b4c530"
+  },
+  {
+   "n_blocks": 9842,
+   "real_dim_covered": 20155392,
+   "kernel_real_dim": 316,
+   "kernel_real_dim_modp_upper": 318,
+   "lu_real_dim_by_blocks": 316,
+   "id": "N9_s1107_i022",
+   "N": 9,
+   "recheck": {
+    "primes": [
+     1000003,
+     999979,
+     999961
+    ],
+    "blocks": [
+     {
+      "k": 11544,
+      "self_conj": false,
+      "nullity_upper": {
+       "1000003": 1,
+       "999979": 0,
+       "999961": 0
+      },
+      "best_upper": 0
+     }
+    ],
+    "kernel_real_dim_upper_best": 316
+   },
+   "evidence": "complete_rank_transcript",
+   "matrix_sha256": "ab311b23137b7a3d113f0e9e630b2c6177fa19b7d02276c2633e27a8ab482b62"
+  },
+  {
+   "n_blocks": 9842,
+   "real_dim_covered": 20155392,
+   "kernel_real_dim": 316,
+   "kernel_real_dim_modp_upper": 318,
+   "lu_real_dim_by_blocks": 316,
+   "id": "N9_s1107_i023",
+   "N": 9,
+   "recheck": {
+    "primes": [
+     1000003,
+     999979,
+     999961
+    ],
+    "blocks": [
+     {
+      "k": 8752,
+      "self_conj": false,
+      "nullity_upper": {
+       "1000003": 1,
+       "999979": 0,
+       "999961": 0
+      },
+      "best_upper": 0
+     }
+    ],
+    "kernel_real_dim_upper_best": 316
+   },
+   "evidence": "complete_rank_transcript",
+   "matrix_sha256": "3a548703e75c11b2a684fd45efb58953d1cc4ee016497294a43693dce6544f71"
+  },
+  {
+   "n_blocks": 9842,
+   "real_dim_covered": 20155392,
+   "kernel_real_dim": 316,
+   "kernel_real_dim_modp_upper": 316,
+   "lu_real_dim_by_blocks": 316,
+   "id": "N9_s1107_i024",
+   "N": 9,
+   "recheck": {
+    "primes": [
+     1000003,
+     999979,
+     999961
+    ],
+    "blocks": [],
+    "kernel_real_dim_upper_best": 316
+   },
+   "evidence": "complete_rank_transcript",
+   "matrix_sha256": "f3d5aef7c516e0febd88513ff31628fda67e354e5398e3cde90c798b9f66a4b0"
+  },
+  {
+   "n_blocks": 9842,
+   "real_dim_covered": 20155392,
+   "kernel_real_dim": 316,
+   "kernel_real_dim_modp_upper": 318,
+   "lu_real_dim_by_blocks": 316,
+   "id": "N9_s1108_i000",
+   "N": 9,
+   "recheck": {
+    "primes": [
+     1000003,
+     999979,
+     999961
+    ],
+    "blocks": [
+     {
+      "k": 11690,
+      "self_conj": false,
+      "nullity_upper": {
+       "1000003": 1,
+       "999979": 0,
+       "999961": 0
+      },
+      "best_upper": 0
+     }
+    ],
+    "kernel_real_dim_upper_best": 316
+   },
+   "evidence": "summary_only",
+   "matrix_sha256": "ddd86e762def8ebdbfec532ee6a3a4cae1b6e94eec8c3ae71caa7f4400c37df3"
+  },
+  {
+   "n_blocks": 9842,
+   "real_dim_covered": 20155392,
+   "kernel_real_dim": 316,
+   "kernel_real_dim_modp_upper": 320,
+   "lu_real_dim_by_blocks": 316,
+   "id": "N9_s1108_i001",
+   "N": 9,
+   "recheck": {
+    "primes": [
+     1000003,
+     999979,
+     999961
+    ],
+    "blocks": [
+     {
+      "k": 7921,
+      "self_conj": false,
+      "nullity_upper": {
+       "1000003": 1,
+       "999979": 0,
+       "999961": 0
+      },
+      "best_upper": 0
+     },
+     {
+      "k": 11758,
+      "self_conj": false,
+      "nullity_upper": {
+       "1000003": 1,
+       "999979": 0,
+       "999961": 0
+      },
+      "best_upper": 0
+     }
+    ],
+    "kernel_real_dim_upper_best": 316
+   },
+   "evidence": "complete_rank_transcript",
+   "matrix_sha256": "f16f3a33db0e217a168d16843a9fc5a97c51daf0d8392d6590882c6a7c9220c7"
+  },
+  {
+   "n_blocks": 9842,
+   "real_dim_covered": 20155392,
+   "kernel_real_dim": 316,
+   "kernel_real_dim_modp_upper": 318,
+   "lu_real_dim_by_blocks": 316,
+   "id": "N9_s1108_i002",
+   "N": 9,
+   "recheck": {
+    "primes": [
+     1000003,
+     999979,
+     999961
+    ],
+    "blocks": [
+     {
+      "k": 10704,
+      "self_conj": false,
+      "nullity_upper": {
+       "1000003": 1,
+       "999979": 0,
+       "999961": 0
+      },
+      "best_upper": 0
+     }
+    ],
+    "kernel_real_dim_upper_best": 316
+   },
+   "evidence": "complete_rank_transcript",
+   "matrix_sha256": "3d48b0d929e6a1b9fb6603e098da23151db9cd7ddf85af9a0397b3c48ee11dca"
+  },
+  {
+   "n_blocks": 9842,
+   "real_dim_covered": 20155392,
+   "kernel_real_dim": 316,
+   "kernel_real_dim_modp_upper": 316,
+   "lu_real_dim_by_blocks": 316,
+   "id": "N9_s1108_i003",
+   "N": 9,
+   "recheck": {
+    "primes": [
+     1000003,
+     999979,
+     999961
+    ],
+    "blocks": [],
+    "kernel_real_dim_upper_best": 316
+   },
+   "evidence": "complete_rank_transcript",
+   "matrix_sha256": "4f6da1cfb9a046e332d479ae3f1e1a4037d9aa887f2fedb0b197599584ecae74"
+  },
+  {
+   "n_blocks": 9842,
+   "real_dim_covered": 20155392,
+   "kernel_real_dim": 316,
+   "kernel_real_dim_modp_upper": 316,
+   "lu_real_dim_by_blocks": 316,
+   "id": "N9_s1108_i004",
+   "N": 9,
+   "recheck": {
+    "primes": [
+     1000003,
+     999979,
+     999961
+    ],
+    "blocks": [],
+    "kernel_real_dim_upper_best": 316
+   },
+   "evidence": "complete_rank_transcript",
+   "matrix_sha256": "089ffd2d3ecf924123faa0689cca3926b5a9b83bd650baaa34b0e9d3e1b42c10"
+  },
+  {
+   "n_blocks": 9842,
+   "real_dim_covered": 20155392,
+   "kernel_real_dim": 316,
+   "kernel_real_dim_modp_upper": 316,
+   "lu_real_dim_by_blocks": 316,
+   "id": "N9_s1108_i005",
+   "N": 9,
+   "recheck": {
+    "primes": [
+     1000003,
+     999979,
+     999961
+    ],
+    "blocks": [],
+    "kernel_real_dim_upper_best": 316
+   },
+   "evidence": "complete_rank_transcript",
+   "matrix_sha256": "d35607407c32703a47a76e9d18f3fcaae0e4f18614e298771fe00eb94e6e3e2d"
+  },
+  {
+   "n_blocks": 9842,
+   "real_dim_covered": 20155392,
+   "kernel_real_dim": 316,
+   "kernel_real_dim_modp_upper": 316,
+   "lu_real_dim_by_blocks": 316,
+   "id": "N9_s1108_i006",
+   "N": 9,
+   "recheck": {
+    "primes": [
+     1000003,
+     999979,
+     999961
+    ],
+    "blocks": [],
+    "kernel_real_dim_upper_best": 316
+   },
+   "evidence": "complete_rank_transcript",
+   "matrix_sha256": "ddd52c6cd3f0a72be6d7916dd3f34cf42d5f817b180ee063d81e86e49440613e"
+  },
+  {
+   "n_blocks": 9842,
+   "real_dim_covered": 20155392,
+   "kernel_real_dim": 316,
+   "kernel_real_dim_modp_upper": 316,
+   "lu_real_dim_by_blocks": 316,
+   "id": "N9_s1108_i007",
+   "N": 9,
+   "recheck": {
+    "primes": [
+     1000003,
+     999979,
+     999961
+    ],
+    "blocks": [],
+    "kernel_real_dim_upper_best": 316
+   },
+   "evidence": "complete_rank_transcript",
+   "matrix_sha256": "42e598534b8f105ae072c561b6b9d17699f69488e4cdb60c2baab7c375b7f530"
+  },
+  {
+   "n_blocks": 9842,
+   "real_dim_covered": 20155392,
+   "kernel_real_dim": 316,
+   "kernel_real_dim_modp_upper": 316,
+   "lu_real_dim_by_blocks": 316,
+   "id": "N9_s1108_i008",
+   "N": 9,
+   "recheck": {
+    "primes": [
+     1000003,
+     999979,
+     999961
+    ],
+    "blocks": [],
+    "kernel_real_dim_upper_best": 316
+   },
+   "evidence": "complete_rank_transcript",
+   "matrix_sha256": "75a42f942cb386af59d6cacc2ae984969e988bbc0c455849942da285e60c351a"
+  },
+  {
+   "n_blocks": 9842,
+   "real_dim_covered": 20155392,
+   "kernel_real_dim": 316,
+   "kernel_real_dim_modp_upper": 316,
+   "lu_real_dim_by_blocks": 316,
+   "id": "N9_s1108_i009",
+   "N": 9,
+   "recheck": {
+    "primes": [
+     1000003,
+     999979,
+     999961
+    ],
+    "blocks": [],
+    "kernel_real_dim_upper_best": 316
+   },
+   "evidence": "complete_rank_transcript",
+   "matrix_sha256": "2c2460ae597291ea919d47ba7e8ee5cdfab04a92fcebd6eda7d496689267518f"
+  },
+  {
+   "n_blocks": 9842,
+   "real_dim_covered": 20155392,
+   "kernel_real_dim": 316,
+   "kernel_real_dim_modp_upper": 318,
+   "lu_real_dim_by_blocks": 316,
+   "id": "N9_s1108_i010",
+   "N": 9,
+   "recheck": {
+    "primes": [
+     1000003,
+     999979,
+     999961
+    ],
+    "blocks": [
+     {
+      "k": 11638,
+      "self_conj": false,
+      "nullity_upper": {
+       "1000003": 1,
+       "999979": 0,
+       "999961": 0
+      },
+      "best_upper": 0
+     }
+    ],
+    "kernel_real_dim_upper_best": 316
+   },
+   "evidence": "complete_rank_transcript",
+   "matrix_sha256": "f73e3a0a10b6f04c44cddec9c74ae4c1db48d2d67f36ec6a27d957cc6a38b98c"
+  },
+  {
+   "n_blocks": 9842,
+   "real_dim_covered": 20155392,
+   "kernel_real_dim": 316,
+   "kernel_real_dim_modp_upper": 316,
+   "lu_real_dim_by_blocks": 316,
+   "id": "N9_s1108_i011",
+   "N": 9,
+   "recheck": {
+    "primes": [
+     1000003,
+     999979,
+     999961
+    ],
+    "blocks": [],
+    "kernel_real_dim_upper_best": 316
+   },
+   "evidence": "complete_rank_transcript",
+   "matrix_sha256": "83feb73605845645a322769b1d5dc0a3a36e3cdfe5b20672ea8b795febaaa6c4"
+  },
+  {
+   "n_blocks": 9842,
+   "real_dim_covered": 20155392,
+   "kernel_real_dim": 316,
+   "kernel_real_dim_modp_upper": 316,
+   "lu_real_dim_by_blocks": 316,
+   "id": "N9_s1108_i012",
+   "N": 9,
+   "recheck": {
+    "primes": [
+     1000003,
+     999979,
+     999961
+    ],
+    "blocks": [],
+    "kernel_real_dim_upper_best": 316
+   },
+   "evidence": "complete_rank_transcript",
+   "matrix_sha256": "ed76141db134493ce780274604770af85287c881a247449389c556e9982a3e63"
+  },
+  {
+   "n_blocks": 9842,
+   "real_dim_covered": 20155392,
+   "kernel_real_dim": 316,
+   "kernel_real_dim_modp_upper": 316,
+   "lu_real_dim_by_blocks": 316,
+   "id": "N9_s1108_i013",
+   "N": 9,
+   "recheck": {
+    "primes": [
+     1000003,
+     999979,
+     999961
+    ],
+    "blocks": [],
+    "kernel_real_dim_upper_best": 316
+   },
+   "evidence": "complete_rank_transcript",
+   "matrix_sha256": "5d57a73aec3ebeed66a3df0651a605482d186ffe4f24f2f7a620c68ef3a78383"
+  },
+  {
+   "n_blocks": 9842,
+   "real_dim_covered": 20155392,
+   "kernel_real_dim": 316,
+   "kernel_real_dim_modp_upper": 316,
+   "lu_real_dim_by_blocks": 316,
+   "id": "N9_s1108_i015",
+   "N": 9,
+   "recheck": {
+    "primes": [
+     1000003,
+     999979,
+     999961
+    ],
+    "blocks": [],
+    "kernel_real_dim_upper_best": 316
+   },
+   "evidence": "complete_rank_transcript",
+   "matrix_sha256": "1dfedc420631486426e67a9b2fa708e8463c6197b537dd9b286e8d1030ad5d56"
+  },
+  {
+   "n_blocks": 9842,
+   "real_dim_covered": 20155392,
+   "kernel_real_dim": 316,
+   "kernel_real_dim_modp_upper": 316,
+   "lu_real_dim_by_blocks": 316,
+   "id": "N9_s1108_i016",
+   "N": 9,
+   "recheck": {
+    "primes": [
+     1000003,
+     999979,
+     999961
+    ],
+    "blocks": [],
+    "kernel_real_dim_upper_best": 316
+   },
+   "evidence": "complete_rank_transcript",
+   "matrix_sha256": "cd3f37ef2c3003b7ba93e520066c9f2fff8a00449816a94794cc0f2fbcaf161b"
+  },
+  {
+   "n_blocks": 9842,
+   "real_dim_covered": 20155392,
+   "kernel_real_dim": 316,
+   "kernel_real_dim_modp_upper": 316,
+   "lu_real_dim_by_blocks": 316,
+   "id": "N9_s1108_i017",
+   "N": 9,
+   "recheck": {
+    "primes": [
+     1000003,
+     999979,
+     999961
+    ],
+    "blocks": [],
+    "kernel_real_dim_upper_best": 316
+   },
+   "evidence": "complete_rank_transcript",
+   "matrix_sha256": "c093ae497cfb7152174d9fbff53bc9325846b04b1546f30449a2253a4e7209c2"
+  },
+  {
+   "n_blocks": 9842,
+   "real_dim_covered": 20155392,
+   "kernel_real_dim": 316,
+   "kernel_real_dim_modp_upper": 316,
+   "lu_real_dim_by_blocks": 316,
+   "id": "N9_s1108_i018",
+   "N": 9,
+   "recheck": {
+    "primes": [
+     1000003,
+     999979,
+     999961
+    ],
+    "blocks": [],
+    "kernel_real_dim_upper_best": 316
+   },
+   "evidence": "complete_rank_transcript",
+   "matrix_sha256": "da3a02b50d3086babfd1bc229820de2fb1f5c23a9b60a2fc648f0541e3d0e4ee"
+  },
+  {
+   "n_blocks": 9842,
+   "real_dim_covered": 20155392,
+   "kernel_real_dim": 316,
+   "kernel_real_dim_modp_upper": 318,
+   "lu_real_dim_by_blocks": 316,
+   "id": "N9_s1108_i019",
+   "N": 9,
+   "recheck": {
+    "primes": [
+     1000003,
+     999979,
+     999961
+    ],
+    "blocks": [
+     {
+      "k": 2794,
+      "self_conj": false,
+      "nullity_upper": {
+       "1000003": 1,
+       "999979": 0,
+       "999961": 0
+      },
+      "best_upper": 0
+     }
+    ],
+    "kernel_real_dim_upper_best": 316
+   },
+   "evidence": "complete_rank_transcript",
+   "matrix_sha256": "a7639b4a4a8b3f0114622c833fdf755f9533df7388ecd9becbf12c1f70467f75"
+  },
+  {
+   "n_blocks": 9842,
+   "real_dim_covered": 20155392,
+   "kernel_real_dim": 316,
+   "kernel_real_dim_modp_upper": 318,
+   "lu_real_dim_by_blocks": 316,
+   "id": "N9_s1108_i020",
+   "N": 9,
+   "recheck": {
+    "primes": [
+     1000003,
+     999979,
+     999961
+    ],
+    "blocks": [
+     {
+      "k": 12739,
+      "self_conj": false,
+      "nullity_upper": {
+       "1000003": 1,
+       "999979": 0,
+       "999961": 0
+      },
+      "best_upper": 0
+     }
+    ],
+    "kernel_real_dim_upper_best": 316
+   },
+   "evidence": "complete_rank_transcript",
+   "matrix_sha256": "4f2e662e0789d71e2ec2d267012daeec55c809201568d77f18f9395f4c8f8784"
+  },
+  {
+   "n_blocks": 9842,
+   "real_dim_covered": 20155392,
+   "kernel_real_dim": 316,
+   "kernel_real_dim_modp_upper": 316,
+   "lu_real_dim_by_blocks": 316,
+   "id": "N9_s1108_i021",
+   "N": 9,
+   "recheck": {
+    "primes": [
+     1000003,
+     999979,
+     999961
+    ],
+    "blocks": [],
+    "kernel_real_dim_upper_best": 316
+   },
+   "evidence": "complete_rank_transcript",
+   "matrix_sha256": "b4a7181b4791d8e9d8fd3499d3e05934538030a4032fe91e3775c104eabc6b7f"
+  },
+  {
+   "n_blocks": 9842,
+   "real_dim_covered": 20155392,
+   "kernel_real_dim": 316,
+   "kernel_real_dim_modp_upper": 316,
+   "lu_real_dim_by_blocks": 316,
+   "id": "N9_s1108_i022",
+   "N": 9,
+   "recheck": {
+    "primes": [
+     1000003,
+     999979,
+     999961
+    ],
+    "blocks": [],
+    "kernel_real_dim_upper_best": 316
+   },
+   "evidence": "complete_rank_transcript",
+   "matrix_sha256": "4c2d1f20943a5ebc6aa89d563486ac8459a8b3c686b075841a98e1d07c713e8a"
+  },
+  {
+   "n_blocks": 9842,
+   "real_dim_covered": 20155392,
+   "kernel_real_dim": 316,
+   "kernel_real_dim_modp_upper": 316,
+   "lu_real_dim_by_blocks": 316,
+   "id": "N9_s1108_i023",
+   "N": 9,
+   "recheck": {
+    "primes": [
+     1000003,
+     999979,
+     999961
+    ],
+    "blocks": [],
+    "kernel_real_dim_upper_best": 316
+   },
+   "evidence": "complete_rank_transcript",
+   "matrix_sha256": "0a85e07f0eded09c65a98ad1c22ac9754d5be70b73b910ac661323c21bed28f3"
+  },
+  {
+   "n_blocks": 9842,
+   "real_dim_covered": 20155392,
+   "kernel_real_dim": 316,
+   "kernel_real_dim_modp_upper": 316,
+   "lu_real_dim_by_blocks": 316,
+   "id": "N9_s1108_i024",
+   "N": 9,
+   "recheck": {
+    "primes": [
+     1000003,
+     999979,
+     999961
+    ],
+    "blocks": [],
+    "kernel_real_dim_upper_best": 316
+   },
+   "evidence": "complete_rank_transcript",
+   "matrix_sha256": "6b22325362723b9d6ed0598b7f4e2969a929ce3efe28eab7ee385a4cebc8e1bc"
+  },
+  {
+   "n_blocks": 9842,
+   "real_dim_covered": 20155392,
+   "kernel_real_dim": 316,
+   "kernel_real_dim_modp_upper": 318,
+   "lu_real_dim_by_blocks": 316,
+   "id": "kitamura",
+   "N": 9,
+   "recheck": {
+    "primes": [
+     1000003,
+     999979,
+     999961
+    ],
+    "blocks": [
+     {
+      "k": 13074,
+      "self_conj": false,
+      "nullity_upper": {
+       "1000003": 1,
+       "999979": 0,
+       "999961": 0
+      },
+      "best_upper": 0
+     }
+    ],
+    "kernel_real_dim_upper_best": 316
+   },
+   "evidence": "summary_only"
+  }
+ ],
+ "scope": "Saved rank transcripts and aggregate summaries. Their validation is not a new matrix-rank computation."
+}

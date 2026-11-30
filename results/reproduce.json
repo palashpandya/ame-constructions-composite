@@ -1,0 +1,54 @@
+{
+ "check": "reproduce",
+ "mode": "fast",
+ "status": "PASS",
+ "seconds": 6.7,
+ "peak_rss_mib": 97.3,
+ "environment": {
+  "python": "3.12.13",
+  "numpy": "2.5.2",
+  "scipy": "1.18.1",
+  "platform": "Linux"
+ },
+ "parts": {
+  "N9 regeneration": {
+   "status": "PASS",
+   "attempts": 5,
+   "hits": 5,
+   "mismatched": [],
+   "attempts_run": [
+    [
+     507,
+     0
+    ],
+    [
+     507,
+     1
+    ],
+    [
+     507,
+     2
+    ],
+    [
+     507,
+     9
+    ],
+    [
+     507,
+     10
+    ]
+   ],
+   "cpu_seconds": 18.9,
+   "summary": "5/5 attempts reproduce exactly (hits and misses)"
+  },
+  "N7 regeneration": {
+   "status": "PASS",
+   "attempts": 100,
+   "hits": 100,
+   "mismatched": [],
+   "attempts_run": "seed 507, 0..99",
+   "cpu_seconds": 1.7,
+   "summary": "100/100 attempts reproduce exactly (hits and misses)"
+  }
+ }
+}

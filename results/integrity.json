@@ -1,0 +1,82 @@
+{
+ "check": "integrity",
+ "mode": "fast",
+ "status": "PASS",
+ "seconds": 0.0,
+ "peak_rss_mib": 34.0,
+ "environment": {
+  "python": "3.12.13",
+  "numpy": "2.5.2",
+  "scipy": "1.18.1",
+  "platform": "Linux"
+ },
+ "parts": {
+  "sha256sums": {
+   "status": "PASS",
+   "files": 13,
+   "mismatched": [],
+   "summary": "13 data files match data/SHA256SUMS.json"
+  },
+  "schema": {
+   "status": "PASS",
+   "records": 313,
+   "problems": [],
+   "summary": "313 records, unique ids, required fields present"
+  },
+  "denominator N9 seed 507": {
+   "status": "PASS",
+   "attempts": 20,
+   "certified": 19,
+   "summary": "19/20 certified (claimed 19/20)"
+  },
+  "denominator N7 seed 507": {
+   "status": "PASS",
+   "attempts": 100,
+   "certified": 100,
+   "summary": "100/100 certified (claimed 100/100)"
+  },
+  "denominator N9 seeds 1101-1108": {
+   "status": "PASS",
+   "attempts": 200,
+   "certified": 194,
+   "summary": "194/200 certified (claimed 194/200)"
+  },
+  "families file": {
+   "status": "PASS",
+   "families": [
+    {
+     "id": "F1",
+     "base": "N9_s0507_i009",
+     "pair": [
+      4,
+      8
+     ],
+     "found_by": "LU2 tangent analysis (blind_09)"
+    },
+    {
+     "id": "F2",
+     "base": "N9_s1101_i011",
+     "pair": [
+      0,
+      7
+     ],
+     "found_by": "free-direction screen 2026-11-09"
+    },
+    {
+     "id": "F3",
+     "base": "N9_s1106_i022",
+     "pair": [
+      1,
+      2
+     ],
+     "found_by": "free-direction screen 2026-11-09"
+    }
+   ],
+   "summary": "3 Ising-edge families with valid base records"
+  },
+  "kitamura reference present": {
+   "status": "PASS",
+   "summary": "Data.lean present with pinned SHA256"
+  }
+ }
+}

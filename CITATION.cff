@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: "Please cite the accompanying article when using this code or data."
+type: software
+title: "Companion code and data for 'Absolutely maximally entangled states in composite dimensions beyond product constructions'"
+authors:
+  - family-names: Pandya
+    given-names: Palash
+    affiliation: "Center for Theoretical Physics, Polish Academy of Sciences, Warsaw, Poland"
+version: "1.0"
+repository-code: "https://github.com/palashpandya/ame-constructions-composite"
+url: "https://github.com/palashpandya/ame-constructions-composite"
+license:
+  - MIT
+  - CC-BY-4.0
+keywords:
+  - absolutely maximally entangled states
+  - k-uniform states
+  - graph states
+  - exact verification
+abstract: >-
+  Code and data for the paper. Exact checks of the AME(13,26) mixed-phase state and of
+  every data block in the appendices (seeds, AME(11,4), AME(11,30), orbit table, LP rank
+  certificate, coverage thresholds), the explicit AME(13,39), AME(13,87) and AME(15,87)
+  states, randomized phase-search outputs, and the mixed-phase constructor with
+  certificates, local-unitary invariants and continuous families of AME(9,6) and AME(7,6)
+  states.
