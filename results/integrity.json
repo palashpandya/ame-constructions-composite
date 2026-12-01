@@ -3,7 +3,7 @@
  "mode": "fast",
  "status": "PASS",
  "seconds": 0.0,
- "peak_rss_mib": 34.0,
+ "peak_rss_mib": 35.1,
  "environment": {
   "python": "3.12.13",
   "numpy": "2.5.2",
@@ -13,9 +13,9 @@
  "parts": {
   "sha256sums": {
    "status": "PASS",
-   "files": 13,
+   "files": 223,
    "mismatched": [],
-   "summary": "13 data files match data/SHA256SUMS.json"
+   "summary": "223 data files match data/SHA256SUMS.json"
   },
   "schema": {
    "status": "PASS",
@@ -75,8 +75,8 @@
    "summary": "3 Ising-edge families with valid base records"
   },
   "kitamura reference present": {
-   "status": "PASS",
-   "summary": "Data.lean present with pinned SHA256"
+   "status": "NOT RUN",
+   "summary": "absent: run data/reference/fetch_kitamura.py (checks that need it report NOT RUN)"
   }
  }
 }

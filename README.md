@@ -43,6 +43,8 @@ g++ -std=c++17 -O2 code/paper/check_ame1326.cpp -o check_ame1326 && ./check_ame1
 python3 code/paper/check_appendix_data.py
 ```
 
+The fifteen-party integer bound is d >= 25,804,800. It uses a rank-five, seven-uniform five-level seed and a pure seven-level state, both checked on all 6435 cuts by the appendix command.
+
 Each check prints a `PASS` line. The second script reads the records in `data/paper/`.
 
 Further checks, which need NumPy and SciPy from `requirements.txt`:
