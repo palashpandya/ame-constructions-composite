@@ -8,8 +8,11 @@ is composite, the obvious construction is a tensor product of AME states of the 
 whenever one of the factors does not exist. The paper gives two ways around this.
 
 - **Coupling.** A k-uniform mixed state of rank R on r-level systems, combined with an AME state of one more party
-  and local dimension q ≥ R, gives an AME state of local dimension rq. With new low-rank seeds this gives
-  AME(11,3q), AME(11,6q), AME(13,3q), AME(13,4q) and AME(15,3q), and AME(13,d) for every d ≥ 421.
+  and local dimension q ≥ R, gives an AME state of local dimension rq. Version 2 adds a rank-three six-uniform
+  ternary seed at thirteen parties, giving AME(13,3q) for every prime power q ≥ 5 (new cells AME(13,15),
+  AME(13,21), AME(13,24)), correlated logical seeds giving AME(13,66) and AME(13,60), and AME(11,12). Together with
+  known states this gives AME(11,d) for every d ≥ 7, AME(13,d) for every d ≥ 43, AME(15,d) for every d ≥ 211 and
+  AME(17,d) for every d ≥ 1525.
 - **Mixed phases.** States whose amplitudes are a binary graph sign times a phase over a finite field, where the
   interference between branches cancels in the sum rather than term by term. This gives an AME(13,26) state in
   closed form over F_13, which no known coupling reaches.
@@ -19,6 +22,10 @@ are locally inequivalent, which lie on continuous families and which are isolate
 
 ## Contents
 
+- `supplement/`: the supplementary data of version 2 (arXiv:2612.00509v2): the AME(11,12) state with two
+  independent tests, the fifteen- and seventeen-party seeds, states and certificates of Appendix H, and
+  `coverage.cpp` for the printed ranges. Run `bash supplement/check.sh` (GCC/G++ with C++20 and OpenMP, Python 3).
+  The expected output is `supplement/check.log`. See `supplement/README.md`.
 - `code/paper/`: exact checks of the new results.
 - `data/paper/`: the data records of the appendices (`seeds.txt`, `ame_11_4.txt`, `ame_11_30.txt`,
   `parent_label_example.txt`, `orbits_ame_13_26.txt`, `lp_certificate.txt`, each with a one-line format description,
@@ -39,11 +46,15 @@ Ubuntu).
 g++ -std=c++17 -O2 code/paper/check_ame1326.cpp -o check_ame1326 && ./check_ame1326
 
 # seeds, AME(11,4), AME(11,30), parent-label example, the 32 orbits, the LP rank certificate,
-# the d = 12 obstruction and the N = 13 and N = 15 thresholds (a few seconds)
+# the d = 12 obstruction and the version-1 N = 13 and N = 15 thresholds (a few seconds)
 python3 code/paper/check_appendix_data.py
+
+# version 2: AME(11,12), the fifteen- and seventeen-party seeds and states, and the ranges
+# d >= 211 (N = 15) and d >= 1525 (N = 17). Expected output: supplement/check.log
+bash supplement/check.sh
 ```
 
-The fifteen-party integer bound is d >= 25,804,800. It uses a rank-five, seven-uniform five-level seed and a pure seven-level state, both checked on all 6435 cuts by the appendix command.
+In version 1 the fifteen-party integer bound was d >= 25,804,800. It used a rank-five, seven-uniform five-level seed and a pure seven-level state, both checked on all 6435 cuts by the appendix command. Version 2 lowers the bound to d >= 211 (see `supplement/`).
 
 Each check prints a `PASS` line. The second script reads the records in `data/paper/`.
 

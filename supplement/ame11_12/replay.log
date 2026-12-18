@@ -1,0 +1,12 @@
+shift 12320212000
+count 59048 min weight 6
+count 531440 min weight 5
+count 4194303 min weight 6
+count 4194304 min weight 4
+count 4194304 min weight 4
+count 4194304 min weight 4
+462 cuts, ternary 30, shifted ququart 105, common 0
+462 cuts, ternary 30, shifted ququart 260, common 18
+Independent cut ranks 462 ternary 30 graph 105 common 0
+Ternary coefficients agree on 177147 inputs with 19683 nonzero
+Graph phases agree on 759 linear and quadratic probes
