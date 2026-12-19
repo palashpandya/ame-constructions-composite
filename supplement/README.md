@@ -8,6 +8,7 @@ Run `bash check.sh` here on Linux with GCC, G++ supporting C++20 and OpenMP, and
 * In odd-ame, see README.md for the witness list. Binary8.txt gives rank eight at two levels. See five.md and triple.md for dimensions 15, 20 and 60 at fifteen parties. The pure state at 40 levels and the two seventeen-party states of rank nine are in translate.md. See harmonic.md and frames.md for the weighted constructions, spin.md for spin15.txt, bell10.md for Bell10.txt and spin30new.md for the rank-eight states at 30 and 42. See joint.md for Six17.txt and Pair17.txt. In isolation the eleven binary and fourteen ternary stabilizers of Six17.txt give ranks 64 and 27. The 28 binary stabilizers of Pair17.txt give rank 64 at four levels.
 * For 12 at fifteen parties see six12.md. For 28 see translate28.md. For 35 and 140 see translate35.md and lift35.md. For 840 see bridge840.md. For 420 see pack420.md. For the 11-level parent see parent11.md.
 * coverage.cpp checks the exact lists printed in the paper. All ranks are upper bounds. The calculation uses the parent families cited in the paper.
+* For AME(19,16), AME(19,504), coverage from d = 13,530,091 and bounds for all odd party counts, see [odd-ame-n19](odd-ame-n19/README.md). Run `bash odd-ame-n19/check.sh` separately (C++20 and Python 3.9 or later).
 
 ## Index of the inputs in Appendix H
 
